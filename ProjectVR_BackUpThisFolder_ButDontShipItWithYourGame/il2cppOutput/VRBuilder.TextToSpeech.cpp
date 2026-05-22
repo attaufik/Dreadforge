@@ -1,0 +1,4114 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+template <typename T1>
+struct VirtualActionInvoker1
+{
+	typedef void (*Action)(void*, T1, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+template <typename R>
+struct VirtualFuncInvoker0
+{
+	typedef R (*Func)(void*, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+template <typename R, typename T1>
+struct VirtualFuncInvoker1
+{
+	typedef R (*Func)(void*, T1, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+struct InterfaceActionInvoker0
+{
+	typedef void (*Action)(void*, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+template <typename T1>
+struct InterfaceActionInvoker1
+{
+	typedef void (*Action)(void*, T1, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+template <typename R>
+struct InterfaceFuncInvoker0
+{
+	typedef R (*Func)(void*, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		return ((Func)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+template <typename R, typename T1>
+struct InterfaceFuncInvoker1
+{
+	typedef R (*Func)(void*, T1, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		return ((Func)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+template <typename R, typename T1, typename T2>
+struct InterfaceFuncInvoker2
+{
+	typedef R (*Func)(void*, T1, T2, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1, T2 p2)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		return ((Func)invokeData.methodPtr)(obj, p1, p2, invokeData.method);
+	}
+};
+
+struct Action_1_t55C64C85A9D0051A87CCECD2C9B66D12616ECC38;
+struct Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87;
+struct Dictionary_2_t87EDE08B2E48F793A22DE50D6B3CC2E7EBB2DB54;
+struct Dictionary_2_t403063CE4960B4F46C688912237C6A27E550FF55;
+struct Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA;
+struct Dictionary_2_t207C1A9F488C00E09528538826414BBA0834B83C;
+struct EventHandler_1_tF2D41B212D800E7E7D00F9BDEA817E57153988BF;
+struct EventHandler_1_t4966B01DE51E4BDC24031A43E874165730585144;
+struct Func_1_tD59A12717D79BFB403BF973694B1BE5B85474BD1;
+struct IEnumerable_1_t6686595E4CB7AC210F0EF075F7B1DD4A21D3902B;
+struct IEnumerator_1_t889CCC5EFE6A6E3DAB66C7475F56D94D53F43D0E;
+struct IEqualityComparer_1_tAE94C8F24AD5B94D4EE85CA9FC59E3409D41CAF7;
+struct KeyCollection_tDC9A759531176631173398C3BE90C04BD664CF5D;
+struct Predicate_1_t8342C85FF4E41CD1F7024AC0CDC3E5312A32CB12;
+struct Predicate_1_t7F48518B008C1472339EEEBABA3DE203FE1F26ED;
+struct SettingsObject_1_tADAE7515A9E8A429CD37BD66B2522D374E03E557;
+struct SettingsObject_1_tD736F721006CAE1F5D1FEA89CB9804F83578C2BD;
+struct Singleton_1_t44355ECE83F29EC98CA129FB5C0A0D5357ACD4A0;
+struct Singleton_1_t280A0EEC0ACADAE3E305AEFB3F247ED72DDF2315;
+struct TaskFactory_1_tE78D5901E25DE030D64ED783B6E0BED8282D0148;
+struct TaskFactory_1_t2F129C7FB63369D7A8C2092E8A8984194C81BAB8;
+struct TaskFactory_1_tFAEAC22A1E986463E6956C344A78A7C7197288E0;
+struct Task_1_t46575E75F710D631831E756B5DE20429700F6B95;
+struct Task_1_t290EA9539222B740AC917B9AB459B4F252E537C1;
+struct Task_1_t824317F4B958F7512E8F7300511752937A6C6043;
+struct Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2;
+struct ValueCollection_tEC20DE949D24BC8B0478ADF1A6DB9D64099703EF;
+struct EntryU5BU5D_t60CCB3FB3062225C107DC096886856FE2D604D29;
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832;
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C;
+struct StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF;
+struct TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB;
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
+struct AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20;
+struct BaseRuntimeConfiguration_tA6534EE83E1A33162E28993006E97132522760C6;
+struct Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct CodePageDataItem_t52460FA30AE37F4F26ACB81055E58002262F19F2;
+struct ContextCallback_tE8AFBDBFCC040FDA8DA8C1EEFE9BD66B16BDA007;
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0;
+struct DecoderFallback_t7324102215E4ED41EC065C02EB501CB0BC23CD90;
+struct Delegate_t;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct EncoderFallback_tD2C40CE114AA9D8E1F7196608B2D088548015293;
+struct Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095;
+struct Exception_t;
+struct FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788;
+struct HashAlgorithm_t299ECE61BBF4582B1F75734D43A96DDEC9B2004D;
+struct IAsyncStateMachine_t0680C7F905C553076B552D5A1A6E39E2F0F36AA2;
+struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
+struct IFormatProvider_tC202922D43BFF3525109ABF3FB79625F5646AB52;
+struct IModeHandler_t0A1D8E6717A765D46192BE3C406523530D1A7E2A;
+struct IProcessSerializer_t5A8392BC4AE0AEC363D28CFF9646890715846BFF;
+struct IRuntimeConfiguration_tE1BCE3463099EADF7C5AF8AA500E5BB638EDDC05;
+struct ISceneConfiguration_t94A677308648E74BBC68977D25632DF9BB5C5AAF;
+struct ISceneObjectRegistry_t42D37D71A77B3569E611D07540B8CFB5F5D6968B;
+struct ITextToSpeechProvider_t21ECCBBEF7A9B3113C39D71919E273890D2FF967;
+struct InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D;
+struct LanguageSettings_t644A5BE8AE6ECE199004889174DFBC0169D2DD13;
+struct Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9;
+struct MD5_t808E6AE387D5FCC368DBB86576572C1564D17E5A;
+struct MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553;
+struct MetadataCollection_t79AF57BE506FF84FEF50E610C73ED4CA6D015CE0;
+struct MethodInfo_t;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
+struct RuntimeConfigurator_t23F3F8F041885DA6CBF963E065020FB1A77C7478;
+struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
+struct StackGuard_tACE063A1B7374BDF4AD472DE4585D05AD8745352;
+struct StepLockHandlingStrategy_tE13D1873487AA7298585D24F516EDDDD71361934;
+struct String_t;
+struct StringBuilder_t;
+struct SynchronizationContext_tCDB842BBE53B050802CBBB59C6E6DC45B5B06DC0;
+struct Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572;
+struct TaskFactory_tF781BD37BE23917412AD83424D1497C7C1509DF0;
+struct TaskScheduler_t3F0550EBEF7C41F74EC8C08FF4BED0D8CE66006E;
+struct TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D;
+struct TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F;
+struct TextToSpeechContent_tF2835F93B28D65116117089192E9C376A3968F1F;
+struct TextToSpeechProviderFactory_tEC7E017208D7F8B3BA5979232DFDE02996A68361;
+struct Type_t;
+struct UnableToParseAudioFormatException_tAE27AF125BFDA9961EC01EDC0FAE024603A8D626;
+struct UnitySourceGeneratedAssemblyMonoScriptTypes_v1_t6A07DEF8414F006A7EF1B36DCB97D4FD44F09448;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct PCMReaderCallback_t3396D9613664F0AFF65FB91018FD0F901CC16F1E;
+struct PCMSetPositionCallback_t8D7135A2FB40647CAEC93F5254AD59E18DEB6072;
+struct CouldNotLoadAudioFileException_t38D8BE37A0E5DC53B9B9DE38A6BB47C2A50F6E35;
+struct ContingentProperties_t3FA59480914505CEA917B1002EC675F29D0CB540;
+struct BaseCreator_t4E77E30B98D4C4108F69664AA8741F1E18EA566F;
+struct ITextToSpeechCreator_t033F33FE63FF6DC8F4519840B92542C17147F0CD;
+struct InvalidProviderException_t1E120054284844CBAC1E9F71CDB9B4FF0DF648CF;
+struct NoConfigurationFoundException_t728FF809CE0803B5EECC9D2F4B0963B191D3BC44;
+struct NoMatchingProviderFoundException_tF29724F243F43D010076DA4B50CC1FBA10786703;
+
+IL2CPP_EXTERN_C RuntimeClass* Action_1_t55C64C85A9D0051A87CCECD2C9B66D12616ECC38_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* BaseCreator_t4E77E30B98D4C4108F69664AA8741F1E18EA566F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CouldNotLoadAudioFileException_t38D8BE37A0E5DC53B9B9DE38A6BB47C2A50F6E35_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t207C1A9F488C00E09528538826414BBA0834B83C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Exception_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IEnumerable_1_t6686595E4CB7AC210F0EF075F7B1DD4A21D3902B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IEnumerator_1_t889CCC5EFE6A6E3DAB66C7475F56D94D53F43D0E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IRuntimeConfigurationExtensions_tA7A5CBDB955F60E5BEFCE054296F02C88E1A6CB2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ITextToSpeechCreator_t033F33FE63FF6DC8F4519840B92542C17147F0CD_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ITextToSpeechProvider_t21ECCBBEF7A9B3113C39D71919E273890D2FF967_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* InvalidProviderException_t1E120054284844CBAC1E9F71CDB9B4FF0DF648CF_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* NoConfigurationFoundException_t728FF809CE0803B5EECC9D2F4B0963B191D3BC44_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* NoMatchingProviderFoundException_tF29724F243F43D010076DA4B50CC1FBA10786703_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* RuntimeConfigurationExtensions_tD774A40236605AF922E674C4B618D8DA0E6DD325_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Singleton_1_t280A0EEC0ACADAE3E305AEFB3F247ED72DDF2315_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StringBuilder_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_tC80B385FA233DB93014AC15393049AE5880DD7DF____0B1346C81644816C7140E27723A4B38C6F16E6683C829E74157E2FCBC9E93F79_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_tC80B385FA233DB93014AC15393049AE5880DD7DF____511CC909A905ED7920B2F313C89178F1B751F2DB70CA58C8371C14FFB07E27BA_FieldInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral0DB26887BB76E922B58A892B2E490905A50A07F6;
+IL2CPP_EXTERN_C String_t* _stringLiteral1032683CCF3D2EA1A66CE98F8F735078558EC71C;
+IL2CPP_EXTERN_C String_t* _stringLiteral176CA81FCAAFC7E28768895C4C996AE51DD32E78;
+IL2CPP_EXTERN_C String_t* _stringLiteral17F24B740F99D80DFE5E51D32E5D6CD252B29E12;
+IL2CPP_EXTERN_C String_t* _stringLiteral1F9D975D25AB70D25DFF2A39E08CCF6D5CCA3241;
+IL2CPP_EXTERN_C String_t* _stringLiteral23114468D04FA2B7A2DA455B545DB914D0A3ED94;
+IL2CPP_EXTERN_C String_t* _stringLiteral265483C9037E1F442D997A959595E93402B01C8D;
+IL2CPP_EXTERN_C String_t* _stringLiteral2D7469CB75A0721A69AEFBD5D948F064CA3587CF;
+IL2CPP_EXTERN_C String_t* _stringLiteral36394919BE4BA7876D9963381AECED9103E7AED7;
+IL2CPP_EXTERN_C String_t* _stringLiteral3B2C1C62D4D1C2A0C8A9AC42DB00D33C654F9AD0;
+IL2CPP_EXTERN_C String_t* _stringLiteral3C686C624D22B0C45E4FADFB00FA535DDDC88AD7;
+IL2CPP_EXTERN_C String_t* _stringLiteral3D4FE0CEFC04B14D3D9675C05BF4227B4DD7F2C9;
+IL2CPP_EXTERN_C String_t* _stringLiteral42646B33B50B6AA15E22733C8900716F0FE19E1D;
+IL2CPP_EXTERN_C String_t* _stringLiteral65A0F9B64ACE7C859A284EA54B1190CBF83E1260;
+IL2CPP_EXTERN_C String_t* _stringLiteral7A5445989139CFB997A9544D62B0A6BC4BBF8BF6;
+IL2CPP_EXTERN_C String_t* _stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1;
+IL2CPP_EXTERN_C String_t* _stringLiteral9216BDEF5172F1DBAACFFF605E8C99BD4A930973;
+IL2CPP_EXTERN_C String_t* _stringLiteral98169755957AE540EC41F2BDA298A71F9B48A4CF;
+IL2CPP_EXTERN_C String_t* _stringLiteralA71835C02B0068E7EB5DB4C34281E4F9F69A9471;
+IL2CPP_EXTERN_C String_t* _stringLiteralB7AD3BE74803C14B2CB5D2C17486D5F2138FDE60;
+IL2CPP_EXTERN_C String_t* _stringLiteralCCAC2F2A74353AA4034827863390F45ED5B5408C;
+IL2CPP_EXTERN_C String_t* _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+IL2CPP_EXTERN_C String_t* _stringLiteralEE9018F0DF2E543853969473C43BFEC053250E7E;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m2683B0F239AED56D495AACF34A30687E7580F2E5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35_TisU3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B_m6F73BA14D5CB80D4D5ACD5369B8BE4A39EE67BCA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m9676687D98DD58E02373FF0979DEF085933B9D0F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808_TisU3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93_mB94BC91A2207DCBD0B3B2A7ACF9E1E3A13712492_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m792EBDC0995FB1C8EE85CE7D614F08D953230F79_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_Create_m012D63730B8B8AE5D0740D902A328F4E0DC91891_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_Create_mA86694527610A40A01A943B16F0ECDDD8F00982D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_Create_mBF0353DFDA4F81FB5DFFF926FF206704D3AB18DF_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_SetException_m2FE876EDDC2E4F3A0CDA14E2360E2C806BF5E2B6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_SetException_mB8F5D5EF18A12CBFF3C7D54CE6382DBB1640C0FD_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_SetException_mF567C6A1FEA33A1EF9F395C24D9CD4095E2B70A6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_SetResult_mA33666F8F9751DDF31F6C4C22C991E9F4BDA52B0_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_SetResult_mF21C48FC9CEC24F4E9C5975C54F87BE9CA179046_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_SetResult_mF62BDDDE4117AA164F8FDDA8C7E9E9FE3FDD79D3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_SetStateMachine_m8889CD98833041D0F942AF4FFA070793D6A75B15_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_SetStateMachine_m9D382E265E211762EDB525CF74EBB7FA21DDDCE8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_SetStateMachine_mAD061BEAE640C56538A74B398FCF9195BCED98E4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_Start_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_mDFE79EB84AC4A6FE3B1BB4C64EF4B69B0619D968_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_Start_TisU3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93_m6C9A9DF9DDF2032AC7386665B3C3DC8BBD8CDCB2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_Start_TisU3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B_mBC297EDCFD2F9EAD5E1CF14FF6CA00B1E172C062_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_get_Task_m09169C120A259AF1F267F54C09A92B84D9832943_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_get_Task_m3BF23D7AB89EA03322E0DBC67214E4ABA61C6402_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncTaskMethodBuilder_1_get_Task_mBF376E337D4B5678E2CA85B41B527FA18E340B4A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6_TisU3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF_m2ADE794B3EFED657BA5522EF25A1195AF562C897_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AsyncVoidMethodBuilder_Start_TisU3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF_m32051F124C6BF7458690DE1B0EAD005EE8D7EFEB_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* BaseCreator__ctor_m827F5EC6C61DF648234AC57BBB6452C6EBC5856C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Add_mAA03B15A669B250362B4BFACC0CC06863094CD36_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_ContainsKey_mD848213574C438C888FE61A26CC572808248226D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m642740E088498D28484DC1CEDF07A3C2AFDF3A71_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_get_Item_mB2911BAAD47F3DBAE9A9AF40F1C2ACEC871912B3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ReflectionUtils_GetConcreteImplementationsOf_TisITextToSpeechProvider_t21ECCBBEF7A9B3113C39D71919E273890D2FF967_mC557E281CAB87F05A0A182584FE9C4C157638B5A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Resources_Load_TisTextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F_mA3B32382B318636948C52CC9A94A5F588DC74634_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ScriptableObject_CreateInstance_TisTextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F_m97A93DDF759CA08CF4CCECBD44CA7BF1976DC899_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SettingsObject_1__ctor_m5FDA94AB95229AC21C9CC889650887623C7E99EC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SettingsObject_1_get_Instance_m3126322FB5F0874A0C64CC87C6DDECB909E35D42_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Singleton_1__ctor_mAE0667ADA8CF22651A9B33AE5107E45BFB1CAB7B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Singleton_1_get_Instance_m76F1A8237FA83FEFE2EA60823CEB54D42861D841_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TaskAwaiter_1_GetResult_m46820317903FD726C7B5337DD3861F0AB0DDD6B0_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TaskAwaiter_1_GetResult_m5BC400000238AF0EF79816BFD737A06B49F25F95_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TaskAwaiter_1_GetResult_mB0D209154690F6972CF22B23275167F6A404B08B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TaskAwaiter_1_get_IsCompleted_m896CDD4304D3FD8B44E321EB886905CA845848F2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TaskAwaiter_1_get_IsCompleted_mCAA0D1EB5A6601DF81D5ED06BB0720D47C520DF9_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TaskAwaiter_1_get_IsCompleted_mF67B1777A0C12E6EEA458AA4210768AAB390F19E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Task_1_GetAwaiter_m2245DA7A0F2185DD5617D63F1544165AE6101935_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Task_1_GetAwaiter_m5ACC74BF4CDE3FBDF91F2F26DF141DD79DDEE5C0_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Task_1_GetAwaiter_m8F761484522DA81252985511926635872EA964B1_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TextToSpeechAudio_OnSelectedLocaleChanged_m0784741A9B0AA00E4E4D712046C80D7628D34631_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TextToSpeechProviderFactory_CreateProvider_mDCA130C7D38B3AEEE18DB518F0F9096E2476AD16_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TextToSpeechProviderFactory_RegisterProvider_mF21DEDDF9D8FCDE2357FDF965E5E76078E8E38C3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CConvertTextToSpeechU3Ed__2_MoveNext_mE79561215D30F00751C35920ED514E47AD9C110F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeType* ITextToSpeechProvider_t21ECCBBEF7A9B3113C39D71919E273890D2FF967_0_0_0_var;
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_com;
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_pinvoke;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+struct Exception_t_marshaled_com;
+struct Exception_t_marshaled_pinvoke;
+
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct U3CModuleU3E_tBC148F9473FF1ECCFFCB442D78982E9C83B132EB 
+{
+};
+struct Dictionary_2_t207C1A9F488C00E09528538826414BBA0834B83C  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	EntryU5BU5D_t60CCB3FB3062225C107DC096886856FE2D604D29* ____entries;
+	int32_t ____count;
+	int32_t ____freeList;
+	int32_t ____freeCount;
+	int32_t ____version;
+	RuntimeObject* ____comparer;
+	KeyCollection_tDC9A759531176631173398C3BE90C04BD664CF5D* ____keys;
+	ValueCollection_tEC20DE949D24BC8B0478ADF1A6DB9D64099703EF* ____values;
+	RuntimeObject* ____syncRoot;
+};
+struct Singleton_1_t44355ECE83F29EC98CA129FB5C0A0D5357ACD4A0  : public RuntimeObject
+{
+};
+struct Singleton_1_t280A0EEC0ACADAE3E305AEFB3F247ED72DDF2315  : public RuntimeObject
+{
+};
+struct U3CPrivateImplementationDetailsU3E_tC80B385FA233DB93014AC15393049AE5880DD7DF  : public RuntimeObject
+{
+};
+struct BaseRuntimeConfiguration_tA6534EE83E1A33162E28993006E97132522760C6  : public RuntimeObject
+{
+	RuntimeObject* ___sceneObjectRegistry;
+	RuntimeObject* ___sceneConfiguration;
+	RuntimeObject* ___U3CSerializerU3Ek__BackingField;
+	String_t* ___U3CDefaultInputActionAssetPathU3Ek__BackingField;
+	String_t* ___U3CCustomInputActionAssetPathU3Ek__BackingField;
+	InputActionAsset_tF217AC5223B4AAA46EBCB44B33E9259FB117417D* ___inputActionAsset;
+	RuntimeObject* ___U3CModesU3Ek__BackingField;
+	StepLockHandlingStrategy_tE13D1873487AA7298585D24F516EDDDD71361934* ___U3CStepLockHandlingU3Ek__BackingField;
+};
+struct Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095  : public RuntimeObject
+{
+	int32_t ___m_codePage;
+	CodePageDataItem_t52460FA30AE37F4F26ACB81055E58002262F19F2* ___dataItem;
+	bool ___m_deserializedFromEverett;
+	bool ___m_isReadOnly;
+	EncoderFallback_tD2C40CE114AA9D8E1F7196608B2D088548015293* ___encoderFallback;
+	DecoderFallback_t7324102215E4ED41EC065C02EB501CB0BC23CD90* ___decoderFallback;
+};
+struct FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788  : public RuntimeObject
+{
+	TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* ___Configuration;
+};
+struct HashAlgorithm_t299ECE61BBF4582B1F75734D43A96DDEC9B2004D  : public RuntimeObject
+{
+	bool ____disposed;
+	int32_t ___HashSizeValue;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___HashValue;
+	int32_t ___State;
+};
+struct IRuntimeConfigurationExtensions_tA7A5CBDB955F60E5BEFCE054296F02C88E1A6CB2  : public RuntimeObject
+{
+};
+struct MemberInfo_t  : public RuntimeObject
+{
+};
+struct RuntimeConfigurationExtensions_tD774A40236605AF922E674C4B618D8DA0E6DD325  : public RuntimeObject
+{
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct StringBuilder_t  : public RuntimeObject
+{
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___m_ChunkChars;
+	StringBuilder_t* ___m_ChunkPrevious;
+	int32_t ___m_ChunkLength;
+	int32_t ___m_ChunkOffset;
+	int32_t ___m_MaxCapacity;
+};
+struct Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572  : public RuntimeObject
+{
+	int32_t ___m_taskId;
+	Delegate_t* ___m_action;
+	RuntimeObject* ___m_stateObject;
+	TaskScheduler_t3F0550EBEF7C41F74EC8C08FF4BED0D8CE66006E* ___m_taskScheduler;
+	Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ___m_parent;
+	int32_t ___m_stateFlags;
+	RuntimeObject* ___m_continuationObject;
+	ContingentProperties_t3FA59480914505CEA917B1002EC675F29D0CB540* ___m_contingentProperties;
+};
+struct TextToSpeechContent_tF2835F93B28D65116117089192E9C376A3968F1F  : public RuntimeObject
+{
+};
+struct TextToSpeechUtils_t1C286A8045D648A43A4DB21C0D8B206755B93F15  : public RuntimeObject
+{
+};
+struct UnitySourceGeneratedAssemblyMonoScriptTypes_v1_t6A07DEF8414F006A7EF1B36DCB97D4FD44F09448  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct BaseCreator_t4E77E30B98D4C4108F69664AA8741F1E18EA566F  : public RuntimeObject
+{
+	Type_t* ___textToSpeechProviderType;
+};
+struct TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808 
+{
+	Task_1_t46575E75F710D631831E756B5DE20429700F6B95* ___m_task;
+};
+struct TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6 
+{
+	Task_1_t290EA9539222B740AC917B9AB459B4F252E537C1* ___m_task;
+};
+struct TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35 
+{
+	Task_1_t824317F4B958F7512E8F7300511752937A6C6043* ___m_task;
+};
+struct TaskAwaiter_1_t0B808409CD8201F13AAC85F29D646518C4857BEA 
+{
+	Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2* ___m_task;
+};
+struct Task_1_t46575E75F710D631831E756B5DE20429700F6B95  : public Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___m_result;
+};
+struct Task_1_t290EA9539222B740AC917B9AB459B4F252E537C1  : public Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572
+{
+	AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___m_result;
+};
+struct Task_1_t824317F4B958F7512E8F7300511752937A6C6043  : public Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572
+{
+	bool ___m_result;
+};
+struct AsyncMethodBuilderCore_tD5ABB3A2536319A3345B32A5481E37E23DD8CEDF 
+{
+	RuntimeObject* ___m_stateMachine;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___m_defaultContextAction;
+};
+struct AsyncMethodBuilderCore_tD5ABB3A2536319A3345B32A5481E37E23DD8CEDF_marshaled_pinvoke
+{
+	RuntimeObject* ___m_stateMachine;
+	Il2CppMethodPointer ___m_defaultContextAction;
+};
+struct AsyncMethodBuilderCore_tD5ABB3A2536319A3345B32A5481E37E23DD8CEDF_marshaled_com
+{
+	RuntimeObject* ___m_stateMachine;
+	Il2CppMethodPointer ___m_defaultContextAction;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
+{
+	uint8_t ___m_value;
+};
+struct Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175 
+{
+	int16_t ___m_value;
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct LocaleIdentifier_t1C6758D6E05D8D5DBCD7FFEC16E8E55547595C18 
+{
+	String_t* ___m_Code;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___m_CultureInfo;
+};
+struct LocaleIdentifier_t1C6758D6E05D8D5DBCD7FFEC16E8E55547595C18_marshaled_pinvoke
+{
+	char* ___m_Code;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_pinvoke* ___m_CultureInfo;
+};
+struct LocaleIdentifier_t1C6758D6E05D8D5DBCD7FFEC16E8E55547595C18_marshaled_com
+{
+	Il2CppChar* ___m_Code;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_com* ___m_CultureInfo;
+};
+struct MD5_t808E6AE387D5FCC368DBB86576572C1564D17E5A  : public HashAlgorithm_t299ECE61BBF4582B1F75734D43A96DDEC9B2004D
+{
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D  : public TextToSpeechContent_tF2835F93B28D65116117089192E9C376A3968F1F
+{
+	bool ___isLoading;
+	String_t* ___text;
+	AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___U3CAudioClipU3Ek__BackingField;
+};
+struct TextToSpeechProviderFactory_tEC7E017208D7F8B3BA5979232DFDE02996A68361  : public Singleton_1_t280A0EEC0ACADAE3E305AEFB3F247ED72DDF2315
+{
+	Dictionary_2_t207C1A9F488C00E09528538826414BBA0834B83C* ___registeredProvider;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D1179_t9D6B5101EBEC6B74F46006270A4F3AB82F06C27E 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D1179_t9D6B5101EBEC6B74F46006270A4F3AB82F06C27E__padding[1179];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D1281_t41D6E64DA8DF1139DCDAAC629447E8A1B5959812 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D1281_t41D6E64DA8DF1139DCDAAC629447E8A1B5959812__padding[1281];
+	};
+};
+#pragma pack(pop, tp)
+struct MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE 
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___FilePathsData;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	bool ___IsEditorOnly;
+};
+struct MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE_marshaled_pinvoke
+{
+	Il2CppSafeArray* ___FilePathsData;
+	Il2CppSafeArray* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	int32_t ___IsEditorOnly;
+};
+struct MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE_marshaled_com
+{
+	Il2CppSafeArray* ___FilePathsData;
+	Il2CppSafeArray* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	int32_t ___IsEditorOnly;
+};
+struct AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81 
+{
+	AsyncMethodBuilderCore_tD5ABB3A2536319A3345B32A5481E37E23DD8CEDF ___m_coreState;
+	Task_1_t46575E75F710D631831E756B5DE20429700F6B95* ___m_task;
+};
+struct AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF 
+{
+	AsyncMethodBuilderCore_tD5ABB3A2536319A3345B32A5481E37E23DD8CEDF ___m_coreState;
+	Task_1_t290EA9539222B740AC917B9AB459B4F252E537C1* ___m_task;
+};
+struct AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA 
+{
+	AsyncMethodBuilderCore_tD5ABB3A2536319A3345B32A5481E37E23DD8CEDF ___m_coreState;
+	Task_1_t824317F4B958F7512E8F7300511752937A6C6043* ___m_task;
+};
+struct AsyncTaskMethodBuilder_1_tE810F083929D7952F192036D298085BD4B048AD0 
+{
+	AsyncMethodBuilderCore_tD5ABB3A2536319A3345B32A5481E37E23DD8CEDF ___m_coreState;
+	Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2* ___m_task;
+};
+struct AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D 
+{
+	SynchronizationContext_tCDB842BBE53B050802CBBB59C6E6DC45B5B06DC0* ___m_synchronizationContext;
+	AsyncMethodBuilderCore_tD5ABB3A2536319A3345B32A5481E37E23DD8CEDF ___m_coreState;
+	Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ___m_task;
+};
+struct AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D_marshaled_pinvoke
+{
+	SynchronizationContext_tCDB842BBE53B050802CBBB59C6E6DC45B5B06DC0* ___m_synchronizationContext;
+	AsyncMethodBuilderCore_tD5ABB3A2536319A3345B32A5481E37E23DD8CEDF_marshaled_pinvoke ___m_coreState;
+	Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ___m_task;
+};
+struct AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D_marshaled_com
+{
+	SynchronizationContext_tCDB842BBE53B050802CBBB59C6E6DC45B5B06DC0* ___m_synchronizationContext;
+	AsyncMethodBuilderCore_tD5ABB3A2536319A3345B32A5481E37E23DD8CEDF_marshaled_com ___m_coreState;
+	Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ___m_task;
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Exception_t  : public RuntimeObject
+{
+	String_t* ____className;
+	String_t* ____message;
+	RuntimeObject* ____data;
+	Exception_t* ____innerException;
+	String_t* ____helpURL;
+	RuntimeObject* ____stackTrace;
+	String_t* ____stackTraceString;
+	String_t* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	RuntimeObject* ____dynamicMethods;
+	int32_t ____HResult;
+	String_t* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_pinvoke
+{
+	char* ____className;
+	char* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_pinvoke* ____innerException;
+	char* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	char* ____stackTraceString;
+	char* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	char* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_com
+{
+	Il2CppChar* ____className;
+	Il2CppChar* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_com* ____innerException;
+	Il2CppChar* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	Il2CppChar* ____stackTraceString;
+	Il2CppChar* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	Il2CppChar* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 
+{
+	intptr_t ___value;
+};
+struct RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B 
+{
+	intptr_t ___value;
+};
+struct AudioResource_t35B84706031E4F08C928B1640B804839F4B6500A  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_pinvoke : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_com : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+};
+struct Type_t  : public MemberInfo_t
+{
+	RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ____impl;
+};
+struct UnableToParseAudioFormatException_tAE27AF125BFDA9961EC01EDC0FAE024603A8D626  : public Exception_t
+{
+};
+struct U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5 
+{
+	int32_t ___U3CU3E1__state;
+	AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF ___U3CU3Et__builder;
+	FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788* ___U3CU3E4__this;
+	String_t* ___text;
+	Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9* ___locale;
+	String_t* ___U3CfilePathU3E5__2;
+	TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35 ___U3CU3Eu__1;
+	TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808 ___U3CU3Eu__2;
+	TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6 ___U3CU3Eu__3;
+};
+struct U3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93 
+{
+	int32_t ___U3CU3E1__state;
+	AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81 ___U3CU3Et__builder;
+	String_t* ___filePath;
+	TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808 ___U3CU3Eu__1;
+};
+struct U3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B 
+{
+	int32_t ___U3CU3E1__state;
+	AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA ___U3CU3Et__builder;
+	String_t* ___filePath;
+	TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35 ___U3CU3Eu__1;
+};
+struct CouldNotLoadAudioFileException_t38D8BE37A0E5DC53B9B9DE38A6BB47C2A50F6E35  : public Exception_t
+{
+};
+struct U3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF 
+{
+	int32_t ___U3CU3E1__state;
+	AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D ___U3CU3Et__builder;
+	TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* ___U3CU3E4__this;
+	TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6 ___U3CU3Eu__1;
+};
+struct InvalidProviderException_t1E120054284844CBAC1E9F71CDB9B4FF0DF648CF  : public Exception_t
+{
+};
+struct NoConfigurationFoundException_t728FF809CE0803B5EECC9D2F4B0963B191D3BC44  : public Exception_t
+{
+};
+struct NoMatchingProviderFoundException_tF29724F243F43D010076DA4B50CC1FBA10786703  : public Exception_t
+{
+};
+struct Action_1_t55C64C85A9D0051A87CCECD2C9B66D12616ECC38  : public MulticastDelegate_t
+{
+};
+struct SettingsObject_1_t0DA827A5693810B94B6B738D5145E960BEB5DB17  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+};
+struct SettingsObject_1_tD736F721006CAE1F5D1FEA89CB9804F83578C2BD  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+};
+struct AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20  : public AudioResource_t35B84706031E4F08C928B1640B804839F4B6500A
+{
+	PCMReaderCallback_t3396D9613664F0AFF65FB91018FD0F901CC16F1E* ___m_PCMReaderCallback;
+	PCMSetPositionCallback_t8D7135A2FB40647CAEC93F5254AD59E18DEB6072* ___m_PCMSetPositionCallback;
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+	LocaleIdentifier_t1C6758D6E05D8D5DBCD7FFEC16E8E55547595C18 ___m_Identifier;
+	MetadataCollection_t79AF57BE506FF84FEF50E610C73ED4CA6D015CE0* ___m_Metadata;
+	String_t* ___m_LocaleName;
+	String_t* ___m_CustomFormatCultureCode;
+	bool ___m_UseCustomFormatter;
+	uint16_t ___m_SortOrder;
+	RuntimeObject* ___m_Formatter;
+};
+struct LanguageSettings_t644A5BE8AE6ECE199004889174DFBC0169D2DD13  : public SettingsObject_1_t0DA827A5693810B94B6B738D5145E960BEB5DB17
+{
+	String_t* ___ApplicationLanguage;
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F  : public SettingsObject_1_tD736F721006CAE1F5D1FEA89CB9804F83578C2BD
+{
+	String_t* ___Provider;
+	String_t* ___Language;
+	String_t* ___Voice;
+	String_t* ___StreamingAssetCacheDirectoryName;
+	String_t* ___Auth;
+};
+struct RuntimeConfigurator_t23F3F8F041885DA6CBF963E065020FB1A77C7478  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	String_t* ___runtimeConfigurationName;
+	String_t* ___selectedProcessStreamingAssetsPath;
+	String_t* ___processStringLocalizationTable;
+	BaseRuntimeConfiguration_tA6534EE83E1A33162E28993006E97132522760C6* ___runtimeConfiguration;
+};
+struct Singleton_1_t44355ECE83F29EC98CA129FB5C0A0D5357ACD4A0_StaticFields
+{
+	RuntimeObject* ___instance;
+};
+struct Singleton_1_t280A0EEC0ACADAE3E305AEFB3F247ED72DDF2315_StaticFields
+{
+	TextToSpeechProviderFactory_tEC7E017208D7F8B3BA5979232DFDE02996A68361* ___instance;
+};
+struct U3CPrivateImplementationDetailsU3E_tC80B385FA233DB93014AC15393049AE5880DD7DF_StaticFields
+{
+	__StaticArrayInitTypeSizeU3D1179_t9D6B5101EBEC6B74F46006270A4F3AB82F06C27E ___0B1346C81644816C7140E27723A4B38C6F16E6683C829E74157E2FCBC9E93F79;
+	__StaticArrayInitTypeSizeU3D1281_t41D6E64DA8DF1139DCDAAC629447E8A1B5959812 ___511CC909A905ED7920B2F313C89178F1B751F2DB70CA58C8371C14FFB07E27BA;
+};
+struct Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095_StaticFields
+{
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___defaultEncoding;
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___unicodeEncoding;
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___bigEndianUnicode;
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___utf7Encoding;
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___utf8Encoding;
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___utf32Encoding;
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___asciiEncoding;
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___latin1Encoding;
+	Dictionary_2_t87EDE08B2E48F793A22DE50D6B3CC2E7EBB2DB54* ___encodings;
+	RuntimeObject* ___s_InternalSyncObject;
+};
+struct IRuntimeConfigurationExtensions_tA7A5CBDB955F60E5BEFCE054296F02C88E1A6CB2_StaticFields
+{
+	TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* ___textToSpeechConfiguration;
+};
+struct RuntimeConfigurationExtensions_tD774A40236605AF922E674C4B618D8DA0E6DD325_StaticFields
+{
+	TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* ___textToSpeechConfiguration;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct Task_1_t46575E75F710D631831E756B5DE20429700F6B95_StaticFields
+{
+	TaskFactory_1_tE78D5901E25DE030D64ED783B6E0BED8282D0148* ___s_defaultFactory;
+};
+struct Task_1_t290EA9539222B740AC917B9AB459B4F252E537C1_StaticFields
+{
+	TaskFactory_1_t2F129C7FB63369D7A8C2092E8A8984194C81BAB8* ___s_defaultFactory;
+};
+struct Task_1_t824317F4B958F7512E8F7300511752937A6C6043_StaticFields
+{
+	TaskFactory_1_tFAEAC22A1E986463E6956C344A78A7C7197288E0* ___s_defaultFactory;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81_StaticFields
+{
+	Task_1_t46575E75F710D631831E756B5DE20429700F6B95* ___s_defaultResultTask;
+};
+struct AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF_StaticFields
+{
+	Task_1_t290EA9539222B740AC917B9AB459B4F252E537C1* ___s_defaultResultTask;
+};
+struct AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA_StaticFields
+{
+	Task_1_t824317F4B958F7512E8F7300511752937A6C6043* ___s_defaultResultTask;
+};
+struct AsyncTaskMethodBuilder_1_tE810F083929D7952F192036D298085BD4B048AD0_StaticFields
+{
+	Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2* ___s_defaultResultTask;
+};
+struct Exception_t_StaticFields
+{
+	RuntimeObject* ___s_EDILock;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
+};
+struct Type_t_StaticFields
+{
+	Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235* ___s_defaultBinder;
+	Il2CppChar ___Delimiter;
+	TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* ___EmptyTypes;
+	RuntimeObject* ___Missing;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterAttribute;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterName;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterNameIgnoreCase;
+};
+struct SettingsObject_1_tD736F721006CAE1F5D1FEA89CB9804F83578C2BD_StaticFields
+{
+	TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* ___instance;
+};
+struct RuntimeConfigurator_t23F3F8F041885DA6CBF963E065020FB1A77C7478_StaticFields
+{
+	EventHandler_1_t4966B01DE51E4BDC24031A43E874165730585144* ___ModeChanged;
+	EventHandler_1_tF2D41B212D800E7E7D00F9BDEA817E57153988BF* ___RuntimeConfigurationChanged;
+	RuntimeConfigurator_t23F3F8F041885DA6CBF963E065020FB1A77C7478* ___instance;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031  : public RuntimeArray
+{
+	ALIGN_FIELD (8) uint8_t m_Items[1];
+
+	inline uint8_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, uint8_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline uint8_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, uint8_t value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C  : public RuntimeArray
+{
+	ALIGN_FIELD (8) float m_Items[1];
+
+	inline float GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline float* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, float value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline float GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline float* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, float value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918  : public RuntimeArray
+{
+	ALIGN_FIELD (8) RuntimeObject* m_Items[1];
+
+	inline RuntimeObject* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline RuntimeObject** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, RuntimeObject* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline RuntimeObject* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline RuntimeObject** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, RuntimeObject* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AsyncTaskMethodBuilder_1_tE810F083929D7952F192036D298085BD4B048AD0 AsyncTaskMethodBuilder_1_Create_m6A59453D00C0143F178809ADFD98C90E8C291ABB_gshared (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncTaskMethodBuilder_1_Start_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_mE20E0D2987F4BD051A37417A052BB23AD0FDDBEC_gshared (AsyncTaskMethodBuilder_1_tE810F083929D7952F192036D298085BD4B048AD0* __this, U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5* ___0_stateMachine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2* AsyncTaskMethodBuilder_1_get_Task_mEA092EC6F1324A9D694CF6056FA8583F2A2BDC89_gshared (AsyncTaskMethodBuilder_1_tE810F083929D7952F192036D298085BD4B048AD0* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncTaskMethodBuilder_1_Start_TisU3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93_m4A1EBBD0E0DDDE83374FD373C4C64A43A5A9E59E_gshared (AsyncTaskMethodBuilder_1_tE810F083929D7952F192036D298085BD4B048AD0* __this, U3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93* ___0_stateMachine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA AsyncTaskMethodBuilder_1_Create_mA86694527610A40A01A943B16F0ECDDD8F00982D_gshared (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncTaskMethodBuilder_1_Start_TisU3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B_mBC297EDCFD2F9EAD5E1CF14FF6CA00B1E172C062_gshared (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* __this, U3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B* ___0_stateMachine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t824317F4B958F7512E8F7300511752937A6C6043* AsyncTaskMethodBuilder_1_get_Task_m09169C120A259AF1F267F54C09A92B84D9832943_gshared (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35 Task_1_GetAwaiter_m2245DA7A0F2185DD5617D63F1544165AE6101935_gshared (Task_1_t824317F4B958F7512E8F7300511752937A6C6043* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TaskAwaiter_1_get_IsCompleted_mCAA0D1EB5A6601DF81D5ED06BB0720D47C520DF9_gshared (TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m99042CCC1CFC13067944424C18BBD08E7FA2604E_gshared (AsyncTaskMethodBuilder_1_tE810F083929D7952F192036D298085BD4B048AD0* __this, TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35* ___0_awaiter, U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5* ___1_stateMachine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TaskAwaiter_1_GetResult_mB0D209154690F6972CF22B23275167F6A404B08B_gshared (TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TaskAwaiter_1_t0B808409CD8201F13AAC85F29D646518C4857BEA Task_1_GetAwaiter_mD80ED263BF3F1F8DBDBD177BA3401A0AAAFA38E3_gshared (Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TaskAwaiter_1_get_IsCompleted_mEEBB09E26F4165A0F864D92E1890CFCD2C8CFD54_gshared (TaskAwaiter_1_t0B808409CD8201F13AAC85F29D646518C4857BEA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t0B808409CD8201F13AAC85F29D646518C4857BEA_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m313F021EA4F6A51B6BA781CD5DDC8F096C032F8C_gshared (AsyncTaskMethodBuilder_1_tE810F083929D7952F192036D298085BD4B048AD0* __this, TaskAwaiter_1_t0B808409CD8201F13AAC85F29D646518C4857BEA* ___0_awaiter, U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5* ___1_stateMachine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TaskAwaiter_1_GetResult_mA4A8A1F43A456B40DDA251D00026C60919AED85B_gshared (TaskAwaiter_1_t0B808409CD8201F13AAC85F29D646518C4857BEA* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Singleton_1_get_Instance_m9FAFF5C248224AED9C1A4C4CC1245AC6EEA47DC0_gshared_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncTaskMethodBuilder_1_SetException_mC2F74B26F5303F9F960965220E2866D777F1A5C6_gshared (AsyncTaskMethodBuilder_1_tE810F083929D7952F192036D298085BD4B048AD0* __this, Exception_t* ___0_exception, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncTaskMethodBuilder_1_SetResult_m0D83195F995F9825D7A6DCDC3835D6917C43B5A6_gshared (AsyncTaskMethodBuilder_1_tE810F083929D7952F192036D298085BD4B048AD0* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncTaskMethodBuilder_1_SetStateMachine_m3BE54983634ABF5BE05200C7894AD0F9F20BDD65_gshared (AsyncTaskMethodBuilder_1_tE810F083929D7952F192036D298085BD4B048AD0* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t0B808409CD8201F13AAC85F29D646518C4857BEA_TisU3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93_m296393773282C8169D19423EA3F41891743A198B_gshared (AsyncTaskMethodBuilder_1_tE810F083929D7952F192036D298085BD4B048AD0* __this, TaskAwaiter_1_t0B808409CD8201F13AAC85F29D646518C4857BEA* ___0_awaiter, U3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93* ___1_stateMachine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35_TisU3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B_m6F73BA14D5CB80D4D5ACD5369B8BE4A39EE67BCA_gshared (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* __this, TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35* ___0_awaiter, U3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B* ___1_stateMachine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncTaskMethodBuilder_1_SetException_mB8F5D5EF18A12CBFF3C7D54CE6382DBB1640C0FD_gshared (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* __this, Exception_t* ___0_exception, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncTaskMethodBuilder_1_SetResult_mF21C48FC9CEC24F4E9C5975C54F87BE9CA179046_gshared (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* __this, bool ___0_result, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncTaskMethodBuilder_1_SetStateMachine_m9D382E265E211762EDB525CF74EBB7FA21DDDCE8_gshared (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SettingsObject_1__ctor_mC233154FBD41DE9055BCFDA159FB548D8826F0FE_gshared (SettingsObject_1_tADAE7515A9E8A429CD37BD66B2522D374E03E557* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Resources_Load_TisRuntimeObject_mD1AF6299B14F87ED1D1A6199A51480919F7C79D7_gshared (String_t* ___0_path, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ScriptableObject_CreateInstance_TisRuntimeObject_mC07BE383F5EF546F4191035A679930852BC19BDA_gshared (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Singleton_1__ctor_m055B401447074CDD3F06ECA2CCEE699DDB431C3B_gshared (Singleton_1_t44355ECE83F29EC98CA129FB5C0A0D5357ACD4A0* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ReflectionUtils_GetConcreteImplementationsOf_TisRuntimeObject_m9507C7E6217E9D0EE55672BF2B062DC09AFFF846_gshared (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_Add_m93FFFABE8FCE7FA9793F0915E2A8842C7CD0C0C1_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, RuntimeObject* ___0_key, RuntimeObject* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_ContainsKey_m703047C213F7AB55C9DC346596287773A1F670CD_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, RuntimeObject* ___0_key, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Dictionary_2_get_Item_m4AAAECBE902A211BF2126E6AFA280AEF73A3E0D6_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, RuntimeObject* ___0_key, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m2E1DFA67718FC1A0B6E5DFEB78831FFE9C059EB4_gshared (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_Start_TisU3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF_m32051F124C6BF7458690DE1B0EAD005EE8D7EFEB_gshared (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, U3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF* ___0_stateMachine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SettingsObject_1_get_Instance_mADD4AC5D04FD5452594B8D4C6E0EC46B2517936B_gshared (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t0B808409CD8201F13AAC85F29D646518C4857BEA_TisU3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF_m3F93C5AB5F2C07D43656C934D4C6B90F515F06C4_gshared (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, TaskAwaiter_1_t0B808409CD8201F13AAC85F29D646518C4857BEA* ___0_awaiter, U3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF* ___1_stateMachine, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B (RuntimeArray* ___0_array, RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 ___1_fldHandle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* TextToSpeechConfiguration_LoadConfiguration_m3DBAAB33AEC1E8E127BCE3A8D6A8EC368E60B7CD (const RuntimeMethod* method) ;
+inline AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF AsyncTaskMethodBuilder_1_Create_mBF0353DFDA4F81FB5DFFF926FF206704D3AB18DF (const RuntimeMethod* method)
+{
+	return ((  AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF (*) (const RuntimeMethod*))AsyncTaskMethodBuilder_1_Create_m6A59453D00C0143F178809ADFD98C90E8C291ABB_gshared)(method);
+}
+inline void AsyncTaskMethodBuilder_1_Start_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_mDFE79EB84AC4A6FE3B1BB4C64EF4B69B0619D968 (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF* __this, U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5* ___0_stateMachine, const RuntimeMethod* method)
+{
+	((  void (*) (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF*, U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5*, const RuntimeMethod*))AsyncTaskMethodBuilder_1_Start_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_mE20E0D2987F4BD051A37417A052BB23AD0FDDBEC_gshared)(__this, ___0_stateMachine, method);
+}
+inline Task_1_t290EA9539222B740AC917B9AB459B4F252E537C1* AsyncTaskMethodBuilder_1_get_Task_m3BF23D7AB89EA03322E0DBC67214E4ABA61C6402 (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF* __this, const RuntimeMethod* method)
+{
+	return ((  Task_1_t290EA9539222B740AC917B9AB459B4F252E537C1* (*) (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF*, const RuntimeMethod*))AsyncTaskMethodBuilder_1_get_Task_mEA092EC6F1324A9D694CF6056FA8583F2A2BDC89_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B (String_t* ___0_str0, String_t* ___1_str1, String_t* ___2_str2, const RuntimeMethod* method) ;
+inline AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81 AsyncTaskMethodBuilder_1_Create_m012D63730B8B8AE5D0740D902A328F4E0DC91891 (const RuntimeMethod* method)
+{
+	return ((  AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81 (*) (const RuntimeMethod*))AsyncTaskMethodBuilder_1_Create_m6A59453D00C0143F178809ADFD98C90E8C291ABB_gshared)(method);
+}
+inline void AsyncTaskMethodBuilder_1_Start_TisU3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93_m6C9A9DF9DDF2032AC7386665B3C3DC8BBD8CDCB2 (AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81* __this, U3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93* ___0_stateMachine, const RuntimeMethod* method)
+{
+	((  void (*) (AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81*, U3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93*, const RuntimeMethod*))AsyncTaskMethodBuilder_1_Start_TisU3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93_m4A1EBBD0E0DDDE83374FD373C4C64A43A5A9E59E_gshared)(__this, ___0_stateMachine, method);
+}
+inline Task_1_t46575E75F710D631831E756B5DE20429700F6B95* AsyncTaskMethodBuilder_1_get_Task_mBF376E337D4B5678E2CA85B41B527FA18E340B4A (AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81* __this, const RuntimeMethod* method)
+{
+	return ((  Task_1_t46575E75F710D631831E756B5DE20429700F6B95* (*) (AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81*, const RuntimeMethod*))AsyncTaskMethodBuilder_1_get_Task_mEA092EC6F1324A9D694CF6056FA8583F2A2BDC89_gshared)(__this, method);
+}
+inline AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA AsyncTaskMethodBuilder_1_Create_mA86694527610A40A01A943B16F0ECDDD8F00982D (const RuntimeMethod* method)
+{
+	return ((  AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA (*) (const RuntimeMethod*))AsyncTaskMethodBuilder_1_Create_mA86694527610A40A01A943B16F0ECDDD8F00982D_gshared)(method);
+}
+inline void AsyncTaskMethodBuilder_1_Start_TisU3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B_mBC297EDCFD2F9EAD5E1CF14FF6CA00B1E172C062 (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* __this, U3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B* ___0_stateMachine, const RuntimeMethod* method)
+{
+	((  void (*) (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA*, U3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B*, const RuntimeMethod*))AsyncTaskMethodBuilder_1_Start_TisU3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B_mBC297EDCFD2F9EAD5E1CF14FF6CA00B1E172C062_gshared)(__this, ___0_stateMachine, method);
+}
+inline Task_1_t824317F4B958F7512E8F7300511752937A6C6043* AsyncTaskMethodBuilder_1_get_Task_m09169C120A259AF1F267F54C09A92B84D9832943 (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* __this, const RuntimeMethod* method)
+{
+	return ((  Task_1_t824317F4B958F7512E8F7300511752937A6C6043* (*) (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA*, const RuntimeMethod*))AsyncTaskMethodBuilder_1_get_Task_m09169C120A259AF1F267F54C09A92B84D9832943_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F (Exception_t* __this, String_t* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Exception__ctor_m9BC141AAB08F47C34B7ED40C1A6C0C1ADDEC5CB3 (Exception_t* __this, String_t* ___0_message, Exception_t* ___1_innerException, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TextToSpeechUtils_GetUniqueTextToSpeechFilename_m85B7B48280D09335A860C8BBF0FA71A108E824B8 (TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* ___0_configuration, String_t* ___1_text, Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9* ___2_locale, String_t* ___3_format, const RuntimeMethod* method) ;
+inline TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35 Task_1_GetAwaiter_m2245DA7A0F2185DD5617D63F1544165AE6101935 (Task_1_t824317F4B958F7512E8F7300511752937A6C6043* __this, const RuntimeMethod* method)
+{
+	return ((  TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35 (*) (Task_1_t824317F4B958F7512E8F7300511752937A6C6043*, const RuntimeMethod*))Task_1_GetAwaiter_m2245DA7A0F2185DD5617D63F1544165AE6101935_gshared)(__this, method);
+}
+inline bool TaskAwaiter_1_get_IsCompleted_mCAA0D1EB5A6601DF81D5ED06BB0720D47C520DF9 (TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35*, const RuntimeMethod*))TaskAwaiter_1_get_IsCompleted_mCAA0D1EB5A6601DF81D5ED06BB0720D47C520DF9_gshared)(__this, method);
+}
+inline void AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m2683B0F239AED56D495AACF34A30687E7580F2E5 (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF* __this, TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35* ___0_awaiter, U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5* ___1_stateMachine, const RuntimeMethod* method)
+{
+	((  void (*) (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF*, TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35*, U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5*, const RuntimeMethod*))AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m99042CCC1CFC13067944424C18BBD08E7FA2604E_gshared)(__this, ___0_awaiter, ___1_stateMachine, method);
+}
+inline bool TaskAwaiter_1_GetResult_mB0D209154690F6972CF22B23275167F6A404B08B (TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35*, const RuntimeMethod*))TaskAwaiter_1_GetResult_mB0D209154690F6972CF22B23275167F6A404B08B_gshared)(__this, method);
+}
+inline TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808 Task_1_GetAwaiter_m5ACC74BF4CDE3FBDF91F2F26DF141DD79DDEE5C0 (Task_1_t46575E75F710D631831E756B5DE20429700F6B95* __this, const RuntimeMethod* method)
+{
+	return ((  TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808 (*) (Task_1_t46575E75F710D631831E756B5DE20429700F6B95*, const RuntimeMethod*))Task_1_GetAwaiter_mD80ED263BF3F1F8DBDBD177BA3401A0AAAFA38E3_gshared)(__this, method);
+}
+inline bool TaskAwaiter_1_get_IsCompleted_m896CDD4304D3FD8B44E321EB886905CA845848F2 (TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808*, const RuntimeMethod*))TaskAwaiter_1_get_IsCompleted_mEEBB09E26F4165A0F864D92E1890CFCD2C8CFD54_gshared)(__this, method);
+}
+inline void AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m9676687D98DD58E02373FF0979DEF085933B9D0F (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF* __this, TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808* ___0_awaiter, U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5* ___1_stateMachine, const RuntimeMethod* method)
+{
+	((  void (*) (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF*, TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808*, U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5*, const RuntimeMethod*))AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t0B808409CD8201F13AAC85F29D646518C4857BEA_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m313F021EA4F6A51B6BA781CD5DDC8F096C032F8C_gshared)(__this, ___0_awaiter, ___1_stateMachine, method);
+}
+inline ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* TaskAwaiter_1_GetResult_m46820317903FD726C7B5337DD3861F0AB0DDD6B0 (TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808* __this, const RuntimeMethod* method)
+{
+	return ((  ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* (*) (TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808*, const RuntimeMethod*))TaskAwaiter_1_GetResult_mA4A8A1F43A456B40DDA251D00026C60919AED85B_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* TextToSpeechUtils_ShortsInByteArrayToFloats_mA1A6DA924880F06508B29DE357EC3428D6A47A0D (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_shorts, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* AudioClip_Create_mE8111F06981E42666B6A9A59D0A3EBE002D2CDFB (String_t* ___0_name, int32_t ___1_lengthSamples, int32_t ___2_channels, int32_t ___3_frequency, bool ___4_stream, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioClip_SetData_m7B473C614C11953D746770F4F89B44600B5A6AF3 (AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* __this, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_data, int32_t ___1_offsetSamples, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+inline TextToSpeechProviderFactory_tEC7E017208D7F8B3BA5979232DFDE02996A68361* Singleton_1_get_Instance_m76F1A8237FA83FEFE2EA60823CEB54D42861D841_inline (const RuntimeMethod* method)
+{
+	return ((  TextToSpeechProviderFactory_tEC7E017208D7F8B3BA5979232DFDE02996A68361* (*) (const RuntimeMethod*))Singleton_1_get_Instance_m9FAFF5C248224AED9C1A4C4CC1245AC6EEA47DC0_gshared_inline)(method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TextToSpeechProviderFactory_CreateProvider_m8BD567EDD395F4898AE33DE54076FBCB300493B2 (TextToSpeechProviderFactory_tEC7E017208D7F8B3BA5979232DFDE02996A68361* __this, const RuntimeMethod* method) ;
+inline TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6 Task_1_GetAwaiter_m8F761484522DA81252985511926635872EA964B1 (Task_1_t290EA9539222B740AC917B9AB459B4F252E537C1* __this, const RuntimeMethod* method)
+{
+	return ((  TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6 (*) (Task_1_t290EA9539222B740AC917B9AB459B4F252E537C1*, const RuntimeMethod*))Task_1_GetAwaiter_mD80ED263BF3F1F8DBDBD177BA3401A0AAAFA38E3_gshared)(__this, method);
+}
+inline bool TaskAwaiter_1_get_IsCompleted_mF67B1777A0C12E6EEA458AA4210768AAB390F19E (TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6*, const RuntimeMethod*))TaskAwaiter_1_get_IsCompleted_mEEBB09E26F4165A0F864D92E1890CFCD2C8CFD54_gshared)(__this, method);
+}
+inline void AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m792EBDC0995FB1C8EE85CE7D614F08D953230F79 (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF* __this, TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6* ___0_awaiter, U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5* ___1_stateMachine, const RuntimeMethod* method)
+{
+	((  void (*) (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF*, TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6*, U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5*, const RuntimeMethod*))AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t0B808409CD8201F13AAC85F29D646518C4857BEA_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m313F021EA4F6A51B6BA781CD5DDC8F096C032F8C_gshared)(__this, ___0_awaiter, ___1_stateMachine, method);
+}
+inline AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* TaskAwaiter_1_GetResult_m5BC400000238AF0EF79816BFD737A06B49F25F95 (TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6* __this, const RuntimeMethod* method)
+{
+	return ((  AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* (*) (TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6*, const RuntimeMethod*))TaskAwaiter_1_GetResult_mA4A8A1F43A456B40DDA251D00026C60919AED85B_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CouldNotLoadAudioFileException__ctor_mADFAA8702A10F5F48997F819DEDB5FAA3DC99525 (CouldNotLoadAudioFileException_t38D8BE37A0E5DC53B9B9DE38A6BB47C2A50F6E35* __this, String_t* ___0_msg, const RuntimeMethod* method) ;
+inline void AsyncTaskMethodBuilder_1_SetException_m2FE876EDDC2E4F3A0CDA14E2360E2C806BF5E2B6 (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF* __this, Exception_t* ___0_exception, const RuntimeMethod* method)
+{
+	((  void (*) (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF*, Exception_t*, const RuntimeMethod*))AsyncTaskMethodBuilder_1_SetException_mC2F74B26F5303F9F960965220E2866D777F1A5C6_gshared)(__this, ___0_exception, method);
+}
+inline void AsyncTaskMethodBuilder_1_SetResult_mF62BDDDE4117AA164F8FDDA8C7E9E9FE3FDD79D3 (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF* __this, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_result, const RuntimeMethod* method)
+{
+	((  void (*) (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF*, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*, const RuntimeMethod*))AsyncTaskMethodBuilder_1_SetResult_m0D83195F995F9825D7A6DCDC3835D6917C43B5A6_gshared)(__this, ___0_result, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConvertTextToSpeechU3Ed__2_MoveNext_mE79561215D30F00751C35920ED514E47AD9C110F (U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5* __this, const RuntimeMethod* method) ;
+inline void AsyncTaskMethodBuilder_1_SetStateMachine_m8889CD98833041D0F942AF4FFA070793D6A75B15 (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
+{
+	((  void (*) (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF*, RuntimeObject*, const RuntimeMethod*))AsyncTaskMethodBuilder_1_SetStateMachine_m3BE54983634ABF5BE05200C7894AD0F9F20BDD65_gshared)(__this, ___0_stateMachine, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConvertTextToSpeechU3Ed__2_SetStateMachine_m464819641D2EA5F3CBA8464F1CB98E6F75872781 (U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Application_get_isPlaying_m25B0ABDFEF54F5370CD3F263A813540843D00F34 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t46575E75F710D631831E756B5DE20429700F6B95* FileManager_Read_mBD428D42D4F59B5B24F136E661FC2D0DABFEAFE4 (String_t* ___0_filePath, const RuntimeMethod* method) ;
+inline void AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808_TisU3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93_mB94BC91A2207DCBD0B3B2A7ACF9E1E3A13712492 (AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81* __this, TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808* ___0_awaiter, U3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93* ___1_stateMachine, const RuntimeMethod* method)
+{
+	((  void (*) (AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81*, TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808*, U3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93*, const RuntimeMethod*))AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t0B808409CD8201F13AAC85F29D646518C4857BEA_TisU3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93_m296393773282C8169D19423EA3F41891743A198B_gshared)(__this, ___0_awaiter, ___1_stateMachine, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Application_get_streamingAssetsPath_mB904BCD9A7A4F18A52C175DE4A81F5DC3010CDB5 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Path_Combine_m1ADAC05CDA2D1D61B172DF65A81E86592696BEAE (String_t* ___0_path1, String_t* ___1_path2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* File_ReadAllBytes_m704CBBA3F130C94F5A3E0BE2A93D9E9D79DC3E24 (String_t* ___0_path, const RuntimeMethod* method) ;
+inline void AsyncTaskMethodBuilder_1_SetException_mF567C6A1FEA33A1EF9F395C24D9CD4095E2B70A6 (AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81* __this, Exception_t* ___0_exception, const RuntimeMethod* method)
+{
+	((  void (*) (AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81*, Exception_t*, const RuntimeMethod*))AsyncTaskMethodBuilder_1_SetException_mC2F74B26F5303F9F960965220E2866D777F1A5C6_gshared)(__this, ___0_exception, method);
+}
+inline void AsyncTaskMethodBuilder_1_SetResult_mA33666F8F9751DDF31F6C4C22C991E9F4BDA52B0 (AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_result, const RuntimeMethod* method)
+{
+	((  void (*) (AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81*, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, const RuntimeMethod*))AsyncTaskMethodBuilder_1_SetResult_m0D83195F995F9825D7A6DCDC3835D6917C43B5A6_gshared)(__this, ___0_result, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetCachedFileU3Ed__5_MoveNext_m7531D0CF78AE7D77F4F458C521D24B78386A9B29 (U3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93* __this, const RuntimeMethod* method) ;
+inline void AsyncTaskMethodBuilder_1_SetStateMachine_mAD061BEAE640C56538A74B398FCF9195BCED98E4 (AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
+{
+	((  void (*) (AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81*, RuntimeObject*, const RuntimeMethod*))AsyncTaskMethodBuilder_1_SetStateMachine_m3BE54983634ABF5BE05200C7894AD0F9F20BDD65_gshared)(__this, ___0_stateMachine, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetCachedFileU3Ed__5_SetStateMachine_m2FD59B630099452CECB7DCF037463062DA17F6B8 (U3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t824317F4B958F7512E8F7300511752937A6C6043* FileManager_Exists_mDB38A5A7D420462E082A4F6883A437E97CA873D7 (String_t* ___0_filePath, const RuntimeMethod* method) ;
+inline void AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35_TisU3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B_m6F73BA14D5CB80D4D5ACD5369B8BE4A39EE67BCA (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* __this, TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35* ___0_awaiter, U3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B* ___1_stateMachine, const RuntimeMethod* method)
+{
+	((  void (*) (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA*, TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35*, U3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B*, const RuntimeMethod*))AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35_TisU3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B_m6F73BA14D5CB80D4D5ACD5369B8BE4A39EE67BCA_gshared)(__this, ___0_awaiter, ___1_stateMachine, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool File_Exists_m95E329ABBE3EAD6750FE1989BBA6884457136D4A (String_t* ___0_path, const RuntimeMethod* method) ;
+inline void AsyncTaskMethodBuilder_1_SetException_mB8F5D5EF18A12CBFF3C7D54CE6382DBB1640C0FD (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* __this, Exception_t* ___0_exception, const RuntimeMethod* method)
+{
+	((  void (*) (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA*, Exception_t*, const RuntimeMethod*))AsyncTaskMethodBuilder_1_SetException_mB8F5D5EF18A12CBFF3C7D54CE6382DBB1640C0FD_gshared)(__this, ___0_exception, method);
+}
+inline void AsyncTaskMethodBuilder_1_SetResult_mF21C48FC9CEC24F4E9C5975C54F87BE9CA179046 (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* __this, bool ___0_result, const RuntimeMethod* method)
+{
+	((  void (*) (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA*, bool, const RuntimeMethod*))AsyncTaskMethodBuilder_1_SetResult_mF21C48FC9CEC24F4E9C5975C54F87BE9CA179046_gshared)(__this, ___0_result, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CIsFileCachedU3Ed__6_MoveNext_m7B4D64C97E9EA7157B6E98FE77DD0282D0AA7CB1 (U3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B* __this, const RuntimeMethod* method) ;
+inline void AsyncTaskMethodBuilder_1_SetStateMachine_m9D382E265E211762EDB525CF74EBB7FA21DDDCE8 (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
+{
+	((  void (*) (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA*, RuntimeObject*, const RuntimeMethod*))AsyncTaskMethodBuilder_1_SetStateMachine_m9D382E265E211762EDB525CF74EBB7FA21DDDCE8_gshared)(__this, ___0_stateMachine, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CIsFileCachedU3Ed__6_SetStateMachine_mA90BBF758BB2B54FDFD412171B41ECDC59105BD6 (U3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
+inline void SettingsObject_1__ctor_m5FDA94AB95229AC21C9CC889650887623C7E99EC (SettingsObject_1_tD736F721006CAE1F5D1FEA89CB9804F83578C2BD* __this, const RuntimeMethod* method)
+{
+	((  void (*) (SettingsObject_1_tD736F721006CAE1F5D1FEA89CB9804F83578C2BD*, const RuntimeMethod*))SettingsObject_1__ctor_mC233154FBD41DE9055BCFDA159FB548D8826F0FE_gshared)(__this, method);
+}
+inline TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* Resources_Load_TisTextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F_mA3B32382B318636948C52CC9A94A5F588DC74634 (String_t* ___0_path, const RuntimeMethod* method)
+{
+	return ((  TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* (*) (String_t*, const RuntimeMethod*))Resources_Load_TisRuntimeObject_mD1AF6299B14F87ED1D1A6199A51480919F7C79D7_gshared)(___0_path, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* TextToSpeechConfiguration_CreateNewConfiguration_mFED4BED18F21F80456401DDED5F9812DC7551475 (const RuntimeMethod* method) ;
+inline TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* ScriptableObject_CreateInstance_TisTextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F_m97A93DDF759CA08CF4CCECBD44CA7BF1976DC899 (const RuntimeMethod* method)
+{
+	return ((  TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* (*) (const RuntimeMethod*))ScriptableObject_CreateInstance_TisRuntimeObject_mC07BE383F5EF546F4191035A679930852BC19BDA_gshared)(method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BaseRuntimeConfiguration_tA6534EE83E1A33162E28993006E97132522760C6* RuntimeConfigurator_get_Configuration_m240115A530335A9A799EB54CE92C9DDC15A00F10 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeConfigurationExtensions_SetTextToSpeechConfiguration_mF243F901AE1039B429A8891B41696F3730176974 (BaseRuntimeConfiguration_tA6534EE83E1A33162E28993006E97132522760C6* ___0_runtimeConfiguration, TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* ___1_ttsConfiguration, const RuntimeMethod* method) ;
+inline void Dictionary_2__ctor_m642740E088498D28484DC1CEDF07A3C2AFDF3A71 (Dictionary_2_t207C1A9F488C00E09528538826414BBA0834B83C* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t207C1A9F488C00E09528538826414BBA0834B83C*, const RuntimeMethod*))Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329_gshared)(__this, method);
+}
+inline void Singleton_1__ctor_mAE0667ADA8CF22651A9B33AE5107E45BFB1CAB7B (Singleton_1_t280A0EEC0ACADAE3E305AEFB3F247ED72DDF2315* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Singleton_1_t280A0EEC0ACADAE3E305AEFB3F247ED72DDF2315*, const RuntimeMethod*))Singleton_1__ctor_m055B401447074CDD3F06ECA2CCEE699DDB431C3B_gshared)(__this, method);
+}
+inline RuntimeObject* ReflectionUtils_GetConcreteImplementationsOf_TisITextToSpeechProvider_t21ECCBBEF7A9B3113C39D71919E273890D2FF967_mC557E281CAB87F05A0A182584FE9C4C157638B5A (const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (const RuntimeMethod*))ReflectionUtils_GetConcreteImplementationsOf_TisRuntimeObject_m9507C7E6217E9D0EE55672BF2B062DC09AFFF846_gshared)(method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextToSpeechProviderFactory_RegisterProvider_mF21DEDDF9D8FCDE2357FDF965E5E76078E8E38C3 (TextToSpeechProviderFactory_tEC7E017208D7F8B3BA5979232DFDE02996A68361* __this, Type_t* ___0_textToSpeechProviderType, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___0_handle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InvalidProviderException__ctor_m934E6C3F7E4B9BFDE82676F6103ED58FDFACA748 (InvalidProviderException_t1E120054284844CBAC1E9F71CDB9B4FF0DF648CF* __this, String_t* ___0_msg, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseCreator__ctor_m827F5EC6C61DF648234AC57BBB6452C6EBC5856C (BaseCreator_t4E77E30B98D4C4108F69664AA8741F1E18EA566F* __this, Type_t* ___0_textToSpeechProviderType, const RuntimeMethod* method) ;
+inline void Dictionary_2_Add_mAA03B15A669B250362B4BFACC0CC06863094CD36 (Dictionary_2_t207C1A9F488C00E09528538826414BBA0834B83C* __this, String_t* ___0_key, RuntimeObject* ___1_value, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t207C1A9F488C00E09528538826414BBA0834B83C*, String_t*, RuntimeObject*, const RuntimeMethod*))Dictionary_2_Add_m93FFFABE8FCE7FA9793F0915E2A8842C7CD0C0C1_gshared)(__this, ___0_key, ___1_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TextToSpeechProviderFactory_CreateProvider_mDCA130C7D38B3AEEE18DB518F0F9096E2476AD16 (TextToSpeechProviderFactory_tEC7E017208D7F8B3BA5979232DFDE02996A68361* __this, TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* ___0_configuration, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478 (String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3 (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NoConfigurationFoundException__ctor_mFB12B9A42A082DAE0B486F97B1D8500697273412 (NoConfigurationFoundException_t728FF809CE0803B5EECC9D2F4B0963B191D3BC44* __this, String_t* ___0_msg, const RuntimeMethod* method) ;
+inline bool Dictionary_2_ContainsKey_mD848213574C438C888FE61A26CC572808248226D (Dictionary_2_t207C1A9F488C00E09528538826414BBA0834B83C* __this, String_t* ___0_key, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_t207C1A9F488C00E09528538826414BBA0834B83C*, String_t*, const RuntimeMethod*))Dictionary_2_ContainsKey_m703047C213F7AB55C9DC346596287773A1F670CD_gshared)(__this, ___0_key, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NoMatchingProviderFoundException__ctor_mBC8883E62F7676DB1EA90C0FFA866C609C1B6392 (NoMatchingProviderFoundException_tF29724F243F43D010076DA4B50CC1FBA10786703* __this, String_t* ___0_msg, const RuntimeMethod* method) ;
+inline RuntimeObject* Dictionary_2_get_Item_mB2911BAAD47F3DBAE9A9AF40F1C2ACEC871912B3 (Dictionary_2_t207C1A9F488C00E09528538826414BBA0834B83C* __this, String_t* ___0_key, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (Dictionary_2_t207C1A9F488C00E09528538826414BBA0834B83C*, String_t*, const RuntimeMethod*))Dictionary_2_get_Item_m4AAAECBE902A211BF2126E6AFA280AEF73A3E0D6_gshared)(__this, ___0_key, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Activator_CreateInstance_mFF030428C64FDDFACC74DFAC97388A1C628BFBCF (Type_t* ___0_type, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8 (String_t* ___0_format, RuntimeObject* ___1_arg0, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR LocaleIdentifier_t1C6758D6E05D8D5DBCD7FFEC16E8E55547595C18 Locale_get_Identifier_mB725A4E8F29CA5C0544D03E1DD10767B54BCF29F_inline (Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* LocaleIdentifier_get_Code_mD6E9CE9BCBEFE58DEDD482AA3C6BAC6B9BF68AE5_inline (LocaleIdentifier_t1C6758D6E05D8D5DBCD7FFEC16E8E55547595C18* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TextToSpeechUtils_GetMd5Hash_mF802C45AA2C4917307DF54B026C6702064AF0EBF (String_t* ___0_input, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Replace_mABDB7003A1D0AEDCAE9FF85E3DFFFBA752D2A166 (String_t* __this, String_t* ___0_oldValue, String_t* ___1_newValue, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_m918500C1EFB475181349A79989BB79BB36102894 (String_t* ___0_format, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___1_args, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MD5_t808E6AE387D5FCC368DBB86576572C1564D17E5A* MD5_Create_mD7AEBE7A752D163971C764A9A8CC0029C865F223 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* HashAlgorithm_ComputeHash_mC9CD24714D75A8D61F12509BF952A26347FF22FB (HashAlgorithm_t299ECE61BBF4582B1F75734D43A96DDEC9B2004D* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_buffer, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D (StringBuilder_t* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Byte_ToString_m793A41EEEB7B422F6FE658E99D2F7683F59EE310 (uint8_t* __this, String_t* ___0_format, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringBuilder_t* StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D (StringBuilder_t* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextToSpeechAudio_InitializeAudioClip_m9420B39D8D9AFDF3EBA4697021115D39A57C95FE (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextToSpeechAudio__ctor_mE5C5E418A50EC3E6AB25381048B50973D393EC9D (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, String_t* ___0_text, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextToSpeechContent__ctor_m02A445BA17DF1D68F7041D65C08CBE917F3F4894 (TextToSpeechContent_tF2835F93B28D65116117089192E9C376A3968F1F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalizationSettings_get_HasSettings_m4C99F58B4C4135F60D59C008341E5562525BB369 (const RuntimeMethod* method) ;
+inline void Action_1__ctor_m5CD9148DEE5317BA23F52D3CFF3B775540F3D24D (Action_1_t55C64C85A9D0051A87CCECD2C9B66D12616ECC38* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t55C64C85A9D0051A87CCECD2C9B66D12616ECC38*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_m2E1DFA67718FC1A0B6E5DFEB78831FFE9C059EB4_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalizationSettings_add_SelectedLocaleChanged_m8F417D4662DEDA1C37BE3A159B956EFCDE4ADF79 (Action_1_t55C64C85A9D0051A87CCECD2C9B66D12616ECC38* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* TextToSpeechAudio_get_AudioClip_mD1BCCED1898475DF1A02E5135122856BFE8C1B23_inline (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D AsyncVoidMethodBuilder_Create_m13D0B23DD350C14035918384E10AF641E6B9EE67 (const RuntimeMethod* method) ;
+inline void AsyncVoidMethodBuilder_Start_TisU3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF_m32051F124C6BF7458690DE1B0EAD005EE8D7EFEB (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, U3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF* ___0_stateMachine, const RuntimeMethod* method)
+{
+	((  void (*) (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*, U3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF*, const RuntimeMethod*))AsyncVoidMethodBuilder_Start_TisU3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF_m32051F124C6BF7458690DE1B0EAD005EE8D7EFEB_gshared)(__this, ___0_stateMachine, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeConfigurator_t23F3F8F041885DA6CBF963E065020FB1A77C7478* RuntimeConfigurator_get_Instance_mC3FA36748ECEDB3A40DB0AD952E29C5E775E1FE3 (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* RuntimeConfigurator_GetProcessStringLocalizationTable_m8A37F97B43EC884BC788FD6283937665E8C8329D_inline (RuntimeConfigurator_t23F3F8F041885DA6CBF963E065020FB1A77C7478* __this, const RuntimeMethod* method) ;
+inline LanguageSettings_t644A5BE8AE6ECE199004889174DFBC0169D2DD13* SettingsObject_1_get_Instance_m3126322FB5F0874A0C64CC87C6DDECB909E35D42 (const RuntimeMethod* method)
+{
+	return ((  LanguageSettings_t644A5BE8AE6ECE199004889174DFBC0169D2DD13* (*) (const RuntimeMethod*))SettingsObject_1_get_Instance_mADD4AC5D04FD5452594B8D4C6E0EC46B2517936B_gshared)(method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9* LanguageSettings_get_ActiveOrDefaultLocale_mCE4EF49729A8D32E5A08C227551AD75992C71C9B (LanguageSettings_t644A5BE8AE6ECE199004889174DFBC0169D2DD13* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* LanguageUtils_GetLocalizedString_m9DA23749015C7956727B3A3D6FED56EB25B1E654 (String_t* ___0_localizationKey, String_t* ___1_localizationTable, Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9* ___2_locale, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TextToSpeechAudio_set_AudioClip_m3AC68EAB796BF9530E2FD7970D70D1A27C21E36E_inline (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9 (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* RuntimeConfigurationExtensions_GetTextToSpeechConfiguration_mF5BB573835BDC7A86CC715DAA97B3168414C5D4A (BaseRuntimeConfiguration_tA6534EE83E1A33162E28993006E97132522760C6* ___0_runtimeConfiguration, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FileTextToSpeechProvider__ctor_mE44A38D806E9EEDC8739858947C3402CFB789572 (FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788* __this, TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* ___0_configuration, const RuntimeMethod* method) ;
+inline void AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6_TisU3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF_m2ADE794B3EFED657BA5522EF25A1195AF562C897 (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6* ___0_awaiter, U3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF* ___1_stateMachine, const RuntimeMethod* method)
+{
+	((  void (*) (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*, TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6*, U3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF*, const RuntimeMethod*))AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t0B808409CD8201F13AAC85F29D646518C4857BEA_TisU3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF_m3F93C5AB5F2C07D43656C934D4C6B90F515F06C4_gshared)(__this, ___0_awaiter, ___1_stateMachine, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_SetException_mD9A6F5D1A99A62AC9DF322901BFDE05193CB177B (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, Exception_t* ___0_exception, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitializeAudioClipU3Ed__18_MoveNext_mAA400B603D5E52EC7150637961ADED9BEB29621B (U3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_SetStateMachine_m48640FB81C34D4C2B5A5BBA7F5AE17DC50BF1A25 (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitializeAudioClipU3Ed__18_SetStateMachine_mD69EBFDD3A5A4757CDAF35C85EBCE88913D6A603 (U3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 109887
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m572546447696EE715B09CD7C6AAB0AF60CC8EEAC (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_tC80B385FA233DB93014AC15393049AE5880DD7DF____0B1346C81644816C7140E27723A4B38C6F16E6683C829E74157E2FCBC9E93F79_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_tC80B385FA233DB93014AC15393049AE5880DD7DF____511CC909A905ED7920B2F313C89178F1B751F2DB70CA58C8371C14FFB07E27BA_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)1281));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_tC80B385FA233DB93014AC15393049AE5880DD7DF____511CC909A905ED7920B2F313C89178F1B751F2DB70CA58C8371C14FFB07E27BA_FieldInfo_var) };
+		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
+		(&V_0)->___FilePathsData = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)1179));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = L_3;
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_5 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_tC80B385FA233DB93014AC15393049AE5880DD7DF____0B1346C81644816C7140E27723A4B38C6F16E6683C829E74157E2FCBC9E93F79_FieldInfo_var) };
+		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_4, L_5, NULL);
+		(&V_0)->___TypesData = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___TypesData), (void*)L_4);
+		(&V_0)->___TotalFiles = ((int32_t)12);
+		(&V_0)->___TotalTypes = ((int32_t)19);
+		(&V_0)->___IsEditorOnly = (bool)0;
+		MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE L_6 = V_0;
+		return L_6;
+	}
+}
+// Method Definition Index: 109888
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m9BAE2899988FB8393FCABE007BBA4677B38AE911 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_t6A07DEF8414F006A7EF1B36DCB97D4FD44F09448* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C void MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE_marshal_pinvoke(const MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE& unmarshaled, MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE_marshaled_pinvoke& marshaled)
+{
+	marshaled.___FilePathsData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___FilePathsData);
+	marshaled.___TypesData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___TypesData);
+	marshaled.___TotalTypes = unmarshaled.___TotalTypes;
+	marshaled.___TotalFiles = unmarshaled.___TotalFiles;
+	marshaled.___IsEditorOnly = static_cast<int32_t>(unmarshaled.___IsEditorOnly);
+}
+IL2CPP_EXTERN_C void MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE_marshal_pinvoke_back(const MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE_marshaled_pinvoke& marshaled, MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE& unmarshaled)
+{
+	unmarshaled.___FilePathsData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___FilePathsData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData));
+	unmarshaled.___TypesData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___TypesData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData));
+	int32_t unmarshaledTotalTypes_temp_2 = 0;
+	unmarshaledTotalTypes_temp_2 = marshaled.___TotalTypes;
+	unmarshaled.___TotalTypes = unmarshaledTotalTypes_temp_2;
+	int32_t unmarshaledTotalFiles_temp_3 = 0;
+	unmarshaledTotalFiles_temp_3 = marshaled.___TotalFiles;
+	unmarshaled.___TotalFiles = unmarshaledTotalFiles_temp_3;
+	bool unmarshaledIsEditorOnly_temp_4 = false;
+	unmarshaledIsEditorOnly_temp_4 = static_cast<bool>(marshaled.___IsEditorOnly);
+	unmarshaled.___IsEditorOnly = unmarshaledIsEditorOnly_temp_4;
+}
+IL2CPP_EXTERN_C void MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE_marshal_pinvoke_cleanup(MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE_marshaled_pinvoke& marshaled)
+{
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___FilePathsData);
+	marshaled.___FilePathsData = NULL;
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___TypesData);
+	marshaled.___TypesData = NULL;
+}
+IL2CPP_EXTERN_C void MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE_marshal_com(const MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE& unmarshaled, MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE_marshaled_com& marshaled)
+{
+	marshaled.___FilePathsData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___FilePathsData);
+	marshaled.___TypesData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___TypesData);
+	marshaled.___TotalTypes = unmarshaled.___TotalTypes;
+	marshaled.___TotalFiles = unmarshaled.___TotalFiles;
+	marshaled.___IsEditorOnly = static_cast<int32_t>(unmarshaled.___IsEditorOnly);
+}
+IL2CPP_EXTERN_C void MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE_marshal_com_back(const MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE_marshaled_com& marshaled, MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE& unmarshaled)
+{
+	unmarshaled.___FilePathsData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___FilePathsData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData));
+	unmarshaled.___TypesData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___TypesData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData));
+	int32_t unmarshaledTotalTypes_temp_2 = 0;
+	unmarshaledTotalTypes_temp_2 = marshaled.___TotalTypes;
+	unmarshaled.___TotalTypes = unmarshaledTotalTypes_temp_2;
+	int32_t unmarshaledTotalFiles_temp_3 = 0;
+	unmarshaledTotalFiles_temp_3 = marshaled.___TotalFiles;
+	unmarshaled.___TotalFiles = unmarshaledTotalFiles_temp_3;
+	bool unmarshaledIsEditorOnly_temp_4 = false;
+	unmarshaledIsEditorOnly_temp_4 = static_cast<bool>(marshaled.___IsEditorOnly);
+	unmarshaled.___IsEditorOnly = unmarshaledIsEditorOnly_temp_4;
+}
+IL2CPP_EXTERN_C void MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE_marshal_com_cleanup(MonoScriptData_tB6E77860C12B489EA39BD2F7B054DD27C73995CE_marshaled_com& marshaled)
+{
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___FilePathsData);
+	marshaled.___FilePathsData = NULL;
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___TypesData);
+	marshaled.___TypesData = NULL;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 109892
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* IRuntimeConfigurationExtensions_GetTextToSpeechConfiguration_m539BEEB3E85CDB93D15E561D357454602B4424E4 (RuntimeObject* ___0_runtimeConfiguration, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IRuntimeConfigurationExtensions_tA7A5CBDB955F60E5BEFCE054296F02C88E1A6CB2_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/IRuntimeConfigurationExtensions.cs:23>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_0 = ((IRuntimeConfigurationExtensions_tA7A5CBDB955F60E5BEFCE054296F02C88E1A6CB2_StaticFields*)il2cpp_codegen_static_fields_for(IRuntimeConfigurationExtensions_tA7A5CBDB955F60E5BEFCE054296F02C88E1A6CB2_il2cpp_TypeInfo_var))->___textToSpeechConfiguration;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/IRuntimeConfigurationExtensions.cs:25>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_2;
+		L_2 = TextToSpeechConfiguration_LoadConfiguration_m3DBAAB33AEC1E8E127BCE3A8D6A8EC368E60B7CD(NULL);
+		((IRuntimeConfigurationExtensions_tA7A5CBDB955F60E5BEFCE054296F02C88E1A6CB2_StaticFields*)il2cpp_codegen_static_fields_for(IRuntimeConfigurationExtensions_tA7A5CBDB955F60E5BEFCE054296F02C88E1A6CB2_il2cpp_TypeInfo_var))->___textToSpeechConfiguration = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&((IRuntimeConfigurationExtensions_tA7A5CBDB955F60E5BEFCE054296F02C88E1A6CB2_StaticFields*)il2cpp_codegen_static_fields_for(IRuntimeConfigurationExtensions_tA7A5CBDB955F60E5BEFCE054296F02C88E1A6CB2_il2cpp_TypeInfo_var))->___textToSpeechConfiguration), (void*)L_2);
+	}
+
+IL_0017:
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/IRuntimeConfigurationExtensions.cs:28>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_3 = ((IRuntimeConfigurationExtensions_tA7A5CBDB955F60E5BEFCE054296F02C88E1A6CB2_StaticFields*)il2cpp_codegen_static_fields_for(IRuntimeConfigurationExtensions_tA7A5CBDB955F60E5BEFCE054296F02C88E1A6CB2_il2cpp_TypeInfo_var))->___textToSpeechConfiguration;
+		return L_3;
+	}
+}
+// Method Definition Index: 109893
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IRuntimeConfigurationExtensions_SetTextToSpeechConfiguration_m8A25D27CE9880C67DA3147C6D9D465B7694128D2 (RuntimeObject* ___0_runtimeConfiguration, TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* ___1_ttsConfiguration, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IRuntimeConfigurationExtensions_tA7A5CBDB955F60E5BEFCE054296F02C88E1A6CB2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/IRuntimeConfigurationExtensions.cs:37>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_0 = ___1_ttsConfiguration;
+		((IRuntimeConfigurationExtensions_tA7A5CBDB955F60E5BEFCE054296F02C88E1A6CB2_StaticFields*)il2cpp_codegen_static_fields_for(IRuntimeConfigurationExtensions_tA7A5CBDB955F60E5BEFCE054296F02C88E1A6CB2_il2cpp_TypeInfo_var))->___textToSpeechConfiguration = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((IRuntimeConfigurationExtensions_tA7A5CBDB955F60E5BEFCE054296F02C88E1A6CB2_StaticFields*)il2cpp_codegen_static_fields_for(IRuntimeConfigurationExtensions_tA7A5CBDB955F60E5BEFCE054296F02C88E1A6CB2_il2cpp_TypeInfo_var))->___textToSpeechConfiguration), (void*)L_0);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/IRuntimeConfigurationExtensions.cs:38>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 109894
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FileTextToSpeechProvider__ctor_mE44A38D806E9EEDC8739858947C3402CFB789572 (FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788* __this, TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* ___0_configuration, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:20>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:22>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_0 = ___0_configuration;
+		__this->___Configuration = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Configuration), (void*)L_0);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:23>
+		return;
+	}
+}
+// Method Definition Index: 109895
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t290EA9539222B740AC917B9AB459B4F252E537C1* FileTextToSpeechProvider_ConvertTextToSpeech_m1CEC072D39A1A82E51C55A00DB85FCF697C364FC (FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788* __this, String_t* ___0_text, Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9* ___1_locale, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_Create_mBF0353DFDA4F81FB5DFFF926FF206704D3AB18DF_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_Start_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_mDFE79EB84AC4A6FE3B1BB4C64EF4B69B0619D968_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_get_Task_m3BF23D7AB89EA03322E0DBC67214E4ABA61C6402_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF_il2cpp_TypeInfo_var);
+		AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF L_0;
+		L_0 = AsyncTaskMethodBuilder_1_Create_mBF0353DFDA4F81FB5DFFF926FF206704D3AB18DF(AsyncTaskMethodBuilder_1_Create_mBF0353DFDA4F81FB5DFFF926FF206704D3AB18DF_RuntimeMethod_var);
+		(&V_0)->___U3CU3Et__builder = L_0;
+		Il2CppCodeGenWriteBarrier((void**)&((&(((&(&V_0)->___U3CU3Et__builder))->___m_coreState))->___m_stateMachine), (void*)NULL);
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((&(((&(&V_0)->___U3CU3Et__builder))->___m_coreState))->___m_defaultContextAction), (void*)NULL);
+		#endif
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&(((&(&V_0)->___U3CU3Et__builder))->___m_task), (void*)NULL);
+		#endif
+		(&V_0)->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___U3CU3E4__this), (void*)__this);
+		String_t* L_1 = ___0_text;
+		(&V_0)->___text = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___text), (void*)L_1);
+		Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9* L_2 = ___1_locale;
+		(&V_0)->___locale = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___locale), (void*)L_2);
+		(&V_0)->___U3CU3E1__state = (-1);
+		AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF* L_3 = (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF*)(&(&V_0)->___U3CU3Et__builder);
+		AsyncTaskMethodBuilder_1_Start_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_mDFE79EB84AC4A6FE3B1BB4C64EF4B69B0619D968(L_3, (&V_0), AsyncTaskMethodBuilder_1_Start_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_mDFE79EB84AC4A6FE3B1BB4C64EF4B69B0619D968_RuntimeMethod_var);
+		AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF* L_4 = (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF*)(&(&V_0)->___U3CU3Et__builder);
+		Task_1_t290EA9539222B740AC917B9AB459B4F252E537C1* L_5;
+		L_5 = AsyncTaskMethodBuilder_1_get_Task_m3BF23D7AB89EA03322E0DBC67214E4ABA61C6402(L_4, AsyncTaskMethodBuilder_1_get_Task_m3BF23D7AB89EA03322E0DBC67214E4ABA61C6402_RuntimeMethod_var);
+		return L_5;
+	}
+}
+// Method Definition Index: 109896
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FileTextToSpeechProvider_SetConfig_m316177A109447D3888E6ADF6639BEEE4ADEEDDC0 (FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788* __this, TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* ___0_configuration, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:57>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_0 = ___0_configuration;
+		__this->___Configuration = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Configuration), (void*)L_0);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:58>
+		return;
+	}
+}
+// Method Definition Index: 109897
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* FileTextToSpeechProvider_GetPathToFile_mB0ED871850275170EBF05E961F784A21B8B3168F (FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788* __this, String_t* ___0_filename, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:65>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_0 = __this->___Configuration;
+		NullCheck(L_0);
+		String_t* L_1 = L_0->___StreamingAssetCacheDirectoryName;
+		String_t* L_2 = ___0_filename;
+		String_t* L_3;
+		L_3 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(L_1, _stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1, L_2, NULL);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:66>
+		return L_3;
+	}
+}
+// Method Definition Index: 109898
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t46575E75F710D631831E756B5DE20429700F6B95* FileTextToSpeechProvider_GetCachedFile_mD703B898C48CCD7F59E9BE27717A41E8C79A14D8 (FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788* __this, String_t* ___0_filePath, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_Create_m012D63730B8B8AE5D0740D902A328F4E0DC91891_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_Start_TisU3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93_m6C9A9DF9DDF2032AC7386665B3C3DC8BBD8CDCB2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_get_Task_mBF376E337D4B5678E2CA85B41B527FA18E340B4A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	U3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81_il2cpp_TypeInfo_var);
+		AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81 L_0;
+		L_0 = AsyncTaskMethodBuilder_1_Create_m012D63730B8B8AE5D0740D902A328F4E0DC91891(AsyncTaskMethodBuilder_1_Create_m012D63730B8B8AE5D0740D902A328F4E0DC91891_RuntimeMethod_var);
+		(&V_0)->___U3CU3Et__builder = L_0;
+		Il2CppCodeGenWriteBarrier((void**)&((&(((&(&V_0)->___U3CU3Et__builder))->___m_coreState))->___m_stateMachine), (void*)NULL);
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((&(((&(&V_0)->___U3CU3Et__builder))->___m_coreState))->___m_defaultContextAction), (void*)NULL);
+		#endif
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&(((&(&V_0)->___U3CU3Et__builder))->___m_task), (void*)NULL);
+		#endif
+		String_t* L_1 = ___0_filePath;
+		(&V_0)->___filePath = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___filePath), (void*)L_1);
+		(&V_0)->___U3CU3E1__state = (-1);
+		AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81* L_2 = (AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81*)(&(&V_0)->___U3CU3Et__builder);
+		AsyncTaskMethodBuilder_1_Start_TisU3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93_m6C9A9DF9DDF2032AC7386665B3C3DC8BBD8CDCB2(L_2, (&V_0), AsyncTaskMethodBuilder_1_Start_TisU3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93_m6C9A9DF9DDF2032AC7386665B3C3DC8BBD8CDCB2_RuntimeMethod_var);
+		AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81* L_3 = (AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81*)(&(&V_0)->___U3CU3Et__builder);
+		Task_1_t46575E75F710D631831E756B5DE20429700F6B95* L_4;
+		L_4 = AsyncTaskMethodBuilder_1_get_Task_mBF376E337D4B5678E2CA85B41B527FA18E340B4A(L_3, AsyncTaskMethodBuilder_1_get_Task_mBF376E337D4B5678E2CA85B41B527FA18E340B4A_RuntimeMethod_var);
+		return L_4;
+	}
+}
+// Method Definition Index: 109899
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t824317F4B958F7512E8F7300511752937A6C6043* FileTextToSpeechProvider_IsFileCached_m8FA8952F63004B06766DD14BAAEC3370B2B02852 (FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788* __this, String_t* ___0_filePath, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_Create_mA86694527610A40A01A943B16F0ECDDD8F00982D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_Start_TisU3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B_mBC297EDCFD2F9EAD5E1CF14FF6CA00B1E172C062_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_get_Task_m09169C120A259AF1F267F54C09A92B84D9832943_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	U3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA_il2cpp_TypeInfo_var);
+		AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA L_0;
+		L_0 = AsyncTaskMethodBuilder_1_Create_mA86694527610A40A01A943B16F0ECDDD8F00982D(AsyncTaskMethodBuilder_1_Create_mA86694527610A40A01A943B16F0ECDDD8F00982D_RuntimeMethod_var);
+		(&V_0)->___U3CU3Et__builder = L_0;
+		Il2CppCodeGenWriteBarrier((void**)&((&(((&(&V_0)->___U3CU3Et__builder))->___m_coreState))->___m_stateMachine), (void*)NULL);
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((&(((&(&V_0)->___U3CU3Et__builder))->___m_coreState))->___m_defaultContextAction), (void*)NULL);
+		#endif
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&(((&(&V_0)->___U3CU3Et__builder))->___m_task), (void*)NULL);
+		#endif
+		String_t* L_1 = ___0_filePath;
+		(&V_0)->___filePath = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___filePath), (void*)L_1);
+		(&V_0)->___U3CU3E1__state = (-1);
+		AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* L_2 = (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA*)(&(&V_0)->___U3CU3Et__builder);
+		AsyncTaskMethodBuilder_1_Start_TisU3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B_mBC297EDCFD2F9EAD5E1CF14FF6CA00B1E172C062(L_2, (&V_0), AsyncTaskMethodBuilder_1_Start_TisU3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B_mBC297EDCFD2F9EAD5E1CF14FF6CA00B1E172C062_RuntimeMethod_var);
+		AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* L_3 = (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA*)(&(&V_0)->___U3CU3Et__builder);
+		Task_1_t824317F4B958F7512E8F7300511752937A6C6043* L_4;
+		L_4 = AsyncTaskMethodBuilder_1_get_Task_m09169C120A259AF1F267F54C09A92B84D9832943(L_3, AsyncTaskMethodBuilder_1_get_Task_m09169C120A259AF1F267F54C09A92B84D9832943_RuntimeMethod_var);
+		return L_4;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 109900
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CouldNotLoadAudioFileException__ctor_mADFAA8702A10F5F48997F819DEDB5FAA3DC99525 (CouldNotLoadAudioFileException_t38D8BE37A0E5DC53B9B9DE38A6BB47C2A50F6E35* __this, String_t* ___0_msg, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:103>
+		String_t* L_0 = ___0_msg;
+		il2cpp_codegen_runtime_class_init_inline(Exception_t_il2cpp_TypeInfo_var);
+		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(__this, L_0, NULL);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:105>
+		return;
+	}
+}
+// Method Definition Index: 109901
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CouldNotLoadAudioFileException__ctor_mBFBB8B92C0BE449CD8486F5BE8F3C2E7198E715E (CouldNotLoadAudioFileException_t38D8BE37A0E5DC53B9B9DE38A6BB47C2A50F6E35* __this, String_t* ___0_msg, Exception_t* ___1_ex, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:107>
+		String_t* L_0 = ___0_msg;
+		Exception_t* L_1 = ___1_ex;
+		il2cpp_codegen_runtime_class_init_inline(Exception_t_il2cpp_TypeInfo_var);
+		Exception__ctor_m9BC141AAB08F47C34B7ED40C1A6C0C1ADDEC5CB3(__this, L_0, L_1, NULL);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:109>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 109902
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConvertTextToSpeechU3Ed__2_MoveNext_mE79561215D30F00751C35920ED514E47AD9C110F (U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m2683B0F239AED56D495AACF34A30687E7580F2E5_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m9676687D98DD58E02373FF0979DEF085933B9D0F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m792EBDC0995FB1C8EE85CE7D614F08D953230F79_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_SetResult_mF62BDDDE4117AA164F8FDDA8C7E9E9FE3FDD79D3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ITextToSpeechProvider_t21ECCBBEF7A9B3113C39D71919E273890D2FF967_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Singleton_1_get_Instance_m76F1A8237FA83FEFE2EA60823CEB54D42861D841_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Singleton_1_t280A0EEC0ACADAE3E305AEFB3F247ED72DDF2315_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskAwaiter_1_GetResult_m46820317903FD726C7B5337DD3861F0AB0DDD6B0_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskAwaiter_1_GetResult_m5BC400000238AF0EF79816BFD737A06B49F25F95_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskAwaiter_1_GetResult_mB0D209154690F6972CF22B23275167F6A404B08B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskAwaiter_1_get_IsCompleted_m896CDD4304D3FD8B44E321EB886905CA845848F2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskAwaiter_1_get_IsCompleted_mCAA0D1EB5A6601DF81D5ED06BB0720D47C520DF9_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskAwaiter_1_get_IsCompleted_mF67B1777A0C12E6EEA458AA4210768AAB390F19E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Task_1_GetAwaiter_m2245DA7A0F2185DD5617D63F1544165AE6101935_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Task_1_GetAwaiter_m5ACC74BF4CDE3FBDF91F2F26DF141DD79DDEE5C0_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Task_1_GetAwaiter_m8F761484522DA81252985511926635872EA964B1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1F9D975D25AB70D25DFF2A39E08CCF6D5CCA3241);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB7AD3BE74803C14B2CB5D2C17486D5F2138FDE60);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788* V_1 = NULL;
+	AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* V_2 = NULL;
+	String_t* V_3 = NULL;
+	AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* V_4 = NULL;
+	TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35 V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_6 = NULL;
+	TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808 V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6 V_8;
+	memset((&V_8), 0, sizeof(V_8));
+	Exception_t* V_9 = NULL;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788* L_1 = __this->___U3CU3E4__this;
+		V_1 = L_1;
+	}
+	try
+	{
+		{
+			int32_t L_2 = V_0;
+			switch (L_2)
+			{
+				case 0:
+				{
+					goto IL_008d_1;
+				}
+				case 1:
+				{
+					goto IL_00f6_1;
+				}
+				case 2:
+				{
+					goto IL_019f_1;
+				}
+			}
+		}
+		{
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:28>
+			FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788* L_3 = V_1;
+			NullCheck(L_3);
+			TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_4 = L_3->___Configuration;
+			String_t* L_5 = __this->___text;
+			Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9* L_6 = __this->___locale;
+			String_t* L_7;
+			L_7 = TextToSpeechUtils_GetUniqueTextToSpeechFilename_m85B7B48280D09335A860C8BBF0FA71A108E824B8(L_4, L_5, L_6, _stringLiteralB7AD3BE74803C14B2CB5D2C17486D5F2138FDE60, NULL);
+			V_3 = L_7;
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:29>
+			FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788* L_8 = V_1;
+			String_t* L_9 = V_3;
+			NullCheck(L_8);
+			String_t* L_10;
+			L_10 = VirtualFuncInvoker1< String_t*, String_t* >::Invoke(6, L_8, L_9);
+			__this->___U3CfilePathU3E5__2 = L_10;
+			Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CfilePathU3E5__2), (void*)L_10);
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:30>
+			V_4 = (AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*)NULL;
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:32>
+			FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788* L_11 = V_1;
+			String_t* L_12 = __this->___U3CfilePathU3E5__2;
+			NullCheck(L_11);
+			Task_1_t824317F4B958F7512E8F7300511752937A6C6043* L_13;
+			L_13 = VirtualFuncInvoker1< Task_1_t824317F4B958F7512E8F7300511752937A6C6043*, String_t* >::Invoke(8, L_11, L_12);
+			NullCheck(L_13);
+			TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35 L_14;
+			L_14 = Task_1_GetAwaiter_m2245DA7A0F2185DD5617D63F1544165AE6101935(L_13, Task_1_GetAwaiter_m2245DA7A0F2185DD5617D63F1544165AE6101935_RuntimeMethod_var);
+			V_5 = L_14;
+			bool L_15;
+			L_15 = TaskAwaiter_1_get_IsCompleted_mCAA0D1EB5A6601DF81D5ED06BB0720D47C520DF9((&V_5), TaskAwaiter_1_get_IsCompleted_mCAA0D1EB5A6601DF81D5ED06BB0720D47C520DF9_RuntimeMethod_var);
+			if (L_15)
+			{
+				goto IL_00aa_1;
+			}
+		}
+		{
+			int32_t L_16 = 0;
+			V_0 = L_16;
+			__this->___U3CU3E1__state = L_16;
+			TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35 L_17 = V_5;
+			__this->___U3CU3Eu__1 = L_17;
+			Il2CppCodeGenWriteBarrier((void**)&(((&__this->___U3CU3Eu__1))->___m_task), (void*)NULL);
+			AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF* L_18 = (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF*)(&__this->___U3CU3Et__builder);
+			il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF_il2cpp_TypeInfo_var);
+			AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m2683B0F239AED56D495AACF34A30687E7580F2E5(L_18, (&V_5), __this, AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m2683B0F239AED56D495AACF34A30687E7580F2E5_RuntimeMethod_var);
+			goto IL_022a;
+		}
+
+IL_008d_1:
+		{
+			TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35 L_19 = __this->___U3CU3Eu__1;
+			V_5 = L_19;
+			TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35* L_20 = (TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35*)(&__this->___U3CU3Eu__1);
+			il2cpp_codegen_initobj(L_20, sizeof(TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35));
+			int32_t L_21 = (-1);
+			V_0 = L_21;
+			__this->___U3CU3E1__state = L_21;
+		}
+
+IL_00aa_1:
+		{
+			bool L_22;
+			L_22 = TaskAwaiter_1_GetResult_mB0D209154690F6972CF22B23275167F6A404B08B((&V_5), TaskAwaiter_1_GetResult_mB0D209154690F6972CF22B23275167F6A404B08B_RuntimeMethod_var);
+			if (!L_22)
+			{
+				goto IL_0146_1;
+			}
+		}
+		{
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:34>
+			FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788* L_23 = V_1;
+			String_t* L_24 = __this->___U3CfilePathU3E5__2;
+			NullCheck(L_23);
+			Task_1_t46575E75F710D631831E756B5DE20429700F6B95* L_25;
+			L_25 = VirtualFuncInvoker1< Task_1_t46575E75F710D631831E756B5DE20429700F6B95*, String_t* >::Invoke(7, L_23, L_24);
+			NullCheck(L_25);
+			TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808 L_26;
+			L_26 = Task_1_GetAwaiter_m5ACC74BF4CDE3FBDF91F2F26DF141DD79DDEE5C0(L_25, Task_1_GetAwaiter_m5ACC74BF4CDE3FBDF91F2F26DF141DD79DDEE5C0_RuntimeMethod_var);
+			V_7 = L_26;
+			bool L_27;
+			L_27 = TaskAwaiter_1_get_IsCompleted_m896CDD4304D3FD8B44E321EB886905CA845848F2((&V_7), TaskAwaiter_1_get_IsCompleted_m896CDD4304D3FD8B44E321EB886905CA845848F2_RuntimeMethod_var);
+			if (L_27)
+			{
+				goto IL_0113_1;
+			}
+		}
+		{
+			int32_t L_28 = 1;
+			V_0 = L_28;
+			__this->___U3CU3E1__state = L_28;
+			TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808 L_29 = V_7;
+			__this->___U3CU3Eu__2 = L_29;
+			Il2CppCodeGenWriteBarrier((void**)&(((&__this->___U3CU3Eu__2))->___m_task), (void*)NULL);
+			AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF* L_30 = (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF*)(&__this->___U3CU3Et__builder);
+			il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF_il2cpp_TypeInfo_var);
+			AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m9676687D98DD58E02373FF0979DEF085933B9D0F(L_30, (&V_7), __this, AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m9676687D98DD58E02373FF0979DEF085933B9D0F_RuntimeMethod_var);
+			goto IL_022a;
+		}
+
+IL_00f6_1:
+		{
+			TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808 L_31 = __this->___U3CU3Eu__2;
+			V_7 = L_31;
+			TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808* L_32 = (TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808*)(&__this->___U3CU3Eu__2);
+			il2cpp_codegen_initobj(L_32, sizeof(TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808));
+			int32_t L_33 = (-1);
+			V_0 = L_33;
+			__this->___U3CU3E1__state = L_33;
+		}
+
+IL_0113_1:
+		{
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_34;
+			L_34 = TaskAwaiter_1_GetResult_m46820317903FD726C7B5337DD3861F0AB0DDD6B0((&V_7), TaskAwaiter_1_GetResult_m46820317903FD726C7B5337DD3861F0AB0DDD6B0_RuntimeMethod_var);
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:35>
+			SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_35;
+			L_35 = TextToSpeechUtils_ShortsInByteArrayToFloats_mA1A6DA924880F06508B29DE357EC3428D6A47A0D(L_34, NULL);
+			V_6 = L_35;
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:37>
+			String_t* L_36 = __this->___text;
+			SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_37 = V_6;
+			NullCheck(L_37);
+			AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_38;
+			L_38 = AudioClip_Create_mE8111F06981E42666B6A9A59D0A3EBE002D2CDFB(L_36, ((int32_t)(((RuntimeArray*)L_37)->max_length)), 1, ((int32_t)48000), (bool)0, NULL);
+			V_4 = L_38;
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:38>
+			AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_39 = V_4;
+			SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_40 = V_6;
+			NullCheck(L_39);
+			bool L_41;
+			L_41 = AudioClip_SetData_m7B473C614C11953D746770F4F89B44600B5A6AF3(L_39, L_40, 0, NULL);
+			goto IL_01c5_1;
+		}
+
+IL_0146_1:
+		{
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:42>
+			il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+			Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral1F9D975D25AB70D25DFF2A39E08CCF6D5CCA3241, NULL);
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:43>
+			il2cpp_codegen_runtime_class_init_inline(Singleton_1_t280A0EEC0ACADAE3E305AEFB3F247ED72DDF2315_il2cpp_TypeInfo_var);
+			TextToSpeechProviderFactory_tEC7E017208D7F8B3BA5979232DFDE02996A68361* L_42;
+			L_42 = Singleton_1_get_Instance_m76F1A8237FA83FEFE2EA60823CEB54D42861D841_inline(Singleton_1_get_Instance_m76F1A8237FA83FEFE2EA60823CEB54D42861D841_RuntimeMethod_var);
+			NullCheck(L_42);
+			RuntimeObject* L_43;
+			L_43 = TextToSpeechProviderFactory_CreateProvider_m8BD567EDD395F4898AE33DE54076FBCB300493B2(L_42, NULL);
+			String_t* L_44 = __this->___text;
+			Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9* L_45 = __this->___locale;
+			NullCheck(L_43);
+			Task_1_t290EA9539222B740AC917B9AB459B4F252E537C1* L_46;
+			L_46 = InterfaceFuncInvoker2< Task_1_t290EA9539222B740AC917B9AB459B4F252E537C1*, String_t*, Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9* >::Invoke(1, ITextToSpeechProvider_t21ECCBBEF7A9B3113C39D71919E273890D2FF967_il2cpp_TypeInfo_var, L_43, L_44, L_45);
+			NullCheck(L_46);
+			TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6 L_47;
+			L_47 = Task_1_GetAwaiter_m8F761484522DA81252985511926635872EA964B1(L_46, Task_1_GetAwaiter_m8F761484522DA81252985511926635872EA964B1_RuntimeMethod_var);
+			V_8 = L_47;
+			bool L_48;
+			L_48 = TaskAwaiter_1_get_IsCompleted_mF67B1777A0C12E6EEA458AA4210768AAB390F19E((&V_8), TaskAwaiter_1_get_IsCompleted_mF67B1777A0C12E6EEA458AA4210768AAB390F19E_RuntimeMethod_var);
+			if (L_48)
+			{
+				goto IL_01bc_1;
+			}
+		}
+		{
+			int32_t L_49 = 2;
+			V_0 = L_49;
+			__this->___U3CU3E1__state = L_49;
+			TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6 L_50 = V_8;
+			__this->___U3CU3Eu__3 = L_50;
+			Il2CppCodeGenWriteBarrier((void**)&(((&__this->___U3CU3Eu__3))->___m_task), (void*)NULL);
+			AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF* L_51 = (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF*)(&__this->___U3CU3Et__builder);
+			il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF_il2cpp_TypeInfo_var);
+			AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m792EBDC0995FB1C8EE85CE7D614F08D953230F79(L_51, (&V_8), __this, AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6_TisU3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5_m792EBDC0995FB1C8EE85CE7D614F08D953230F79_RuntimeMethod_var);
+			goto IL_022a;
+		}
+
+IL_019f_1:
+		{
+			TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6 L_52 = __this->___U3CU3Eu__3;
+			V_8 = L_52;
+			TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6* L_53 = (TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6*)(&__this->___U3CU3Eu__3);
+			il2cpp_codegen_initobj(L_53, sizeof(TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6));
+			int32_t L_54 = (-1);
+			V_0 = L_54;
+			__this->___U3CU3E1__state = L_54;
+		}
+
+IL_01bc_1:
+		{
+			AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_55;
+			L_55 = TaskAwaiter_1_GetResult_m5BC400000238AF0EF79816BFD737A06B49F25F95((&V_8), TaskAwaiter_1_GetResult_m5BC400000238AF0EF79816BFD737A06B49F25F95_RuntimeMethod_var);
+			V_4 = L_55;
+		}
+
+IL_01c5_1:
+		{
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:46>
+			AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_56 = V_4;
+			il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+			bool L_57;
+			L_57 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_56, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+			if (!L_57)
+			{
+				goto IL_01ea_1;
+			}
+		}
+		{
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:48>
+			String_t* L_58 = __this->___text;
+			String_t* L_59;
+			L_59 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralEE9018F0DF2E543853969473C43BFEC053250E7E)), L_58, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral42646B33B50B6AA15E22733C8900716F0FE19E1D)), NULL);
+			CouldNotLoadAudioFileException_t38D8BE37A0E5DC53B9B9DE38A6BB47C2A50F6E35* L_60 = (CouldNotLoadAudioFileException_t38D8BE37A0E5DC53B9B9DE38A6BB47C2A50F6E35*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CouldNotLoadAudioFileException_t38D8BE37A0E5DC53B9B9DE38A6BB47C2A50F6E35_il2cpp_TypeInfo_var)));
+			CouldNotLoadAudioFileException__ctor_mADFAA8702A10F5F48997F819DEDB5FAA3DC99525(L_60, L_59, NULL);
+			IL2CPP_RAISE_MANAGED_EXCEPTION(L_60, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CConvertTextToSpeechU3Ed__2_MoveNext_mE79561215D30F00751C35920ED514E47AD9C110F_RuntimeMethod_var)));
+		}
+
+IL_01ea_1:
+		{
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:51>
+			AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_61 = V_4;
+			V_2 = L_61;
+			goto IL_020f;
+		}
+	}
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_01ef;
+		}
+		throw e;
+	}
+
+CATCH_01ef:
+	{
+		Exception_t* L_62 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		V_9 = L_62;
+		__this->___U3CU3E1__state = ((int32_t)-2);
+		__this->___U3CfilePathU3E5__2 = (String_t*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CfilePathU3E5__2), (void*)(String_t*)NULL);
+		AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF* L_63 = (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF*)(&__this->___U3CU3Et__builder);
+		Exception_t* L_64 = V_9;
+		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF_il2cpp_TypeInfo_var)));
+		AsyncTaskMethodBuilder_1_SetException_m2FE876EDDC2E4F3A0CDA14E2360E2C806BF5E2B6(L_63, L_64, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AsyncTaskMethodBuilder_1_SetException_m2FE876EDDC2E4F3A0CDA14E2360E2C806BF5E2B6_RuntimeMethod_var)));
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+		goto IL_022a;
+	}
+
+IL_020f:
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:52>
+		__this->___U3CU3E1__state = ((int32_t)-2);
+		__this->___U3CfilePathU3E5__2 = (String_t*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CfilePathU3E5__2), (void*)(String_t*)NULL);
+		AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF* L_65 = (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF*)(&__this->___U3CU3Et__builder);
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_66 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF_il2cpp_TypeInfo_var);
+		AsyncTaskMethodBuilder_1_SetResult_mF62BDDDE4117AA164F8FDDA8C7E9E9FE3FDD79D3(L_65, L_66, AsyncTaskMethodBuilder_1_SetResult_mF62BDDDE4117AA164F8FDDA8C7E9E9FE3FDD79D3_RuntimeMethod_var);
+	}
+
+IL_022a:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void U3CConvertTextToSpeechU3Ed__2_MoveNext_mE79561215D30F00751C35920ED514E47AD9C110F_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5*>(__this + _offset);
+	U3CConvertTextToSpeechU3Ed__2_MoveNext_mE79561215D30F00751C35920ED514E47AD9C110F(_thisAdjusted, method);
+}
+// Method Definition Index: 109903
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CConvertTextToSpeechU3Ed__2_SetStateMachine_m464819641D2EA5F3CBA8464F1CB98E6F75872781 (U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_SetStateMachine_m8889CD98833041D0F942AF4FFA070793D6A75B15_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF* L_0 = (AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF*)(&__this->___U3CU3Et__builder);
+		RuntimeObject* L_1 = ___0_stateMachine;
+		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_1_t2C4D7E1C76681879D1D1737BCD4B020BC81E81DF_il2cpp_TypeInfo_var);
+		AsyncTaskMethodBuilder_1_SetStateMachine_m8889CD98833041D0F942AF4FFA070793D6A75B15(L_0, L_1, AsyncTaskMethodBuilder_1_SetStateMachine_m8889CD98833041D0F942AF4FFA070793D6A75B15_RuntimeMethod_var);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void U3CConvertTextToSpeechU3Ed__2_SetStateMachine_m464819641D2EA5F3CBA8464F1CB98E6F75872781_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
+{
+	U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<U3CConvertTextToSpeechU3Ed__2_t0C98F42333D3D75897A9122A29D6F9AC426780A5*>(__this + _offset);
+	U3CConvertTextToSpeechU3Ed__2_SetStateMachine_m464819641D2EA5F3CBA8464F1CB98E6F75872781(_thisAdjusted, ___0_stateMachine, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 109904
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetCachedFileU3Ed__5_MoveNext_m7531D0CF78AE7D77F4F458C521D24B78386A9B29 (U3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808_TisU3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93_mB94BC91A2207DCBD0B3B2A7ACF9E1E3A13712492_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_SetResult_mA33666F8F9751DDF31F6C4C22C991E9F4BDA52B0_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskAwaiter_1_GetResult_m46820317903FD726C7B5337DD3861F0AB0DDD6B0_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskAwaiter_1_get_IsCompleted_m896CDD4304D3FD8B44E321EB886905CA845848F2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Task_1_GetAwaiter_m5ACC74BF4CDE3FBDF91F2F26DF141DD79DDEE5C0_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
+	TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	Exception_t* V_3 = NULL;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+	}
+	try
+	{
+		{
+			int32_t L_1 = V_0;
+			if (!L_1)
+			{
+				goto IL_004b_1;
+			}
+		}
+		{
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:76>
+			il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+			bool L_2;
+			L_2 = Application_get_isPlaying_m25B0ABDFEF54F5370CD3F263A813540843D00F34(NULL);
+			if (!L_2)
+			{
+				goto IL_0071_1;
+			}
+		}
+		{
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:78>
+			String_t* L_3 = __this->___filePath;
+			Task_1_t46575E75F710D631831E756B5DE20429700F6B95* L_4;
+			L_4 = FileManager_Read_mBD428D42D4F59B5B24F136E661FC2D0DABFEAFE4(L_3, NULL);
+			NullCheck(L_4);
+			TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808 L_5;
+			L_5 = Task_1_GetAwaiter_m5ACC74BF4CDE3FBDF91F2F26DF141DD79DDEE5C0(L_4, Task_1_GetAwaiter_m5ACC74BF4CDE3FBDF91F2F26DF141DD79DDEE5C0_RuntimeMethod_var);
+			V_2 = L_5;
+			bool L_6;
+			L_6 = TaskAwaiter_1_get_IsCompleted_m896CDD4304D3FD8B44E321EB886905CA845848F2((&V_2), TaskAwaiter_1_get_IsCompleted_m896CDD4304D3FD8B44E321EB886905CA845848F2_RuntimeMethod_var);
+			if (L_6)
+			{
+				goto IL_0067_1;
+			}
+		}
+		{
+			int32_t L_7 = 0;
+			V_0 = L_7;
+			__this->___U3CU3E1__state = L_7;
+			TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808 L_8 = V_2;
+			__this->___U3CU3Eu__1 = L_8;
+			Il2CppCodeGenWriteBarrier((void**)&(((&__this->___U3CU3Eu__1))->___m_task), (void*)NULL);
+			AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81* L_9 = (AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81*)(&__this->___U3CU3Et__builder);
+			il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81_il2cpp_TypeInfo_var);
+			AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808_TisU3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93_mB94BC91A2207DCBD0B3B2A7ACF9E1E3A13712492(L_9, (&V_2), __this, AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808_TisU3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93_mB94BC91A2207DCBD0B3B2A7ACF9E1E3A13712492_RuntimeMethod_var);
+			goto IL_00b4;
+		}
+
+IL_004b_1:
+		{
+			TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808 L_10 = __this->___U3CU3Eu__1;
+			V_2 = L_10;
+			TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808* L_11 = (TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808*)(&__this->___U3CU3Eu__1);
+			il2cpp_codegen_initobj(L_11, sizeof(TaskAwaiter_1_t7E7C3F965F4ECF1DD3680288653A559E29B40808));
+			int32_t L_12 = (-1);
+			V_0 = L_12;
+			__this->___U3CU3E1__state = L_12;
+		}
+
+IL_0067_1:
+		{
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13;
+			L_13 = TaskAwaiter_1_GetResult_m46820317903FD726C7B5337DD3861F0AB0DDD6B0((&V_2), TaskAwaiter_1_GetResult_m46820317903FD726C7B5337DD3861F0AB0DDD6B0_RuntimeMethod_var);
+			V_1 = L_13;
+			goto IL_00a0;
+		}
+
+IL_0071_1:
+		{
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:82>
+			il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+			String_t* L_14;
+			L_14 = Application_get_streamingAssetsPath_mB904BCD9A7A4F18A52C175DE4A81F5DC3010CDB5(NULL);
+			String_t* L_15 = __this->___filePath;
+			il2cpp_codegen_runtime_class_init_inline(Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_il2cpp_TypeInfo_var);
+			String_t* L_16;
+			L_16 = Path_Combine_m1ADAC05CDA2D1D61B172DF65A81E86592696BEAE(L_14, L_15, NULL);
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17;
+			L_17 = File_ReadAllBytes_m704CBBA3F130C94F5A3E0BE2A93D9E9D79DC3E24(L_16, NULL);
+			V_1 = L_17;
+			goto IL_00a0;
+		}
+	}
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_0089;
+		}
+		throw e;
+	}
+
+CATCH_0089:
+	{
+		Exception_t* L_18 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		V_3 = L_18;
+		__this->___U3CU3E1__state = ((int32_t)-2);
+		AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81* L_19 = (AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81*)(&__this->___U3CU3Et__builder);
+		Exception_t* L_20 = V_3;
+		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81_il2cpp_TypeInfo_var)));
+		AsyncTaskMethodBuilder_1_SetException_mF567C6A1FEA33A1EF9F395C24D9CD4095E2B70A6(L_19, L_20, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AsyncTaskMethodBuilder_1_SetException_mF567C6A1FEA33A1EF9F395C24D9CD4095E2B70A6_RuntimeMethod_var)));
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+		goto IL_00b4;
+	}
+
+IL_00a0:
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:84>
+		__this->___U3CU3E1__state = ((int32_t)-2);
+		AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81* L_21 = (AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81*)(&__this->___U3CU3Et__builder);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81_il2cpp_TypeInfo_var);
+		AsyncTaskMethodBuilder_1_SetResult_mA33666F8F9751DDF31F6C4C22C991E9F4BDA52B0(L_21, L_22, AsyncTaskMethodBuilder_1_SetResult_mA33666F8F9751DDF31F6C4C22C991E9F4BDA52B0_RuntimeMethod_var);
+	}
+
+IL_00b4:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void U3CGetCachedFileU3Ed__5_MoveNext_m7531D0CF78AE7D77F4F458C521D24B78386A9B29_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	U3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<U3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93*>(__this + _offset);
+	U3CGetCachedFileU3Ed__5_MoveNext_m7531D0CF78AE7D77F4F458C521D24B78386A9B29(_thisAdjusted, method);
+}
+// Method Definition Index: 109905
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetCachedFileU3Ed__5_SetStateMachine_m2FD59B630099452CECB7DCF037463062DA17F6B8 (U3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_SetStateMachine_mAD061BEAE640C56538A74B398FCF9195BCED98E4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81* L_0 = (AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81*)(&__this->___U3CU3Et__builder);
+		RuntimeObject* L_1 = ___0_stateMachine;
+		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_1_tF4B144BF5EE52E8AC70FFD31FC2684642AC52B81_il2cpp_TypeInfo_var);
+		AsyncTaskMethodBuilder_1_SetStateMachine_mAD061BEAE640C56538A74B398FCF9195BCED98E4(L_0, L_1, AsyncTaskMethodBuilder_1_SetStateMachine_mAD061BEAE640C56538A74B398FCF9195BCED98E4_RuntimeMethod_var);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void U3CGetCachedFileU3Ed__5_SetStateMachine_m2FD59B630099452CECB7DCF037463062DA17F6B8_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
+{
+	U3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<U3CGetCachedFileU3Ed__5_t6F65D4BF5D18308C4325637A201AB8CEB2E65E93*>(__this + _offset);
+	U3CGetCachedFileU3Ed__5_SetStateMachine_m2FD59B630099452CECB7DCF037463062DA17F6B8(_thisAdjusted, ___0_stateMachine, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 109906
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CIsFileCachedU3Ed__6_MoveNext_m7B4D64C97E9EA7157B6E98FE77DD0282D0AA7CB1 (U3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35_TisU3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B_m6F73BA14D5CB80D4D5ACD5369B8BE4A39EE67BCA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_SetResult_mF21C48FC9CEC24F4E9C5975C54F87BE9CA179046_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskAwaiter_1_GetResult_mB0D209154690F6972CF22B23275167F6A404B08B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskAwaiter_1_get_IsCompleted_mCAA0D1EB5A6601DF81D5ED06BB0720D47C520DF9_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Task_1_GetAwaiter_m2245DA7A0F2185DD5617D63F1544165AE6101935_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	bool V_1 = false;
+	TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	Exception_t* V_3 = NULL;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+	}
+	try
+	{
+		{
+			int32_t L_1 = V_0;
+			if (!L_1)
+			{
+				goto IL_004b_1;
+			}
+		}
+		{
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:91>
+			il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+			bool L_2;
+			L_2 = Application_get_isPlaying_m25B0ABDFEF54F5370CD3F263A813540843D00F34(NULL);
+			if (!L_2)
+			{
+				goto IL_0071_1;
+			}
+		}
+		{
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:93>
+			String_t* L_3 = __this->___filePath;
+			Task_1_t824317F4B958F7512E8F7300511752937A6C6043* L_4;
+			L_4 = FileManager_Exists_mDB38A5A7D420462E082A4F6883A437E97CA873D7(L_3, NULL);
+			NullCheck(L_4);
+			TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35 L_5;
+			L_5 = Task_1_GetAwaiter_m2245DA7A0F2185DD5617D63F1544165AE6101935(L_4, Task_1_GetAwaiter_m2245DA7A0F2185DD5617D63F1544165AE6101935_RuntimeMethod_var);
+			V_2 = L_5;
+			bool L_6;
+			L_6 = TaskAwaiter_1_get_IsCompleted_mCAA0D1EB5A6601DF81D5ED06BB0720D47C520DF9((&V_2), TaskAwaiter_1_get_IsCompleted_mCAA0D1EB5A6601DF81D5ED06BB0720D47C520DF9_RuntimeMethod_var);
+			if (L_6)
+			{
+				goto IL_0067_1;
+			}
+		}
+		{
+			int32_t L_7 = 0;
+			V_0 = L_7;
+			__this->___U3CU3E1__state = L_7;
+			TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35 L_8 = V_2;
+			__this->___U3CU3Eu__1 = L_8;
+			Il2CppCodeGenWriteBarrier((void**)&(((&__this->___U3CU3Eu__1))->___m_task), (void*)NULL);
+			AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* L_9 = (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA*)(&__this->___U3CU3Et__builder);
+			il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA_il2cpp_TypeInfo_var);
+			AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35_TisU3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B_m6F73BA14D5CB80D4D5ACD5369B8BE4A39EE67BCA(L_9, (&V_2), __this, AsyncTaskMethodBuilder_1_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35_TisU3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B_m6F73BA14D5CB80D4D5ACD5369B8BE4A39EE67BCA_RuntimeMethod_var);
+			goto IL_00b4;
+		}
+
+IL_004b_1:
+		{
+			TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35 L_10 = __this->___U3CU3Eu__1;
+			V_2 = L_10;
+			TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35* L_11 = (TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35*)(&__this->___U3CU3Eu__1);
+			il2cpp_codegen_initobj(L_11, sizeof(TaskAwaiter_1_t1F3F1A2BD44A71ED705D6586CA2594868672DE35));
+			int32_t L_12 = (-1);
+			V_0 = L_12;
+			__this->___U3CU3E1__state = L_12;
+		}
+
+IL_0067_1:
+		{
+			bool L_13;
+			L_13 = TaskAwaiter_1_GetResult_mB0D209154690F6972CF22B23275167F6A404B08B((&V_2), TaskAwaiter_1_GetResult_mB0D209154690F6972CF22B23275167F6A404B08B_RuntimeMethod_var);
+			V_1 = L_13;
+			goto IL_00a0;
+		}
+
+IL_0071_1:
+		{
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:97>
+			il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+			String_t* L_14;
+			L_14 = Application_get_streamingAssetsPath_mB904BCD9A7A4F18A52C175DE4A81F5DC3010CDB5(NULL);
+			String_t* L_15 = __this->___filePath;
+			il2cpp_codegen_runtime_class_init_inline(Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_il2cpp_TypeInfo_var);
+			String_t* L_16;
+			L_16 = Path_Combine_m1ADAC05CDA2D1D61B172DF65A81E86592696BEAE(L_14, L_15, NULL);
+			bool L_17;
+			L_17 = File_Exists_m95E329ABBE3EAD6750FE1989BBA6884457136D4A(L_16, NULL);
+			V_1 = L_17;
+			goto IL_00a0;
+		}
+	}
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_0089;
+		}
+		throw e;
+	}
+
+CATCH_0089:
+	{
+		Exception_t* L_18 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		V_3 = L_18;
+		__this->___U3CU3E1__state = ((int32_t)-2);
+		AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* L_19 = (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA*)(&__this->___U3CU3Et__builder);
+		Exception_t* L_20 = V_3;
+		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA_il2cpp_TypeInfo_var)));
+		AsyncTaskMethodBuilder_1_SetException_mB8F5D5EF18A12CBFF3C7D54CE6382DBB1640C0FD(L_19, L_20, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AsyncTaskMethodBuilder_1_SetException_mB8F5D5EF18A12CBFF3C7D54CE6382DBB1640C0FD_RuntimeMethod_var)));
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+		goto IL_00b4;
+	}
+
+IL_00a0:
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/Provider/FileTextToSpeechProvider.cs:99>
+		__this->___U3CU3E1__state = ((int32_t)-2);
+		AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* L_21 = (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA*)(&__this->___U3CU3Et__builder);
+		bool L_22 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA_il2cpp_TypeInfo_var);
+		AsyncTaskMethodBuilder_1_SetResult_mF21C48FC9CEC24F4E9C5975C54F87BE9CA179046(L_21, L_22, AsyncTaskMethodBuilder_1_SetResult_mF21C48FC9CEC24F4E9C5975C54F87BE9CA179046_RuntimeMethod_var);
+	}
+
+IL_00b4:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void U3CIsFileCachedU3Ed__6_MoveNext_m7B4D64C97E9EA7157B6E98FE77DD0282D0AA7CB1_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	U3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<U3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B*>(__this + _offset);
+	U3CIsFileCachedU3Ed__6_MoveNext_m7B4D64C97E9EA7157B6E98FE77DD0282D0AA7CB1(_thisAdjusted, method);
+}
+// Method Definition Index: 109907
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CIsFileCachedU3Ed__6_SetStateMachine_mA90BBF758BB2B54FDFD412171B41ECDC59105BD6 (U3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_SetStateMachine_m9D382E265E211762EDB525CF74EBB7FA21DDDCE8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA* L_0 = (AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA*)(&__this->___U3CU3Et__builder);
+		RuntimeObject* L_1 = ___0_stateMachine;
+		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_1_t651E7BA5C7209C40335555F361280911CF711AAA_il2cpp_TypeInfo_var);
+		AsyncTaskMethodBuilder_1_SetStateMachine_m9D382E265E211762EDB525CF74EBB7FA21DDDCE8(L_0, L_1, AsyncTaskMethodBuilder_1_SetStateMachine_m9D382E265E211762EDB525CF74EBB7FA21DDDCE8_RuntimeMethod_var);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void U3CIsFileCachedU3Ed__6_SetStateMachine_mA90BBF758BB2B54FDFD412171B41ECDC59105BD6_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
+{
+	U3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<U3CIsFileCachedU3Ed__6_t90A05D577D21FB522DC45ECBBBF68F89166B382B*>(__this + _offset);
+	U3CIsFileCachedU3Ed__6_SetStateMachine_mA90BBF758BB2B54FDFD412171B41ECDC59105BD6(_thisAdjusted, ___0_stateMachine, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 109910
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* RuntimeConfigurationExtensions_GetTextToSpeechConfiguration_mF5BB573835BDC7A86CC715DAA97B3168414C5D4A (BaseRuntimeConfiguration_tA6534EE83E1A33162E28993006E97132522760C6* ___0_runtimeConfiguration, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RuntimeConfigurationExtensions_tD774A40236605AF922E674C4B618D8DA0E6DD325_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/RuntimeConfigurationExtensions.cs:20>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_0 = ((RuntimeConfigurationExtensions_tD774A40236605AF922E674C4B618D8DA0E6DD325_StaticFields*)il2cpp_codegen_static_fields_for(RuntimeConfigurationExtensions_tD774A40236605AF922E674C4B618D8DA0E6DD325_il2cpp_TypeInfo_var))->___textToSpeechConfiguration;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/RuntimeConfigurationExtensions.cs:22>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_2;
+		L_2 = TextToSpeechConfiguration_LoadConfiguration_m3DBAAB33AEC1E8E127BCE3A8D6A8EC368E60B7CD(NULL);
+		((RuntimeConfigurationExtensions_tD774A40236605AF922E674C4B618D8DA0E6DD325_StaticFields*)il2cpp_codegen_static_fields_for(RuntimeConfigurationExtensions_tD774A40236605AF922E674C4B618D8DA0E6DD325_il2cpp_TypeInfo_var))->___textToSpeechConfiguration = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&((RuntimeConfigurationExtensions_tD774A40236605AF922E674C4B618D8DA0E6DD325_StaticFields*)il2cpp_codegen_static_fields_for(RuntimeConfigurationExtensions_tD774A40236605AF922E674C4B618D8DA0E6DD325_il2cpp_TypeInfo_var))->___textToSpeechConfiguration), (void*)L_2);
+	}
+
+IL_0017:
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/RuntimeConfigurationExtensions.cs:25>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_3 = ((RuntimeConfigurationExtensions_tD774A40236605AF922E674C4B618D8DA0E6DD325_StaticFields*)il2cpp_codegen_static_fields_for(RuntimeConfigurationExtensions_tD774A40236605AF922E674C4B618D8DA0E6DD325_il2cpp_TypeInfo_var))->___textToSpeechConfiguration;
+		return L_3;
+	}
+}
+// Method Definition Index: 109911
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeConfigurationExtensions_SetTextToSpeechConfiguration_mF243F901AE1039B429A8891B41696F3730176974 (BaseRuntimeConfiguration_tA6534EE83E1A33162E28993006E97132522760C6* ___0_runtimeConfiguration, TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* ___1_ttsConfiguration, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RuntimeConfigurationExtensions_tD774A40236605AF922E674C4B618D8DA0E6DD325_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/RuntimeConfigurationExtensions.cs:34>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_0 = ___1_ttsConfiguration;
+		((RuntimeConfigurationExtensions_tD774A40236605AF922E674C4B618D8DA0E6DD325_StaticFields*)il2cpp_codegen_static_fields_for(RuntimeConfigurationExtensions_tD774A40236605AF922E674C4B618D8DA0E6DD325_il2cpp_TypeInfo_var))->___textToSpeechConfiguration = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((RuntimeConfigurationExtensions_tD774A40236605AF922E674C4B618D8DA0E6DD325_StaticFields*)il2cpp_codegen_static_fields_for(RuntimeConfigurationExtensions_tD774A40236605AF922E674C4B618D8DA0E6DD325_il2cpp_TypeInfo_var))->___textToSpeechConfiguration), (void*)L_0);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/RuntimeConfigurationExtensions.cs:35>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 109912
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextToSpeechConfiguration__ctor_mC13BBD3417A441A54DDAEA5B3796E7F51B5C28B0 (TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SettingsObject_1__ctor_m5FDA94AB95229AC21C9CC889650887623C7E99EC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral17F24B740F99D80DFE5E51D32E5D6CD252B29E12);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral265483C9037E1F442D997A959595E93402B01C8D);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2D7469CB75A0721A69AEFBD5D948F064CA3587CF);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9216BDEF5172F1DBAACFFF605E8C99BD4A930973);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechConfiguration.cs:23>
+		__this->___Language = _stringLiteral2D7469CB75A0721A69AEFBD5D948F064CA3587CF;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Language), (void*)_stringLiteral2D7469CB75A0721A69AEFBD5D948F064CA3587CF);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechConfiguration.cs:29>
+		__this->___Voice = _stringLiteral9216BDEF5172F1DBAACFFF605E8C99BD4A930973;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Voice), (void*)_stringLiteral9216BDEF5172F1DBAACFFF605E8C99BD4A930973);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechConfiguration.cs:34>
+		__this->___StreamingAssetCacheDirectoryName = _stringLiteral265483C9037E1F442D997A959595E93402B01C8D;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___StreamingAssetCacheDirectoryName), (void*)_stringLiteral265483C9037E1F442D997A959595E93402B01C8D);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechConfiguration.cs:41>
+		SettingsObject_1__ctor_m5FDA94AB95229AC21C9CC889650887623C7E99EC(__this, SettingsObject_1__ctor_m5FDA94AB95229AC21C9CC889650887623C7E99EC_RuntimeMethod_var);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechConfiguration.cs:43>
+		__this->___Provider = _stringLiteral17F24B740F99D80DFE5E51D32E5D6CD252B29E12;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Provider), (void*)_stringLiteral17F24B740F99D80DFE5E51D32E5D6CD252B29E12);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechConfiguration.cs:44>
+		return;
+	}
+}
+// Method Definition Index: 109913
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* TextToSpeechConfiguration_LoadConfiguration_m3DBAAB33AEC1E8E127BCE3A8D6A8EC368E60B7CD (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Resources_Load_TisTextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F_mA3B32382B318636948C52CC9A94A5F588DC74634_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral98169755957AE540EC41F2BDA298A71F9B48A4CF);
+		s_Il2CppMethodInitialized = true;
+	}
+	TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* V_0 = NULL;
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechConfiguration.cs:53>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_0;
+		L_0 = Resources_Load_TisTextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F_mA3B32382B318636948C52CC9A94A5F588DC74634(_stringLiteral98169755957AE540EC41F2BDA298A71F9B48A4CF, Resources_Load_TisTextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F_mA3B32382B318636948C52CC9A94A5F588DC74634_RuntimeMethod_var);
+		V_0 = L_0;
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechConfiguration.cs:54>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_1 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_2;
+		L_2 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_2)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_3;
+		L_3 = TextToSpeechConfiguration_CreateNewConfiguration_mFED4BED18F21F80456401DDED5F9812DC7551475(NULL);
+		return L_3;
+	}
+
+IL_001a:
+	{
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_4 = V_0;
+		return L_4;
+	}
+}
+// Method Definition Index: 109914
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* TextToSpeechConfiguration_CreateNewConfiguration_mFED4BED18F21F80456401DDED5F9812DC7551475 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ScriptableObject_CreateInstance_TisTextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F_m97A93DDF759CA08CF4CCECBD44CA7BF1976DC899_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* V_0 = NULL;
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechConfiguration.cs:59>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_0;
+		L_0 = ScriptableObject_CreateInstance_TisTextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F_m97A93DDF759CA08CF4CCECBD44CA7BF1976DC899(ScriptableObject_CreateInstance_TisTextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F_m97A93DDF759CA08CF4CCECBD44CA7BF1976DC899_RuntimeMethod_var);
+		V_0 = L_0;
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechConfiguration.cs:60>
+		BaseRuntimeConfiguration_tA6534EE83E1A33162E28993006E97132522760C6* L_1;
+		L_1 = RuntimeConfigurator_get_Configuration_m240115A530335A9A799EB54CE92C9DDC15A00F10(NULL);
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_2 = V_0;
+		RuntimeConfigurationExtensions_SetTextToSpeechConfiguration_mF243F901AE1039B429A8891B41696F3730176974(L_1, L_2, NULL);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechConfiguration.cs:81>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_3 = V_0;
+		return L_3;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 109915
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextToSpeechProviderFactory__ctor_mD2BA3D191ED493F3F69AF96CE8B464D75CF2A3DB (TextToSpeechProviderFactory_tEC7E017208D7F8B3BA5979232DFDE02996A68361* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_m642740E088498D28484DC1CEDF07A3C2AFDF3A71_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_t207C1A9F488C00E09528538826414BBA0834B83C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerable_1_t6686595E4CB7AC210F0EF075F7B1DD4A21D3902B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_1_t889CCC5EFE6A6E3DAB66C7475F56D94D53F43D0E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ReflectionUtils_GetConcreteImplementationsOf_TisITextToSpeechProvider_t21ECCBBEF7A9B3113C39D71919E273890D2FF967_mC557E281CAB87F05A0A182584FE9C4C157638B5A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Singleton_1__ctor_mAE0667ADA8CF22651A9B33AE5107E45BFB1CAB7B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Singleton_1_t280A0EEC0ACADAE3E305AEFB3F247ED72DDF2315_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	Type_t* V_1 = NULL;
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:60>
+		Dictionary_2_t207C1A9F488C00E09528538826414BBA0834B83C* L_0 = (Dictionary_2_t207C1A9F488C00E09528538826414BBA0834B83C*)il2cpp_codegen_object_new(Dictionary_2_t207C1A9F488C00E09528538826414BBA0834B83C_il2cpp_TypeInfo_var);
+		Dictionary_2__ctor_m642740E088498D28484DC1CEDF07A3C2AFDF3A71(L_0, Dictionary_2__ctor_m642740E088498D28484DC1CEDF07A3C2AFDF3A71_RuntimeMethod_var);
+		__this->___registeredProvider = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___registeredProvider), (void*)L_0);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:62>
+		il2cpp_codegen_runtime_class_init_inline(Singleton_1_t280A0EEC0ACADAE3E305AEFB3F247ED72DDF2315_il2cpp_TypeInfo_var);
+		Singleton_1__ctor_mAE0667ADA8CF22651A9B33AE5107E45BFB1CAB7B(__this, Singleton_1__ctor_mAE0667ADA8CF22651A9B33AE5107E45BFB1CAB7B_RuntimeMethod_var);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:64>
+		RuntimeObject* L_1;
+		L_1 = ReflectionUtils_GetConcreteImplementationsOf_TisITextToSpeechProvider_t21ECCBBEF7A9B3113C39D71919E273890D2FF967_mC557E281CAB87F05A0A182584FE9C4C157638B5A(ReflectionUtils_GetConcreteImplementationsOf_TisITextToSpeechProvider_t21ECCBBEF7A9B3113C39D71919E273890D2FF967_mC557E281CAB87F05A0A182584FE9C4C157638B5A_RuntimeMethod_var);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:66>
+		NullCheck(L_1);
+		RuntimeObject* L_2;
+		L_2 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, IEnumerable_1_t6686595E4CB7AC210F0EF075F7B1DD4A21D3902B_il2cpp_TypeInfo_var, L_1);
+		V_0 = L_2;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0036:
+			{
+				{
+					RuntimeObject* L_3 = V_0;
+					if (!L_3)
+					{
+						goto IL_003f;
+					}
+				}
+				{
+					RuntimeObject* L_4 = V_0;
+					NullCheck(L_4);
+					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_4);
+				}
+
+IL_003f:
+				{
+					return;
+				}
+			}
+		});
+		try
+		{
+			{
+				goto IL_002c_1;
+			}
+
+IL_001e_1:
+			{
+				//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:66>
+				RuntimeObject* L_5 = V_0;
+				NullCheck(L_5);
+				Type_t* L_6;
+				L_6 = InterfaceFuncInvoker0< Type_t* >::Invoke(0, IEnumerator_1_t889CCC5EFE6A6E3DAB66C7475F56D94D53F43D0E_il2cpp_TypeInfo_var, L_5);
+				V_1 = L_6;
+				//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:68>
+				Type_t* L_7 = V_1;
+				TextToSpeechProviderFactory_RegisterProvider_mF21DEDDF9D8FCDE2357FDF965E5E76078E8E38C3(__this, L_7, NULL);
+			}
+
+IL_002c_1:
+			{
+				//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:66>
+				RuntimeObject* L_8 = V_0;
+				NullCheck(L_8);
+				bool L_9;
+				L_9 = InterfaceFuncInvoker0< bool >::Invoke(0, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_8);
+				if (L_9)
+				{
+					goto IL_001e_1;
+				}
+			}
+			{
+				goto IL_0040;
+			}
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0040:
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:70>
+		return;
+	}
+}
+// Method Definition Index: 109917
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextToSpeechProviderFactory_RegisterProvider_mF21DEDDF9D8FCDE2357FDF965E5E76078E8E38C3 (TextToSpeechProviderFactory_tEC7E017208D7F8B3BA5979232DFDE02996A68361* __this, Type_t* ___0_textToSpeechProviderType, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BaseCreator_t4E77E30B98D4C4108F69664AA8741F1E18EA566F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Add_mAA03B15A669B250362B4BFACC0CC06863094CD36_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ITextToSpeechProvider_t21ECCBBEF7A9B3113C39D71919E273890D2FF967_0_0_0_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:86>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (ITextToSpeechProvider_t21ECCBBEF7A9B3113C39D71919E273890D2FF967_0_0_0_var) };
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.systemtype_class);
+		Type_t* L_1;
+		L_1 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_0, NULL);
+		Type_t* L_2 = ___0_textToSpeechProviderType;
+		NullCheck(L_1);
+		bool L_3;
+		L_3 = VirtualFuncInvoker1< bool, Type_t* >::Invoke(22, L_1, L_2);
+		if (L_3)
+		{
+			goto IL_002d;
+		}
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:88>
+		Type_t* L_4 = ___0_textToSpeechProviderType;
+		NullCheck(L_4);
+		String_t* L_5;
+		L_5 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_4);
+		String_t* L_6;
+		L_6 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral3C686C624D22B0C45E4FADFB00FA535DDDC88AD7)), L_5, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral1032683CCF3D2EA1A66CE98F8F735078558EC71C)), NULL);
+		InvalidProviderException_t1E120054284844CBAC1E9F71CDB9B4FF0DF648CF* L_7 = (InvalidProviderException_t1E120054284844CBAC1E9F71CDB9B4FF0DF648CF*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidProviderException_t1E120054284844CBAC1E9F71CDB9B4FF0DF648CF_il2cpp_TypeInfo_var)));
+		InvalidProviderException__ctor_m934E6C3F7E4B9BFDE82676F6103ED58FDFACA748(L_7, L_6, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_7, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TextToSpeechProviderFactory_RegisterProvider_mF21DEDDF9D8FCDE2357FDF965E5E76078E8E38C3_RuntimeMethod_var)));
+	}
+
+IL_002d:
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:91>
+		Dictionary_2_t207C1A9F488C00E09528538826414BBA0834B83C* L_8 = __this->___registeredProvider;
+		Type_t* L_9 = ___0_textToSpeechProviderType;
+		NullCheck(L_9);
+		String_t* L_10;
+		L_10 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_9);
+		Type_t* L_11 = ___0_textToSpeechProviderType;
+		BaseCreator_t4E77E30B98D4C4108F69664AA8741F1E18EA566F* L_12 = (BaseCreator_t4E77E30B98D4C4108F69664AA8741F1E18EA566F*)il2cpp_codegen_object_new(BaseCreator_t4E77E30B98D4C4108F69664AA8741F1E18EA566F_il2cpp_TypeInfo_var);
+		BaseCreator__ctor_m827F5EC6C61DF648234AC57BBB6452C6EBC5856C(L_12, L_11, NULL);
+		NullCheck(L_8);
+		Dictionary_2_Add_mAA03B15A669B250362B4BFACC0CC06863094CD36(L_8, L_10, L_12, Dictionary_2_Add_mAA03B15A669B250362B4BFACC0CC06863094CD36_RuntimeMethod_var);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:92>
+		return;
+	}
+}
+// Method Definition Index: 109918
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TextToSpeechProviderFactory_CreateProvider_m8BD567EDD395F4898AE33DE54076FBCB300493B2 (TextToSpeechProviderFactory_tEC7E017208D7F8B3BA5979232DFDE02996A68361* __this, const RuntimeMethod* method) 
+{
+	TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* V_0 = NULL;
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:99>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_0;
+		L_0 = TextToSpeechConfiguration_LoadConfiguration_m3DBAAB33AEC1E8E127BCE3A8D6A8EC368E60B7CD(NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:100>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_1 = V_0;
+		RuntimeObject* L_2;
+		L_2 = TextToSpeechProviderFactory_CreateProvider_mDCA130C7D38B3AEEE18DB518F0F9096E2476AD16(__this, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 109919
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TextToSpeechProviderFactory_CreateProvider_mDCA130C7D38B3AEEE18DB518F0F9096E2476AD16 (TextToSpeechProviderFactory_tEC7E017208D7F8B3BA5979232DFDE02996A68361* __this, TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* ___0_configuration, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_ContainsKey_mD848213574C438C888FE61A26CC572808248226D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_get_Item_mB2911BAAD47F3DBAE9A9AF40F1C2ACEC871912B3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ITextToSpeechCreator_t033F33FE63FF6DC8F4519840B92542C17147F0CD_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:108>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_0 = ___0_configuration;
+		NullCheck(L_0);
+		String_t* L_1 = L_0->___Provider;
+		bool L_2;
+		L_2 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_1, NULL);
+		if (!L_2)
+		{
+			goto IL_002d;
+		}
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:110>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_3 = ___0_configuration;
+		NullCheck(L_3);
+		Type_t* L_4;
+		L_4 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(L_3, NULL);
+		NullCheck(L_4);
+		String_t* L_5;
+		L_5 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_4);
+		String_t* L_6;
+		L_6 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral36394919BE4BA7876D9963381AECED9103E7AED7)), L_5, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralA71835C02B0068E7EB5DB4C34281E4F9F69A9471)), NULL);
+		NoConfigurationFoundException_t728FF809CE0803B5EECC9D2F4B0963B191D3BC44* L_7 = (NoConfigurationFoundException_t728FF809CE0803B5EECC9D2F4B0963B191D3BC44*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NoConfigurationFoundException_t728FF809CE0803B5EECC9D2F4B0963B191D3BC44_il2cpp_TypeInfo_var)));
+		NoConfigurationFoundException__ctor_mFB12B9A42A082DAE0B486F97B1D8500697273412(L_7, L_6, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_7, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TextToSpeechProviderFactory_CreateProvider_mDCA130C7D38B3AEEE18DB518F0F9096E2476AD16_RuntimeMethod_var)));
+	}
+
+IL_002d:
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:113>
+		Dictionary_2_t207C1A9F488C00E09528538826414BBA0834B83C* L_8 = __this->___registeredProvider;
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_9 = ___0_configuration;
+		NullCheck(L_9);
+		String_t* L_10 = L_9->___Provider;
+		NullCheck(L_8);
+		bool L_11;
+		L_11 = Dictionary_2_ContainsKey_mD848213574C438C888FE61A26CC572808248226D(L_8, L_10, Dictionary_2_ContainsKey_mD848213574C438C888FE61A26CC572808248226D_RuntimeMethod_var);
+		if (L_11)
+		{
+			goto IL_005b;
+		}
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:115>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_12 = ___0_configuration;
+		NullCheck(L_12);
+		String_t* L_13 = L_12->___Provider;
+		String_t* L_14;
+		L_14 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral7A5445989139CFB997A9544D62B0A6BC4BBF8BF6)), L_13, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral176CA81FCAAFC7E28768895C4C996AE51DD32E78)), NULL);
+		NoMatchingProviderFoundException_tF29724F243F43D010076DA4B50CC1FBA10786703* L_15 = (NoMatchingProviderFoundException_tF29724F243F43D010076DA4B50CC1FBA10786703*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NoMatchingProviderFoundException_tF29724F243F43D010076DA4B50CC1FBA10786703_il2cpp_TypeInfo_var)));
+		NoMatchingProviderFoundException__ctor_mBC8883E62F7676DB1EA90C0FFA866C609C1B6392(L_15, L_14, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_15, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TextToSpeechProviderFactory_CreateProvider_mDCA130C7D38B3AEEE18DB518F0F9096E2476AD16_RuntimeMethod_var)));
+	}
+
+IL_005b:
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:118>
+		Dictionary_2_t207C1A9F488C00E09528538826414BBA0834B83C* L_16 = __this->___registeredProvider;
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_17 = ___0_configuration;
+		NullCheck(L_17);
+		String_t* L_18 = L_17->___Provider;
+		NullCheck(L_16);
+		RuntimeObject* L_19;
+		L_19 = Dictionary_2_get_Item_mB2911BAAD47F3DBAE9A9AF40F1C2ACEC871912B3(L_16, L_18, Dictionary_2_get_Item_mB2911BAAD47F3DBAE9A9AF40F1C2ACEC871912B3_RuntimeMethod_var);
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_20 = ___0_configuration;
+		NullCheck(L_19);
+		RuntimeObject* L_21;
+		L_21 = InterfaceFuncInvoker1< RuntimeObject*, TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* >::Invoke(0, ITextToSpeechCreator_t033F33FE63FF6DC8F4519840B92542C17147F0CD_il2cpp_TypeInfo_var, L_19, L_20);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:120>
+		return L_21;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 109923
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseCreator__ctor_m827F5EC6C61DF648234AC57BBB6452C6EBC5856C (BaseCreator_t4E77E30B98D4C4108F69664AA8741F1E18EA566F* __this, Type_t* ___0_textToSpeechProviderType, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ITextToSpeechProvider_t21ECCBBEF7A9B3113C39D71919E273890D2FF967_0_0_0_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:43>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:45>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (ITextToSpeechProvider_t21ECCBBEF7A9B3113C39D71919E273890D2FF967_0_0_0_var) };
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.systemtype_class);
+		Type_t* L_1;
+		L_1 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_0, NULL);
+		Type_t* L_2 = ___0_textToSpeechProviderType;
+		NullCheck(L_1);
+		bool L_3;
+		L_3 = VirtualFuncInvoker1< bool, Type_t* >::Invoke(22, L_1, L_2);
+		if (L_3)
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:47>
+		Type_t* L_4 = ___0_textToSpeechProviderType;
+		NullCheck(L_4);
+		String_t* L_5;
+		L_5 = VirtualFuncInvoker0< String_t* >::Invoke(8, L_4);
+		String_t* L_6;
+		L_6 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral3C686C624D22B0C45E4FADFB00FA535DDDC88AD7)), L_5, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral3D4FE0CEFC04B14D3D9675C05BF4227B4DD7F2C9)), NULL);
+		InvalidProviderException_t1E120054284844CBAC1E9F71CDB9B4FF0DF648CF* L_7 = (InvalidProviderException_t1E120054284844CBAC1E9F71CDB9B4FF0DF648CF*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidProviderException_t1E120054284844CBAC1E9F71CDB9B4FF0DF648CF_il2cpp_TypeInfo_var)));
+		InvalidProviderException__ctor_m934E6C3F7E4B9BFDE82676F6103ED58FDFACA748(L_7, L_6, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_7, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&BaseCreator__ctor_m827F5EC6C61DF648234AC57BBB6452C6EBC5856C_RuntimeMethod_var)));
+	}
+
+IL_0033:
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:50>
+		Type_t* L_8 = ___0_textToSpeechProviderType;
+		__this->___textToSpeechProviderType = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___textToSpeechProviderType), (void*)L_8);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:51>
+		return;
+	}
+}
+// Method Definition Index: 109924
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BaseCreator_Create_m89DC1D0285DC5C22C63880E4D3BD035C0DB03EFA (BaseCreator_t4E77E30B98D4C4108F69664AA8741F1E18EA566F* __this, TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* ___0_configuration, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ITextToSpeechProvider_t21ECCBBEF7A9B3113C39D71919E273890D2FF967_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:54>
+		Type_t* L_0 = __this->___textToSpeechProviderType;
+		RuntimeObject* L_1;
+		L_1 = Activator_CreateInstance_mFF030428C64FDDFACC74DFAC97388A1C628BFBCF(L_0, NULL);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:55>
+		RuntimeObject* L_2 = ((RuntimeObject*)IsInst((RuntimeObject*)L_1, ITextToSpeechProvider_t21ECCBBEF7A9B3113C39D71919E273890D2FF967_il2cpp_TypeInfo_var));
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_3 = ___0_configuration;
+		NullCheck(L_2);
+		InterfaceActionInvoker1< TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* >::Invoke(0, ITextToSpeechProvider_t21ECCBBEF7A9B3113C39D71919E273890D2FF967_il2cpp_TypeInfo_var, L_2, L_3);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:56>
+		return L_2;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 109925
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NoMatchingProviderFoundException__ctor_mBC8883E62F7676DB1EA90C0FFA866C609C1B6392 (NoMatchingProviderFoundException_tF29724F243F43D010076DA4B50CC1FBA10786703* __this, String_t* ___0_msg, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:125>
+		String_t* L_0 = ___0_msg;
+		il2cpp_codegen_runtime_class_init_inline(Exception_t_il2cpp_TypeInfo_var);
+		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(__this, L_0, NULL);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:125>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 109926
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NoConfigurationFoundException__ctor_mFB12B9A42A082DAE0B486F97B1D8500697273412 (NoConfigurationFoundException_t728FF809CE0803B5EECC9D2F4B0963B191D3BC44* __this, String_t* ___0_msg, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:130>
+		String_t* L_0 = ___0_msg;
+		il2cpp_codegen_runtime_class_init_inline(Exception_t_il2cpp_TypeInfo_var);
+		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(__this, L_0, NULL);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:130>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 109927
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InvalidProviderException__ctor_m934E6C3F7E4B9BFDE82676F6103ED58FDFACA748 (InvalidProviderException_t1E120054284844CBAC1E9F71CDB9B4FF0DF648CF* __this, String_t* ___0_msg, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:135>
+		String_t* L_0 = ___0_msg;
+		il2cpp_codegen_runtime_class_init_inline(Exception_t_il2cpp_TypeInfo_var);
+		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(__this, L_0, NULL);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechProviderFactory.cs:135>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 109928
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TextToSpeechUtils_GetUniqueTextToSpeechFilename_m85B7B48280D09335A860C8BBF0FA71A108E824B8 (TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* ___0_configuration, String_t* ___1_text, Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9* ___2_locale, String_t* ___3_format, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral23114468D04FA2B7A2DA455B545DB914D0A3ED94);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3B2C1C62D4D1C2A0C8A9AC42DB00D33C654F9AD0);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCCAC2F2A74353AA4034827863390F45ED5B5408C);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	LocaleIdentifier_t1C6758D6E05D8D5DBCD7FFEC16E8E55547595C18 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechUtils.cs:14>
+		String_t* L_0 = ___1_text;
+		String_t* L_1;
+		L_1 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral23114468D04FA2B7A2DA455B545DB914D0A3ED94, L_0, NULL);
+		V_0 = L_1;
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechUtils.cs:15>
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_3 = L_2;
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_4 = ___0_configuration;
+		NullCheck(L_4);
+		String_t* L_5 = L_4->___Voice;
+		NullCheck(L_3);
+		ArrayElementTypeCheck (L_3, L_5);
+		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_5);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = L_3;
+		Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9* L_7 = ___2_locale;
+		NullCheck(L_7);
+		LocaleIdentifier_t1C6758D6E05D8D5DBCD7FFEC16E8E55547595C18 L_8;
+		L_8 = Locale_get_Identifier_mB725A4E8F29CA5C0544D03E1DD10767B54BCF29F_inline(L_7, NULL);
+		V_1 = L_8;
+		String_t* L_9;
+		L_9 = LocaleIdentifier_get_Code_mD6E9CE9BCBEFE58DEDD482AA3C6BAC6B9BF68AE5_inline((&V_1), NULL);
+		NullCheck(L_6);
+		ArrayElementTypeCheck (L_6, L_9);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_9);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_10 = L_6;
+		String_t* L_11 = V_0;
+		String_t* L_12;
+		L_12 = TextToSpeechUtils_GetMd5Hash_mF802C45AA2C4917307DF54B026C6702064AF0EBF(L_11, NULL);
+		NullCheck(L_12);
+		String_t* L_13;
+		L_13 = String_Replace_mABDB7003A1D0AEDCAE9FF85E3DFFFBA752D2A166(L_12, _stringLiteral3B2C1C62D4D1C2A0C8A9AC42DB00D33C654F9AD0, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, NULL);
+		NullCheck(L_10);
+		ArrayElementTypeCheck (L_10, L_13);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(2), (RuntimeObject*)L_13);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14 = L_10;
+		String_t* L_15 = ___3_format;
+		NullCheck(L_14);
+		ArrayElementTypeCheck (L_14, L_15);
+		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(3), (RuntimeObject*)L_15);
+		String_t* L_16;
+		L_16 = String_Format_m918500C1EFB475181349A79989BB79BB36102894(_stringLiteralCCAC2F2A74353AA4034827863390F45ED5B5408C, L_14, NULL);
+		return L_16;
+	}
+}
+// Method Definition Index: 109929
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* TextToSpeechUtils_ShortsInByteArrayToFloats_mA1A6DA924880F06508B29DE357EC3428D6A47A0D (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_shorts, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_0 = NULL;
+	int32_t V_1 = 0;
+	int16_t V_2 = 0;
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechUtils.cs:23>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_shorts;
+		NullCheck(L_0);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)((int32_t)(((int32_t)(((RuntimeArray*)L_0)->max_length))/2)));
+		V_0 = L_1;
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechUtils.cs:25>
+		V_1 = 0;
+		goto IL_002f;
+	}
+
+IL_000f:
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechUtils.cs:27>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = ___0_shorts;
+		int32_t L_3 = V_1;
+		NullCheck(L_2);
+		int32_t L_4 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_3, 2)), 1));
+		uint8_t L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = ___0_shorts;
+		int32_t L_7 = V_1;
+		NullCheck(L_6);
+		int32_t L_8 = ((int32_t)il2cpp_codegen_multiply(L_7, 2));
+		uint8_t L_9 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_8));
+		V_2 = ((int16_t)((int32_t)(((int32_t)((int32_t)L_5<<8))|(int32_t)L_9)));
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechUtils.cs:28>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_10 = V_0;
+		int32_t L_11 = V_1;
+		int16_t L_12 = V_2;
+		NullCheck(L_10);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(L_11), (float)((float)(((float)L_12)/(32767.0f))));
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechUtils.cs:25>
+		int32_t L_13 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_13, 1));
+	}
+
+IL_002f:
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechUtils.cs:25>
+		int32_t L_14 = V_1;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_15 = V_0;
+		NullCheck(L_15);
+		if ((((int32_t)L_14) < ((int32_t)((int32_t)(((RuntimeArray*)L_15)->max_length)))))
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechUtils.cs:31>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_16 = V_0;
+		return L_16;
+	}
+}
+// Method Definition Index: 109930
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TextToSpeechUtils_GetMd5Hash_mF802C45AA2C4917307DF54B026C6702064AF0EBF (String_t* ___0_input, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringBuilder_t_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral65A0F9B64ACE7C859A284EA54B1190CBF83E1260);
+		s_Il2CppMethodInitialized = true;
+	}
+	MD5_t808E6AE387D5FCC368DBB86576572C1564D17E5A* V_0 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
+	StringBuilder_t* V_2 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_3 = NULL;
+	int32_t V_4 = 0;
+	uint8_t V_5 = 0x0;
+	String_t* V_6 = NULL;
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechUtils.cs:36>
+		MD5_t808E6AE387D5FCC368DBB86576572C1564D17E5A* L_0;
+		L_0 = MD5_Create_mD7AEBE7A752D163971C764A9A8CC0029C865F223(NULL);
+		V_0 = L_0;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0055:
+			{
+				{
+					MD5_t808E6AE387D5FCC368DBB86576572C1564D17E5A* L_1 = V_0;
+					if (!L_1)
+					{
+						goto IL_005e;
+					}
+				}
+				{
+					MD5_t808E6AE387D5FCC368DBB86576572C1564D17E5A* L_2 = V_0;
+					NullCheck(L_2);
+					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_2);
+				}
+
+IL_005e:
+				{
+					return;
+				}
+			}
+		});
+		try
+		{
+			{
+				//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechUtils.cs:38>
+				Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_3;
+				L_3 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+				String_t* L_4 = ___0_input;
+				NullCheck(L_3);
+				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5;
+				L_5 = VirtualFuncInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, String_t* >::Invoke(17, L_3, L_4);
+				V_1 = L_5;
+				//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechUtils.cs:41>
+				MD5_t808E6AE387D5FCC368DBB86576572C1564D17E5A* L_6 = V_0;
+				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = V_1;
+				NullCheck(L_6);
+				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8;
+				L_8 = HashAlgorithm_ComputeHash_mC9CD24714D75A8D61F12509BF952A26347FF22FB(L_6, L_7, NULL);
+				//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechUtils.cs:45>
+				StringBuilder_t* L_9 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
+				StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_9, NULL);
+				V_2 = L_9;
+				//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechUtils.cs:48>
+				V_3 = L_8;
+				V_4 = 0;
+				goto IL_0044_1;
+			}
+
+IL_0025_1:
+			{
+				//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechUtils.cs:48>
+				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = V_3;
+				int32_t L_11 = V_4;
+				NullCheck(L_10);
+				int32_t L_12 = L_11;
+				uint8_t L_13 = (L_10)->GetAt(static_cast<il2cpp_array_size_t>(L_12));
+				V_5 = L_13;
+				//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechUtils.cs:50>
+				StringBuilder_t* L_14 = V_2;
+				String_t* L_15;
+				L_15 = Byte_ToString_m793A41EEEB7B422F6FE658E99D2F7683F59EE310((&V_5), _stringLiteral65A0F9B64ACE7C859A284EA54B1190CBF83E1260, NULL);
+				NullCheck(L_14);
+				StringBuilder_t* L_16;
+				L_16 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_14, L_15, NULL);
+				int32_t L_17 = V_4;
+				V_4 = ((int32_t)il2cpp_codegen_add(L_17, 1));
+			}
+
+IL_0044_1:
+			{
+				//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechUtils.cs:48>
+				int32_t L_18 = V_4;
+				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = V_3;
+				NullCheck(L_19);
+				if ((((int32_t)L_18) < ((int32_t)((int32_t)(((RuntimeArray*)L_19)->max_length)))))
+				{
+					goto IL_0025_1;
+				}
+			}
+			{
+				//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechUtils.cs:54>
+				StringBuilder_t* L_20 = V_2;
+				NullCheck(L_20);
+				String_t* L_21;
+				L_21 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_20);
+				V_6 = L_21;
+				goto IL_005f;
+			}
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_005f:
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechUtils.cs:56>
+		String_t* L_22 = V_6;
+		return L_22;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 109931
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnableToParseAudioFormatException__ctor_m10DBEAC662FDACC9838CA480B08F35275C9A64AF (UnableToParseAudioFormatException_tAE27AF125BFDA9961EC01EDC0FAE024603A8D626* __this, String_t* ___0_msg, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/UnableToParseAudioFormatException.cs:7>
+		String_t* L_0 = ___0_msg;
+		il2cpp_codegen_runtime_class_init_inline(Exception_t_il2cpp_TypeInfo_var);
+		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(__this, L_0, NULL);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/UnableToParseAudioFormatException.cs:7>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 109934
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TextToSpeechAudio_get_Text_m3B03333D1CF56FE642D3222AB51AD640A50DE05D (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:29>
+		String_t* L_0 = __this->___text;
+		return L_0;
+	}
+}
+// Method Definition Index: 109935
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextToSpeechAudio_set_Text_mE1EBB159485B03231FBD077A4592FF2F248A717E (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, String_t* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:33>
+		String_t* L_0 = ___0_value;
+		__this->___text = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___text), (void*)L_0);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:34>
+		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Application_get_isPlaying_m25B0ABDFEF54F5370CD3F263A813540843D00F34(NULL);
+		if (!L_1)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:36>
+		TextToSpeechAudio_InitializeAudioClip_m9420B39D8D9AFDF3EBA4697021115D39A57C95FE(__this, NULL);
+	}
+
+IL_0014:
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:38>
+		return;
+	}
+}
+// Method Definition Index: 109936
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextToSpeechAudio__ctor_mB72CEC9CD9164A2270F1F09D4BA448318ED63696 (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:41>
+		TextToSpeechAudio__ctor_mE5C5E418A50EC3E6AB25381048B50973D393EC9D(__this, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, NULL);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:43>
+		return;
+	}
+}
+// Method Definition Index: 109937
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextToSpeechAudio__ctor_mE5C5E418A50EC3E6AB25381048B50973D393EC9D (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, String_t* ___0_text, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t55C64C85A9D0051A87CCECD2C9B66D12616ECC38_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TextToSpeechAudio_OnSelectedLocaleChanged_m0784741A9B0AA00E4E4D712046C80D7628D34631_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:45>
+		TextToSpeechContent__ctor_m02A445BA17DF1D68F7041D65C08CBE917F3F4894(__this, NULL);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:47>
+		String_t* L_0 = ___0_text;
+		__this->___text = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___text), (void*)L_0);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:49>
+		bool L_1;
+		L_1 = LocalizationSettings_get_HasSettings_m4C99F58B4C4135F60D59C008341E5562525BB369(NULL);
+		if (!L_1)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:51>
+		Action_1_t55C64C85A9D0051A87CCECD2C9B66D12616ECC38* L_2 = (Action_1_t55C64C85A9D0051A87CCECD2C9B66D12616ECC38*)il2cpp_codegen_object_new(Action_1_t55C64C85A9D0051A87CCECD2C9B66D12616ECC38_il2cpp_TypeInfo_var);
+		Action_1__ctor_m5CD9148DEE5317BA23F52D3CFF3B775540F3D24D(L_2, __this, (intptr_t)((void*)TextToSpeechAudio_OnSelectedLocaleChanged_m0784741A9B0AA00E4E4D712046C80D7628D34631_RuntimeMethod_var), NULL);
+		LocalizationSettings_add_SelectedLocaleChanged_m8F417D4662DEDA1C37BE3A159B956EFCDE4ADF79(L_2, NULL);
+	}
+
+IL_0025:
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:53>
+		return;
+	}
+}
+// Method Definition Index: 109938
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextToSpeechAudio_get_HasAudioClip_mC0B9B9E1AB6D3EDEE931F4BB5C288C46BD53A5A4 (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:62>
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_0;
+		L_0 = TextToSpeechAudio_get_AudioClip_mD1BCCED1898475DF1A02E5135122856BFE8C1B23_inline(__this, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 109939
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextToSpeechAudio_get_IsLoading_m7C484C939337DEF4E8EC1991D128DB46457D1B9B (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:71>
+		bool L_0 = __this->___isLoading;
+		return L_0;
+	}
+}
+// Method Definition Index: 109940
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* TextToSpeechAudio_get_AudioClip_mD1BCCED1898475DF1A02E5135122856BFE8C1B23 (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:74>
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_0 = __this->___U3CAudioClipU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 109941
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextToSpeechAudio_set_AudioClip_m3AC68EAB796BF9530E2FD7970D70D1A27C21E36E (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:74>
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_0 = ___0_value;
+		__this->___U3CAudioClipU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CAudioClipU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 109942
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TextToSpeechAudio_get_ClipData_m2A3BA5074FADA1C229A4A4FB66463CB8A68F01F7 (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:81>
+		String_t* L_0;
+		L_0 = VirtualFuncInvoker0< String_t* >::Invoke(7, __this);
+		return L_0;
+	}
+}
+// Method Definition Index: 109943
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextToSpeechAudio_set_ClipData_mD5EB5395239273FC1FE99573505E5BE518EC16F2 (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, String_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:85>
+		String_t* L_0 = ___0_value;
+		VirtualActionInvoker1< String_t* >::Invoke(8, __this, L_0);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:86>
+		return;
+	}
+}
+// Method Definition Index: 109944
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextToSpeechAudio_InitializeAudioClip_m9420B39D8D9AFDF3EBA4697021115D39A57C95FE (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncVoidMethodBuilder_Start_TisU3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF_m32051F124C6BF7458690DE1B0EAD005EE8D7EFEB_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	U3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D L_0;
+		L_0 = AsyncVoidMethodBuilder_Create_m13D0B23DD350C14035918384E10AF641E6B9EE67(NULL);
+		(&V_0)->___U3CU3Et__builder = L_0;
+		Il2CppCodeGenWriteBarrier((void**)&(((&(&V_0)->___U3CU3Et__builder))->___m_synchronizationContext), (void*)NULL);
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((&(((&(&V_0)->___U3CU3Et__builder))->___m_coreState))->___m_stateMachine), (void*)NULL);
+		#endif
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((&(((&(&V_0)->___U3CU3Et__builder))->___m_coreState))->___m_defaultContextAction), (void*)NULL);
+		#endif
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&(((&(&V_0)->___U3CU3Et__builder))->___m_task), (void*)NULL);
+		#endif
+		(&V_0)->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___U3CU3E4__this), (void*)__this);
+		(&V_0)->___U3CU3E1__state = (-1);
+		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_1 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&(&V_0)->___U3CU3Et__builder);
+		AsyncVoidMethodBuilder_Start_TisU3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF_m32051F124C6BF7458690DE1B0EAD005EE8D7EFEB(L_1, (&V_0), AsyncVoidMethodBuilder_Start_TisU3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF_m32051F124C6BF7458690DE1B0EAD005EE8D7EFEB_RuntimeMethod_var);
+		return;
+	}
+}
+// Method Definition Index: 109945
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextToSpeechAudio_OnSelectedLocaleChanged_m0784741A9B0AA00E4E4D712046C80D7628D34631 (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9* ___0_locale, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:120>
+		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		bool L_0;
+		L_0 = Application_get_isPlaying_m25B0ABDFEF54F5370CD3F263A813540843D00F34(NULL);
+		if (!L_0)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:122>
+		TextToSpeechAudio_InitializeAudioClip_m9420B39D8D9AFDF3EBA4697021115D39A57C95FE(__this, NULL);
+	}
+
+IL_000d:
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:124>
+		return;
+	}
+}
+// Method Definition Index: 109946
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextToSpeechAudio_IsEmpty_m03DD8484345B765816D5391E3456FD26BF3C7A59 (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:129>
+		String_t* L_0;
+		L_0 = VirtualFuncInvoker0< String_t* >::Invoke(7, __this);
+		if (!L_0)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		String_t* L_1;
+		L_1 = VirtualFuncInvoker0< String_t* >::Invoke(7, __this);
+		bool L_2;
+		L_2 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_1, NULL);
+		return L_2;
+	}
+
+IL_0014:
+	{
+		return (bool)1;
+	}
+}
+// Method Definition Index: 109947
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TextToSpeechAudio_GetLocalizedContent_mF66C93C88FD436DE23032B0012B9C0AA7E312E60 (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SettingsObject_1_get_Instance_m3126322FB5F0874A0C64CC87C6DDECB909E35D42_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:134>
+		String_t* L_0;
+		L_0 = VirtualFuncInvoker0< String_t* >::Invoke(7, __this);
+		RuntimeConfigurator_t23F3F8F041885DA6CBF963E065020FB1A77C7478* L_1;
+		L_1 = RuntimeConfigurator_get_Instance_mC3FA36748ECEDB3A40DB0AD952E29C5E775E1FE3(NULL);
+		NullCheck(L_1);
+		String_t* L_2;
+		L_2 = RuntimeConfigurator_GetProcessStringLocalizationTable_m8A37F97B43EC884BC788FD6283937665E8C8329D_inline(L_1, NULL);
+		LanguageSettings_t644A5BE8AE6ECE199004889174DFBC0169D2DD13* L_3;
+		L_3 = SettingsObject_1_get_Instance_m3126322FB5F0874A0C64CC87C6DDECB909E35D42(SettingsObject_1_get_Instance_m3126322FB5F0874A0C64CC87C6DDECB909E35D42_RuntimeMethod_var);
+		NullCheck(L_3);
+		Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9* L_4;
+		L_4 = LanguageSettings_get_ActiveOrDefaultLocale_mCE4EF49729A8D32E5A08C227551AD75992C71C9B(L_3, NULL);
+		String_t* L_5;
+		L_5 = LanguageUtils_GetLocalizedString_m9DA23749015C7956727B3A3D6FED56EB25B1E654(L_0, L_2, L_4, NULL);
+		return L_5;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 109948
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitializeAudioClipU3Ed__18_MoveNext_mAA400B603D5E52EC7150637961ADED9BEB29621B (U3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6_TisU3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF_m2ADE794B3EFED657BA5522EF25A1195AF562C897_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ITextToSpeechProvider_t21ECCBBEF7A9B3113C39D71919E273890D2FF967_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SettingsObject_1_get_Instance_m3126322FB5F0874A0C64CC87C6DDECB909E35D42_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskAwaiter_1_GetResult_m5BC400000238AF0EF79816BFD737A06B49F25F95_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskAwaiter_1_get_IsCompleted_mF67B1777A0C12E6EEA458AA4210768AAB390F19E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Task_1_GetAwaiter_m8F761484522DA81252985511926635872EA964B1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0DB26887BB76E922B58A892B2E490905A50A07F6);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* V_1 = NULL;
+	AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* V_2 = NULL;
+	TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	Exception_t* V_4 = NULL;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 2> __active_exceptions;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* L_1 = __this->___U3CU3E4__this;
+		V_1 = L_1;
+	}
+	try
+	{
+		{
+			int32_t L_2 = V_0;
+			if (!L_2)
+			{
+				goto IL_003b_1;
+			}
+		}
+		{
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:94>
+			TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* L_3 = V_1;
+			NullCheck(L_3);
+			TextToSpeechAudio_set_AudioClip_m3AC68EAB796BF9530E2FD7970D70D1A27C21E36E_inline(L_3, (AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*)NULL, NULL);
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:96>
+			TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* L_4 = V_1;
+			NullCheck(L_4);
+			String_t* L_5;
+			L_5 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_4);
+			bool L_6;
+			L_6 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_5, NULL);
+			if (!L_6)
+			{
+				goto IL_0034_1;
+			}
+		}
+		{
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:98>
+			il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+			Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral0DB26887BB76E922B58A892B2E490905A50A07F6, NULL);
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:99>
+			goto IL_00ed;
+		}
+
+IL_0034_1:
+		{
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:102>
+			TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* L_7 = V_1;
+			NullCheck(L_7);
+			L_7->___isLoading = (bool)1;
+		}
+
+IL_003b_1:
+		{
+		}
+		try
+		{
+			{
+				int32_t L_8 = V_0;
+				if (!L_8)
+				{
+					goto IL_0092_2;
+				}
+			}
+			{
+				//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:106>
+				BaseRuntimeConfiguration_tA6534EE83E1A33162E28993006E97132522760C6* L_9;
+				L_9 = RuntimeConfigurator_get_Configuration_m240115A530335A9A799EB54CE92C9DDC15A00F10(NULL);
+				TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_10;
+				L_10 = RuntimeConfigurationExtensions_GetTextToSpeechConfiguration_mF5BB573835BDC7A86CC715DAA97B3168414C5D4A(L_9, NULL);
+				//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:107>
+				FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788* L_11 = (FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788*)il2cpp_codegen_object_new(FileTextToSpeechProvider_t52ADD5A6BDA96427973CD4630936E0368AA8E788_il2cpp_TypeInfo_var);
+				FileTextToSpeechProvider__ctor_mE44A38D806E9EEDC8739858947C3402CFB789572(L_11, L_10, NULL);
+				//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:108>
+				TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* L_12 = V_1;
+				NullCheck(L_12);
+				String_t* L_13;
+				L_13 = VirtualFuncInvoker0< String_t* >::Invoke(9, L_12);
+				LanguageSettings_t644A5BE8AE6ECE199004889174DFBC0169D2DD13* L_14;
+				L_14 = SettingsObject_1_get_Instance_m3126322FB5F0874A0C64CC87C6DDECB909E35D42(SettingsObject_1_get_Instance_m3126322FB5F0874A0C64CC87C6DDECB909E35D42_RuntimeMethod_var);
+				NullCheck(L_14);
+				Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9* L_15;
+				L_15 = LanguageSettings_get_ActiveOrDefaultLocale_mCE4EF49729A8D32E5A08C227551AD75992C71C9B(L_14, NULL);
+				NullCheck(L_11);
+				Task_1_t290EA9539222B740AC917B9AB459B4F252E537C1* L_16;
+				L_16 = InterfaceFuncInvoker2< Task_1_t290EA9539222B740AC917B9AB459B4F252E537C1*, String_t*, Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9* >::Invoke(1, ITextToSpeechProvider_t21ECCBBEF7A9B3113C39D71919E273890D2FF967_il2cpp_TypeInfo_var, L_11, L_13, L_15);
+				NullCheck(L_16);
+				TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6 L_17;
+				L_17 = Task_1_GetAwaiter_m8F761484522DA81252985511926635872EA964B1(L_16, Task_1_GetAwaiter_m8F761484522DA81252985511926635872EA964B1_RuntimeMethod_var);
+				V_3 = L_17;
+				bool L_18;
+				L_18 = TaskAwaiter_1_get_IsCompleted_mF67B1777A0C12E6EEA458AA4210768AAB390F19E((&V_3), TaskAwaiter_1_get_IsCompleted_mF67B1777A0C12E6EEA458AA4210768AAB390F19E_RuntimeMethod_var);
+				if (L_18)
+				{
+					goto IL_00ae_2;
+				}
+			}
+			{
+				int32_t L_19 = 0;
+				V_0 = L_19;
+				__this->___U3CU3E1__state = L_19;
+				TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6 L_20 = V_3;
+				__this->___U3CU3Eu__1 = L_20;
+				Il2CppCodeGenWriteBarrier((void**)&(((&__this->___U3CU3Eu__1))->___m_task), (void*)NULL);
+				AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_21 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
+				AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6_TisU3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF_m2ADE794B3EFED657BA5522EF25A1195AF562C897(L_21, (&V_3), __this, AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6_TisU3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF_m2ADE794B3EFED657BA5522EF25A1195AF562C897_RuntimeMethod_var);
+				goto IL_0100;
+			}
+
+IL_0092_2:
+			{
+				TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6 L_22 = __this->___U3CU3Eu__1;
+				V_3 = L_22;
+				TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6* L_23 = (TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6*)(&__this->___U3CU3Eu__1);
+				il2cpp_codegen_initobj(L_23, sizeof(TaskAwaiter_1_tA73145785D9CD6F67BFB7B98635FB8AB3C713ED6));
+				int32_t L_24 = (-1);
+				V_0 = L_24;
+				__this->___U3CU3E1__state = L_24;
+			}
+
+IL_00ae_2:
+			{
+				AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_25;
+				L_25 = TaskAwaiter_1_GetResult_m5BC400000238AF0EF79816BFD737A06B49F25F95((&V_3), TaskAwaiter_1_GetResult_m5BC400000238AF0EF79816BFD737A06B49F25F95_RuntimeMethod_var);
+				V_2 = L_25;
+				TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* L_26 = V_1;
+				AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_27 = V_2;
+				NullCheck(L_26);
+				TextToSpeechAudio_set_AudioClip_m3AC68EAB796BF9530E2FD7970D70D1A27C21E36E_inline(L_26, L_27, NULL);
+				//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:109>
+				goto IL_00cb_1;
+			}
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+			{
+				IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+				goto CATCH_00bf_1;
+			}
+			throw e;
+		}
+
+CATCH_00bf_1:
+		{
+			Exception_t* L_28 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:112>
+			NullCheck(L_28);
+			String_t* L_29;
+			L_29 = VirtualFuncInvoker0< String_t* >::Invoke(5, L_28);
+			il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var)));
+			Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_29, NULL);
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:113>
+			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+			goto IL_00cb_1;
+		}
+
+IL_00cb_1:
+		{
+			//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:115>
+			TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* L_30 = V_1;
+			NullCheck(L_30);
+			L_30->___isLoading = (bool)0;
+			goto IL_00ed;
+		}
+	}
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_00d4;
+		}
+		throw e;
+	}
+
+CATCH_00d4:
+	{
+		Exception_t* L_31 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		V_4 = L_31;
+		__this->___U3CU3E1__state = ((int32_t)-2);
+		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_32 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
+		Exception_t* L_33 = V_4;
+		AsyncVoidMethodBuilder_SetException_mD9A6F5D1A99A62AC9DF322901BFDE05193CB177B(L_32, L_33, NULL);
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+		goto IL_0100;
+	}
+
+IL_00ed:
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:116>
+		__this->___U3CU3E1__state = ((int32_t)-2);
+		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_34 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
+		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_34, NULL);
+	}
+
+IL_0100:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void U3CInitializeAudioClipU3Ed__18_MoveNext_mAA400B603D5E52EC7150637961ADED9BEB29621B_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	U3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<U3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF*>(__this + _offset);
+	U3CInitializeAudioClipU3Ed__18_MoveNext_mAA400B603D5E52EC7150637961ADED9BEB29621B(_thisAdjusted, method);
+}
+// Method Definition Index: 109949
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitializeAudioClipU3Ed__18_SetStateMachine_mD69EBFDD3A5A4757CDAF35C85EBCE88913D6A603 (U3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
+{
+	{
+		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_0 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
+		RuntimeObject* L_1 = ___0_stateMachine;
+		AsyncVoidMethodBuilder_SetStateMachine_m48640FB81C34D4C2B5A5BBA7F5AE17DC50BF1A25(L_0, L_1, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void U3CInitializeAudioClipU3Ed__18_SetStateMachine_mD69EBFDD3A5A4757CDAF35C85EBCE88913D6A603_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
+{
+	U3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<U3CInitializeAudioClipU3Ed__18_tF88CED70EBE3AE9BF0F4915D57F2CDB1737575EF*>(__this + _offset);
+	U3CInitializeAudioClipU3Ed__18_SetStateMachine_mD69EBFDD3A5A4757CDAF35C85EBCE88913D6A603(_thisAdjusted, ___0_stateMachine, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 109953
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextToSpeechContent_IsCached_mC221159F68F95769EF40300BDAF0E515785F23ED (TextToSpeechContent_tF2835F93B28D65116117089192E9C376A3968F1F* __this, Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9* ___0_locale, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB7AD3BE74803C14B2CB5D2C17486D5F2138FDE60);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	String_t* V_1 = NULL;
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechContent.cs:23>
+		BaseRuntimeConfiguration_tA6534EE83E1A33162E28993006E97132522760C6* L_0;
+		L_0 = RuntimeConfigurator_get_Configuration_m240115A530335A9A799EB54CE92C9DDC15A00F10(NULL);
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_1;
+		L_1 = RuntimeConfigurationExtensions_GetTextToSpeechConfiguration_mF5BB573835BDC7A86CC715DAA97B3168414C5D4A(L_0, NULL);
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechContent.cs:24>
+		TextToSpeechConfiguration_tD1606382CF7070319248A4EBB905C3C0DAEC948F* L_2 = L_1;
+		String_t* L_3;
+		L_3 = VirtualFuncInvoker0< String_t* >::Invoke(9, __this);
+		Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9* L_4 = ___0_locale;
+		String_t* L_5;
+		L_5 = TextToSpeechUtils_GetUniqueTextToSpeechFilename_m85B7B48280D09335A860C8BBF0FA71A108E824B8(L_2, L_3, L_4, _stringLiteralB7AD3BE74803C14B2CB5D2C17486D5F2138FDE60, NULL);
+		V_0 = L_5;
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechContent.cs:25>
+		NullCheck(L_2);
+		String_t* L_6 = L_2->___StreamingAssetCacheDirectoryName;
+		String_t* L_7 = V_0;
+		String_t* L_8;
+		L_8 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(L_6, _stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1, L_7, NULL);
+		V_1 = L_8;
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechContent.cs:26>
+		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		String_t* L_9;
+		L_9 = Application_get_streamingAssetsPath_mB904BCD9A7A4F18A52C175DE4A81F5DC3010CDB5(NULL);
+		String_t* L_10 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_il2cpp_TypeInfo_var);
+		String_t* L_11;
+		L_11 = Path_Combine_m1ADAC05CDA2D1D61B172DF65A81E86592696BEAE(L_9, L_10, NULL);
+		bool L_12;
+		L_12 = File_Exists_m95E329ABBE3EAD6750FE1989BBA6884457136D4A(L_11, NULL);
+		return L_12;
+	}
+}
+// Method Definition Index: 109954
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextToSpeechContent__ctor_m02A445BA17DF1D68F7041D65C08CBE917F3F4894 (TextToSpeechContent_tF2835F93B28D65116117089192E9C376A3968F1F* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 88484
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR LocaleIdentifier_t1C6758D6E05D8D5DBCD7FFEC16E8E55547595C18 Locale_get_Identifier_mB725A4E8F29CA5C0544D03E1DD10767B54BCF29F_inline (Locale_t7BD9FB50247883E73B4CC92360943B0455CF02B9* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.localization@2baf2a27280b/Runtime/Locale.cs:235>
+		LocaleIdentifier_t1C6758D6E05D8D5DBCD7FFEC16E8E55547595C18 L_0 = __this->___m_Identifier;
+		return L_0;
+	}
+}
+// Method Definition Index: 88469
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* LocaleIdentifier_get_Code_mD6E9CE9BCBEFE58DEDD482AA3C6BAC6B9BF68AE5_inline (LocaleIdentifier_t1C6758D6E05D8D5DBCD7FFEC16E8E55547595C18* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.localization@2baf2a27280b/Runtime/Locale.cs:37>
+		String_t* L_0 = __this->___m_Code;
+		return L_0;
+	}
+}
+// Method Definition Index: 109940
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* TextToSpeechAudio_get_AudioClip_mD1BCCED1898475DF1A02E5135122856BFE8C1B23_inline (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:74>
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_0 = __this->___U3CAudioClipU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 87383
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* RuntimeConfigurator_GetProcessStringLocalizationTable_m8A37F97B43EC884BC788FD6283937665E8C8329D_inline (RuntimeConfigurator_t23F3F8F041885DA6CBF963E065020FB1A77C7478* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/Core/Runtime/Configuration/RuntimeConfigurator.cs:199>
+		String_t* L_0 = __this->___processStringLocalizationTable;
+		return L_0;
+	}
+}
+// Method Definition Index: 109941
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TextToSpeechAudio_set_AudioClip_m3AC68EAB796BF9530E2FD7970D70D1A27C21E36E_inline (TextToSpeechAudio_t4E703C697B05F743DEC958402B44C5419B580E3D* __this, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/TextToSpeech-Component/Runtime/TextToSpeechAudio.cs:74>
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_0 = ___0_value;
+		__this->___U3CAudioClipU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CAudioClipU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 85842
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Singleton_1_get_Instance_m9FAFF5C248224AED9C1A4C4CC1245AC6EEA47DC0_gshared_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/Taufik Nur Rohman/Project Monster VR/Assets/MindPort/VR Builder/Core/Source/Core/Runtime/Unity/Singleton.cs:15>
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2));
+		RuntimeObject* L_0 = ((Singleton_1_t44355ECE83F29EC98CA129FB5C0A0D5357ACD4A0_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 2)))->___instance;
+		return L_0;
+	}
+}

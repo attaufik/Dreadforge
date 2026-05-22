@@ -1,0 +1,17 @@
+﻿<Solution>
+  <Project Path="VRBuilder.BasicInteraction.csproj" />
+  <Project Path="VRBuilder.Core.csproj" />
+  <Project Path="VRBuilder.Editor.BasicInteraction.csproj" />
+  <Project Path="VRBuilder.TextToSpeech.csproj" />
+  <Project Path="VRBuilder.Editor.csproj" />
+  <Project Path="VRBuilder.Editor.XRInteraction.csproj" />
+  <Project Path="VRBuilder.XRInteraction.csproj" />
+  <Project Path="VRBuilder.Editor.TextToSpeech.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="VRBuilder.Editor.TestTools.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Unity.XR.Interaction.Toolkit.Samples.DeviceSimulator.csproj" />
+  <Project Path="VRBuilder.Editor.PackageManager.csproj" />
+  <Project Path="VRBuilder.Editor.PackageManager.XRInteraction.csproj" />
+  <Project Path="VRBuilder.Editor.DemoScene.csproj" />
+</Solution>

@@ -1,0 +1,265 @@
+﻿#include "pch-c.h"
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+
+
+
+extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m572546447696EE715B09CD7C6AAB0AF60CC8EEAC (void);
+extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m9BAE2899988FB8393FCABE007BBA4677B38AE911 (void);
+extern void IRuntimeConfigurationExtensions_GetTextToSpeechConfiguration_m539BEEB3E85CDB93D15E561D357454602B4424E4 (void);
+extern void IRuntimeConfigurationExtensions_SetTextToSpeechConfiguration_m8A25D27CE9880C67DA3147C6D9D465B7694128D2 (void);
+extern void FileTextToSpeechProvider__ctor_mE44A38D806E9EEDC8739858947C3402CFB789572 (void);
+extern void FileTextToSpeechProvider_ConvertTextToSpeech_m1CEC072D39A1A82E51C55A00DB85FCF697C364FC (void);
+extern void FileTextToSpeechProvider_SetConfig_m316177A109447D3888E6ADF6639BEEE4ADEEDDC0 (void);
+extern void FileTextToSpeechProvider_GetPathToFile_mB0ED871850275170EBF05E961F784A21B8B3168F (void);
+extern void FileTextToSpeechProvider_GetCachedFile_mD703B898C48CCD7F59E9BE27717A41E8C79A14D8 (void);
+extern void FileTextToSpeechProvider_IsFileCached_m8FA8952F63004B06766DD14BAAEC3370B2B02852 (void);
+extern void CouldNotLoadAudioFileException__ctor_mADFAA8702A10F5F48997F819DEDB5FAA3DC99525 (void);
+extern void CouldNotLoadAudioFileException__ctor_mBFBB8B92C0BE449CD8486F5BE8F3C2E7198E715E (void);
+extern void U3CConvertTextToSpeechU3Ed__2_MoveNext_mE79561215D30F00751C35920ED514E47AD9C110F (void);
+extern void U3CConvertTextToSpeechU3Ed__2_SetStateMachine_m464819641D2EA5F3CBA8464F1CB98E6F75872781 (void);
+extern void U3CGetCachedFileU3Ed__5_MoveNext_m7531D0CF78AE7D77F4F458C521D24B78386A9B29 (void);
+extern void U3CGetCachedFileU3Ed__5_SetStateMachine_m2FD59B630099452CECB7DCF037463062DA17F6B8 (void);
+extern void U3CIsFileCachedU3Ed__6_MoveNext_m7B4D64C97E9EA7157B6E98FE77DD0282D0AA7CB1 (void);
+extern void U3CIsFileCachedU3Ed__6_SetStateMachine_mA90BBF758BB2B54FDFD412171B41ECDC59105BD6 (void);
+extern void RuntimeConfigurationExtensions_GetTextToSpeechConfiguration_mF5BB573835BDC7A86CC715DAA97B3168414C5D4A (void);
+extern void RuntimeConfigurationExtensions_SetTextToSpeechConfiguration_mF243F901AE1039B429A8891B41696F3730176974 (void);
+extern void TextToSpeechConfiguration__ctor_mC13BBD3417A441A54DDAEA5B3796E7F51B5C28B0 (void);
+extern void TextToSpeechConfiguration_LoadConfiguration_m3DBAAB33AEC1E8E127BCE3A8D6A8EC368E60B7CD (void);
+extern void TextToSpeechConfiguration_CreateNewConfiguration_mFED4BED18F21F80456401DDED5F9812DC7551475 (void);
+extern void TextToSpeechProviderFactory__ctor_mD2BA3D191ED493F3F69AF96CE8B464D75CF2A3DB (void);
+extern void TextToSpeechProviderFactory_RegisterProvider_mF21DEDDF9D8FCDE2357FDF965E5E76078E8E38C3 (void);
+extern void TextToSpeechProviderFactory_CreateProvider_m8BD567EDD395F4898AE33DE54076FBCB300493B2 (void);
+extern void TextToSpeechProviderFactory_CreateProvider_mDCA130C7D38B3AEEE18DB518F0F9096E2476AD16 (void);
+extern void BaseCreator__ctor_m827F5EC6C61DF648234AC57BBB6452C6EBC5856C (void);
+extern void BaseCreator_Create_m89DC1D0285DC5C22C63880E4D3BD035C0DB03EFA (void);
+extern void NoMatchingProviderFoundException__ctor_mBC8883E62F7676DB1EA90C0FFA866C609C1B6392 (void);
+extern void NoConfigurationFoundException__ctor_mFB12B9A42A082DAE0B486F97B1D8500697273412 (void);
+extern void InvalidProviderException__ctor_m934E6C3F7E4B9BFDE82676F6103ED58FDFACA748 (void);
+extern void TextToSpeechUtils_GetUniqueTextToSpeechFilename_m85B7B48280D09335A860C8BBF0FA71A108E824B8 (void);
+extern void TextToSpeechUtils_ShortsInByteArrayToFloats_mA1A6DA924880F06508B29DE357EC3428D6A47A0D (void);
+extern void TextToSpeechUtils_GetMd5Hash_mF802C45AA2C4917307DF54B026C6702064AF0EBF (void);
+extern void UnableToParseAudioFormatException__ctor_m10DBEAC662FDACC9838CA480B08F35275C9A64AF (void);
+extern void TextToSpeechAudio_get_Text_m3B03333D1CF56FE642D3222AB51AD640A50DE05D (void);
+extern void TextToSpeechAudio_set_Text_mE1EBB159485B03231FBD077A4592FF2F248A717E (void);
+extern void TextToSpeechAudio__ctor_mB72CEC9CD9164A2270F1F09D4BA448318ED63696 (void);
+extern void TextToSpeechAudio__ctor_mE5C5E418A50EC3E6AB25381048B50973D393EC9D (void);
+extern void TextToSpeechAudio_get_HasAudioClip_mC0B9B9E1AB6D3EDEE931F4BB5C288C46BD53A5A4 (void);
+extern void TextToSpeechAudio_get_IsLoading_m7C484C939337DEF4E8EC1991D128DB46457D1B9B (void);
+extern void TextToSpeechAudio_get_AudioClip_mD1BCCED1898475DF1A02E5135122856BFE8C1B23 (void);
+extern void TextToSpeechAudio_set_AudioClip_m3AC68EAB796BF9530E2FD7970D70D1A27C21E36E (void);
+extern void TextToSpeechAudio_get_ClipData_m2A3BA5074FADA1C229A4A4FB66463CB8A68F01F7 (void);
+extern void TextToSpeechAudio_set_ClipData_mD5EB5395239273FC1FE99573505E5BE518EC16F2 (void);
+extern void TextToSpeechAudio_InitializeAudioClip_m9420B39D8D9AFDF3EBA4697021115D39A57C95FE (void);
+extern void TextToSpeechAudio_OnSelectedLocaleChanged_m0784741A9B0AA00E4E4D712046C80D7628D34631 (void);
+extern void TextToSpeechAudio_IsEmpty_m03DD8484345B765816D5391E3456FD26BF3C7A59 (void);
+extern void TextToSpeechAudio_GetLocalizedContent_mF66C93C88FD436DE23032B0012B9C0AA7E312E60 (void);
+extern void U3CInitializeAudioClipU3Ed__18_MoveNext_mAA400B603D5E52EC7150637961ADED9BEB29621B (void);
+extern void U3CInitializeAudioClipU3Ed__18_SetStateMachine_mD69EBFDD3A5A4757CDAF35C85EBCE88913D6A603 (void);
+extern void TextToSpeechContent_IsCached_mC221159F68F95769EF40300BDAF0E515785F23ED (void);
+extern void TextToSpeechContent__ctor_m02A445BA17DF1D68F7041D65C08CBE917F3F4894 (void);
+static Il2CppMethodPointer s_methodPointers[68] = 
+{
+	UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m572546447696EE715B09CD7C6AAB0AF60CC8EEAC,
+	UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m9BAE2899988FB8393FCABE007BBA4677B38AE911,
+	NULL,
+	NULL,
+	NULL,
+	IRuntimeConfigurationExtensions_GetTextToSpeechConfiguration_m539BEEB3E85CDB93D15E561D357454602B4424E4,
+	IRuntimeConfigurationExtensions_SetTextToSpeechConfiguration_m8A25D27CE9880C67DA3147C6D9D465B7694128D2,
+	FileTextToSpeechProvider__ctor_mE44A38D806E9EEDC8739858947C3402CFB789572,
+	FileTextToSpeechProvider_ConvertTextToSpeech_m1CEC072D39A1A82E51C55A00DB85FCF697C364FC,
+	FileTextToSpeechProvider_SetConfig_m316177A109447D3888E6ADF6639BEEE4ADEEDDC0,
+	FileTextToSpeechProvider_GetPathToFile_mB0ED871850275170EBF05E961F784A21B8B3168F,
+	FileTextToSpeechProvider_GetCachedFile_mD703B898C48CCD7F59E9BE27717A41E8C79A14D8,
+	FileTextToSpeechProvider_IsFileCached_m8FA8952F63004B06766DD14BAAEC3370B2B02852,
+	CouldNotLoadAudioFileException__ctor_mADFAA8702A10F5F48997F819DEDB5FAA3DC99525,
+	CouldNotLoadAudioFileException__ctor_mBFBB8B92C0BE449CD8486F5BE8F3C2E7198E715E,
+	U3CConvertTextToSpeechU3Ed__2_MoveNext_mE79561215D30F00751C35920ED514E47AD9C110F,
+	U3CConvertTextToSpeechU3Ed__2_SetStateMachine_m464819641D2EA5F3CBA8464F1CB98E6F75872781,
+	U3CGetCachedFileU3Ed__5_MoveNext_m7531D0CF78AE7D77F4F458C521D24B78386A9B29,
+	U3CGetCachedFileU3Ed__5_SetStateMachine_m2FD59B630099452CECB7DCF037463062DA17F6B8,
+	U3CIsFileCachedU3Ed__6_MoveNext_m7B4D64C97E9EA7157B6E98FE77DD0282D0AA7CB1,
+	U3CIsFileCachedU3Ed__6_SetStateMachine_mA90BBF758BB2B54FDFD412171B41ECDC59105BD6,
+	NULL,
+	NULL,
+	RuntimeConfigurationExtensions_GetTextToSpeechConfiguration_mF5BB573835BDC7A86CC715DAA97B3168414C5D4A,
+	RuntimeConfigurationExtensions_SetTextToSpeechConfiguration_mF243F901AE1039B429A8891B41696F3730176974,
+	TextToSpeechConfiguration__ctor_mC13BBD3417A441A54DDAEA5B3796E7F51B5C28B0,
+	TextToSpeechConfiguration_LoadConfiguration_m3DBAAB33AEC1E8E127BCE3A8D6A8EC368E60B7CD,
+	TextToSpeechConfiguration_CreateNewConfiguration_mFED4BED18F21F80456401DDED5F9812DC7551475,
+	TextToSpeechProviderFactory__ctor_mD2BA3D191ED493F3F69AF96CE8B464D75CF2A3DB,
+	NULL,
+	TextToSpeechProviderFactory_RegisterProvider_mF21DEDDF9D8FCDE2357FDF965E5E76078E8E38C3,
+	TextToSpeechProviderFactory_CreateProvider_m8BD567EDD395F4898AE33DE54076FBCB300493B2,
+	TextToSpeechProviderFactory_CreateProvider_mDCA130C7D38B3AEEE18DB518F0F9096E2476AD16,
+	NULL,
+	NULL,
+	NULL,
+	BaseCreator__ctor_m827F5EC6C61DF648234AC57BBB6452C6EBC5856C,
+	BaseCreator_Create_m89DC1D0285DC5C22C63880E4D3BD035C0DB03EFA,
+	NoMatchingProviderFoundException__ctor_mBC8883E62F7676DB1EA90C0FFA866C609C1B6392,
+	NoConfigurationFoundException__ctor_mFB12B9A42A082DAE0B486F97B1D8500697273412,
+	InvalidProviderException__ctor_m934E6C3F7E4B9BFDE82676F6103ED58FDFACA748,
+	TextToSpeechUtils_GetUniqueTextToSpeechFilename_m85B7B48280D09335A860C8BBF0FA71A108E824B8,
+	TextToSpeechUtils_ShortsInByteArrayToFloats_mA1A6DA924880F06508B29DE357EC3428D6A47A0D,
+	TextToSpeechUtils_GetMd5Hash_mF802C45AA2C4917307DF54B026C6702064AF0EBF,
+	UnableToParseAudioFormatException__ctor_m10DBEAC662FDACC9838CA480B08F35275C9A64AF,
+	NULL,
+	NULL,
+	TextToSpeechAudio_get_Text_m3B03333D1CF56FE642D3222AB51AD640A50DE05D,
+	TextToSpeechAudio_set_Text_mE1EBB159485B03231FBD077A4592FF2F248A717E,
+	TextToSpeechAudio__ctor_mB72CEC9CD9164A2270F1F09D4BA448318ED63696,
+	TextToSpeechAudio__ctor_mE5C5E418A50EC3E6AB25381048B50973D393EC9D,
+	TextToSpeechAudio_get_HasAudioClip_mC0B9B9E1AB6D3EDEE931F4BB5C288C46BD53A5A4,
+	TextToSpeechAudio_get_IsLoading_m7C484C939337DEF4E8EC1991D128DB46457D1B9B,
+	TextToSpeechAudio_get_AudioClip_mD1BCCED1898475DF1A02E5135122856BFE8C1B23,
+	TextToSpeechAudio_set_AudioClip_m3AC68EAB796BF9530E2FD7970D70D1A27C21E36E,
+	TextToSpeechAudio_get_ClipData_m2A3BA5074FADA1C229A4A4FB66463CB8A68F01F7,
+	TextToSpeechAudio_set_ClipData_mD5EB5395239273FC1FE99573505E5BE518EC16F2,
+	TextToSpeechAudio_InitializeAudioClip_m9420B39D8D9AFDF3EBA4697021115D39A57C95FE,
+	TextToSpeechAudio_OnSelectedLocaleChanged_m0784741A9B0AA00E4E4D712046C80D7628D34631,
+	TextToSpeechAudio_IsEmpty_m03DD8484345B765816D5391E3456FD26BF3C7A59,
+	TextToSpeechAudio_GetLocalizedContent_mF66C93C88FD436DE23032B0012B9C0AA7E312E60,
+	U3CInitializeAudioClipU3Ed__18_MoveNext_mAA400B603D5E52EC7150637961ADED9BEB29621B,
+	U3CInitializeAudioClipU3Ed__18_SetStateMachine_mD69EBFDD3A5A4757CDAF35C85EBCE88913D6A603,
+	NULL,
+	NULL,
+	NULL,
+	TextToSpeechContent_IsCached_mC221159F68F95769EF40300BDAF0E515785F23ED,
+	TextToSpeechContent__ctor_m02A445BA17DF1D68F7041D65C08CBE917F3F4894,
+};
+extern void U3CConvertTextToSpeechU3Ed__2_MoveNext_mE79561215D30F00751C35920ED514E47AD9C110F_AdjustorThunk (void);
+extern void U3CConvertTextToSpeechU3Ed__2_SetStateMachine_m464819641D2EA5F3CBA8464F1CB98E6F75872781_AdjustorThunk (void);
+extern void U3CGetCachedFileU3Ed__5_MoveNext_m7531D0CF78AE7D77F4F458C521D24B78386A9B29_AdjustorThunk (void);
+extern void U3CGetCachedFileU3Ed__5_SetStateMachine_m2FD59B630099452CECB7DCF037463062DA17F6B8_AdjustorThunk (void);
+extern void U3CIsFileCachedU3Ed__6_MoveNext_m7B4D64C97E9EA7157B6E98FE77DD0282D0AA7CB1_AdjustorThunk (void);
+extern void U3CIsFileCachedU3Ed__6_SetStateMachine_mA90BBF758BB2B54FDFD412171B41ECDC59105BD6_AdjustorThunk (void);
+extern void U3CInitializeAudioClipU3Ed__18_MoveNext_mAA400B603D5E52EC7150637961ADED9BEB29621B_AdjustorThunk (void);
+extern void U3CInitializeAudioClipU3Ed__18_SetStateMachine_mD69EBFDD3A5A4757CDAF35C85EBCE88913D6A603_AdjustorThunk (void);
+static Il2CppTokenAdjustorThunkPair s_adjustorThunks[8] = 
+{
+	{ 0x06000010, U3CConvertTextToSpeechU3Ed__2_MoveNext_mE79561215D30F00751C35920ED514E47AD9C110F_AdjustorThunk },
+	{ 0x06000011, U3CConvertTextToSpeechU3Ed__2_SetStateMachine_m464819641D2EA5F3CBA8464F1CB98E6F75872781_AdjustorThunk },
+	{ 0x06000012, U3CGetCachedFileU3Ed__5_MoveNext_m7531D0CF78AE7D77F4F458C521D24B78386A9B29_AdjustorThunk },
+	{ 0x06000013, U3CGetCachedFileU3Ed__5_SetStateMachine_m2FD59B630099452CECB7DCF037463062DA17F6B8_AdjustorThunk },
+	{ 0x06000014, U3CIsFileCachedU3Ed__6_MoveNext_m7B4D64C97E9EA7157B6E98FE77DD0282D0AA7CB1_AdjustorThunk },
+	{ 0x06000015, U3CIsFileCachedU3Ed__6_SetStateMachine_mA90BBF758BB2B54FDFD412171B41ECDC59105BD6_AdjustorThunk },
+	{ 0x0600003E, U3CInitializeAudioClipU3Ed__18_MoveNext_mAA400B603D5E52EC7150637961ADED9BEB29621B_AdjustorThunk },
+	{ 0x0600003F, U3CInitializeAudioClipU3Ed__18_SetStateMachine_mD69EBFDD3A5A4757CDAF35C85EBCE88913D6A603_AdjustorThunk },
+};
+static const int32_t s_InvokerIndices[68] = 
+{
+	28801,
+	16959,
+	-1,
+	-1,
+	-1,
+	26945,
+	24453,
+	12992,
+	5122,
+	12992,
+	11203,
+	11203,
+	11203,
+	12992,
+	6722,
+	16959,
+	12992,
+	16959,
+	12992,
+	16959,
+	12992,
+	-1,
+	-1,
+	26945,
+	24453,
+	16959,
+	28627,
+	28627,
+	16959,
+	-1,
+	12992,
+	16723,
+	11203,
+	-1,
+	-1,
+	-1,
+	12992,
+	11203,
+	12992,
+	12992,
+	12992,
+	19910,
+	26945,
+	26945,
+	12992,
+	-1,
+	-1,
+	16723,
+	12992,
+	16959,
+	12992,
+	16509,
+	16509,
+	16723,
+	12992,
+	16723,
+	12992,
+	16959,
+	12992,
+	16509,
+	16723,
+	16959,
+	12992,
+	-1,
+	-1,
+	-1,
+	9244,
+	16959,
+};
+static const Il2CppTokenRangePair s_rgctxIndices[2] = 
+{
+	{ 0x02000010, { 3, 3 } },
+	{ 0x0600001E, { 0, 3 } },
+};
+extern const uint32_t g_rgctx_T_t63C8C090B93F532507A0A4E5F62349FF5D5F83DF;
+extern const uint32_t g_rgctx_BaseCreator_1_t5014C1B098CF22C81D4D5D5FF0C7A629E88941DE;
+extern const uint32_t g_rgctx_BaseCreator_1__ctor_m791A727FECF90ED378C1B6E454B6FB04A9BE39BE;
+extern const uint32_t g_rgctx_Activator_CreateInstance_TisT_tD99A939935C8787C30FA380639E47CA83568590A_mE3933C1D604E8CFC417D80F7E1DE999193F26B86;
+extern const uint32_t g_rgctx_T_tD99A939935C8787C30FA380639E47CA83568590A;
+extern const Il2CppRGCTXConstrainedData g_rgctx_T_tD99A939935C8787C30FA380639E47CA83568590A_ITextToSpeechProvider_SetConfig_m15FE5423020F8B7B185D175E911766F2F7EAE6BE;
+static const Il2CppRGCTXDefinition s_rgctxValues[6] = 
+{
+	{ (Il2CppRGCTXDataType)1, (const void *)&g_rgctx_T_t63C8C090B93F532507A0A4E5F62349FF5D5F83DF },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_BaseCreator_1_t5014C1B098CF22C81D4D5D5FF0C7A629E88941DE },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_BaseCreator_1__ctor_m791A727FECF90ED378C1B6E454B6FB04A9BE39BE },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Activator_CreateInstance_TisT_tD99A939935C8787C30FA380639E47CA83568590A_mE3933C1D604E8CFC417D80F7E1DE999193F26B86 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_T_tD99A939935C8787C30FA380639E47CA83568590A },
+	{ (Il2CppRGCTXDataType)5, (const void *)&g_rgctx_T_tD99A939935C8787C30FA380639E47CA83568590A_ITextToSpeechProvider_SetConfig_m15FE5423020F8B7B185D175E911766F2F7EAE6BE },
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_VRBuilder_TextToSpeech_CodeGenModule;
+const Il2CppCodeGenModule g_VRBuilder_TextToSpeech_CodeGenModule = 
+{
+	"VRBuilder.TextToSpeech.dll",
+	68,
+	s_methodPointers,
+	8,
+	s_adjustorThunks,
+	s_InvokerIndices,
+	0,
+	NULL,
+	2,
+	s_rgctxIndices,
+	6,
+	s_rgctxValues,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+};
