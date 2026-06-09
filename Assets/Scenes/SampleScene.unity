@@ -12576,6 +12576,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 100000, guid: 9500f0cdde0097a4aac35ced7c1935d7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 128735905}
+    - targetCorrespondingSourceObject: {fileID: 100000, guid: 9500f0cdde0097a4aac35ced7c1935d7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 128735908}
   m_SourcePrefab: {fileID: 100100000, guid: 9500f0cdde0097a4aac35ced7c1935d7, type: 3}
 --- !u!4 &128735898 stripped
 Transform:
@@ -12660,6 +12663,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 67723009146ed96469c6540079db930b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VehicleHit
+--- !u!114 &128735908
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 128735899}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2be2ddec54ab134ba0a81c130d8b0e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CityPhysicsSetup
+  buildingKeywords:
+  - Building
+  - Blok
+  vehicleKeywords:
+  - Vehicle
+  - Car
+  - Truck
+  - Taxi
+  - SUV
+  - Bus
 --- !u!1001 &129178043
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -34251,6 +34276,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 400000, guid: e0e851c58997b9c438fae494e3412749, type: 3}
   m_PrefabInstance: {fileID: 367965821}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &368777904 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8473729582716093641, guid: 6d3bad83ee342854f8f14222e3434e27, type: 3}
+  m_PrefabInstance: {fileID: 6657959092149586269}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &369026303
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -38391,6 +38421,7 @@ GameObject:
   - component: {fileID: 410087041}
   - component: {fileID: 410087040}
   - component: {fileID: 410087042}
+  - component: {fileID: 410087043}
   m_Layer: 0
   m_Name: Directional Light
   m_TagString: Untagged
@@ -38507,6 +38538,27 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!114 &410087043
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 410087039}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 341afc6498e6d3848b589fa8bad587c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AtmosphereController
+  sunLight: {fileID: 410087040}
+  normalFog: {r: 0.5, g: 0.5, b: 0.55, a: 1}
+  hotFog: {r: 0.55, g: 0.28, b: 0.15, a: 1}
+  coldFog: {r: 0.3, g: 0.45, b: 0.65, a: 1}
+  rageFog: {r: 0.12, g: 0.04, b: 0.1, a: 1}
+  normalFogDensity: 0.004
+  rageFogDensity: 0.012
+  rageSunMultiplier: 0.3
+  transitionSpeed: 2
 --- !u!1001 &410494329
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -91702,6 +91754,58 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.72827005, y: 1.3167341, z: 0.72827005}
   m_Center: {x: 0.000099122524, y: 0.6580993, z: -0.00009164214}
+--- !u!1 &921774092
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 921774094}
+  - component: {fileID: 921774093}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &921774093
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 921774092}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 38404bd22740d2d4ea226cc7016ff0e6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
+  mechaPunch: {fileID: 0}
+  rocketFire: {fileID: 8300000, guid: 82c0599e39279b04fb7e884d374baccc, type: 3}
+  rocketExplode: {fileID: 8300000, guid: c0cb2b75fd017254f9654417f84f7833, type: 3}
+  golemAttack: {fileID: 8300000, guid: 49554db82f84419489757bc2b72f50e9, type: 3}
+  mechaWalkLoop: {fileID: 8300000, guid: d8dc531a2a726e648bd50d5922421dd1, type: 3}
+  backgroundMusic: {fileID: 8300000, guid: 0b9aa35a34f126a42bef231994e0fc8c, type: 3}
+  musicVolume: 0.4
+  sfxVolume: 1
+--- !u!4 &921774094
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 921774092}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -74.0229, y: 8.73088, z: 220.77083}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &922365029
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -113969,6 +114073,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 100000, guid: 81835658bbd378143a0f525b8552f557, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1114735491}
+    - targetCorrespondingSourceObject: {fileID: 100000, guid: 81835658bbd378143a0f525b8552f557, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1114735494}
   m_SourcePrefab: {fileID: 100100000, guid: 81835658bbd378143a0f525b8552f557, type: 3}
 --- !u!4 &1114735484 stripped
 Transform:
@@ -114053,6 +114160,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 67723009146ed96469c6540079db930b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VehicleHit
+--- !u!114 &1114735494
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1114735485}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2be2ddec54ab134ba0a81c130d8b0e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CityPhysicsSetup
+  buildingKeywords:
+  - Building
+  - Blok
+  vehicleKeywords:
+  - Vehicle
+  - Car
+  - Truck
+  - Taxi
+  - SUV
+  - Bus
 --- !u!1 &1115467364 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 100000, guid: b8ee657c6800ab849bb30b4375d02323, type: 3}
@@ -171032,6 +171161,56 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 400000, guid: 4f32dfddb033d3e40b5841bc53cc1689, type: 3}
   m_PrefabInstance: {fileID: 1634256728}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1634259598
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1634259600}
+  - component: {fileID: 1634259599}
+  m_Layer: 0
+  m_Name: SensorManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1634259599
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1634259598}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07e8b806ed96fac42b789fff0a311ac4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SensorManager
+  listenPort: 8888
+  plasmaTempAbove: 28
+  cryoTempBelow: 24
+  darkThreshold: 3500
+  brightThreshold: 2900
+  useKeyboardSimulation: 1
+--- !u!4 &1634259600
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1634259598}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.42429, y: -0, z: 1.72164}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1635486566
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -171955,6 +172134,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 100000, guid: f269a0a343ed94c4e908a388c940ea06, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1641111226}
+    - targetCorrespondingSourceObject: {fileID: 100000, guid: f269a0a343ed94c4e908a388c940ea06, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1641111229}
   m_SourcePrefab: {fileID: 100100000, guid: f269a0a343ed94c4e908a388c940ea06, type: 3}
 --- !u!4 &1641111219 stripped
 Transform:
@@ -172039,6 +172221,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 67723009146ed96469c6540079db930b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VehicleHit
+--- !u!114 &1641111229
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1641111220}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2be2ddec54ab134ba0a81c130d8b0e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CityPhysicsSetup
+  buildingKeywords:
+  - Building
+  - Blok
+  vehicleKeywords:
+  - Vehicle
+  - Car
+  - Truck
+  - Taxi
+  - SUV
+  - Bus
 --- !u!1001 &1641221384
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -234699,6 +234903,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 143329316}
     m_Modifications:
+    - target: {fileID: 1273950619497704176, guid: 6d3bad83ee342854f8f14222e3434e27, type: 3}
+      propertyPath: grabRadius
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 1660728595806498014, guid: 6d3bad83ee342854f8f14222e3434e27, type: 3}
       propertyPath: m_Name
       value: MediumMechStrikerMasterPrefab (1)
@@ -234743,6 +234951,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2047780214234954463, guid: 6d3bad83ee342854f8f14222e3434e27, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3419878335267332267, guid: 6d3bad83ee342854f8f14222e3434e27, type: 3}
+      propertyPath: rocketSpawnL
+      value: 
+      objectReference: {fileID: 368777904}
     - target: {fileID: 5090407399996237836, guid: 6d3bad83ee342854f8f14222e3434e27, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -234751,11 +234967,42 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7675695434967714776, guid: 6d3bad83ee342854f8f14222e3434e27, type: 3}
+      propertyPath: moveSpeed
+      value: 10
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1660728595806498014, guid: 6d3bad83ee342854f8f14222e3434e27, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6657959092149586271}
   m_SourcePrefab: {fileID: 100100000, guid: 6d3bad83ee342854f8f14222e3434e27, type: 3}
+--- !u!1 &6657959092149586270 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1660728595806498014, guid: 6d3bad83ee342854f8f14222e3434e27, type: 3}
+  m_PrefabInstance: {fileID: 6657959092149586269}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6657959092149586271
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6657959092149586270}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a3696d858e13ff4ab9b8c660c5bb27b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MechaSensorEffects
+  mechaController: {fileID: 0}
+  mechaMovement: {fileID: 0}
+  handController: {fileID: 0}
+  rageSpeedMultiplier: 1.8
+  rageDamageMultiplier: 2
+  brightDrainPerSecond: 15
+  shadowParticles: {fileID: 0}
 --- !u!1001 &7671043054056689437
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -234764,6 +235011,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1805025009667183400, guid: 91ed4cedeb27b8a4b819492d6065d8d3, type: 3}
+      propertyPath: m_IsKinematic
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1888418727589885576, guid: 91ed4cedeb27b8a4b819492d6065d8d3, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.05
@@ -234885,6 +235136,10 @@ PrefabInstance:
       propertyPath: m_LocalScale.z
       value: 0.05
       objectReference: {fileID: 0}
+    - target: {fileID: 5367717495653497952, guid: 64505681da0775343ad59ab4c27aeda6, type: 3}
+      propertyPath: m_IsKinematic
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7209505544338160113, guid: 64505681da0775343ad59ab4c27aeda6, type: 3}
       propertyPath: m_Name
       value: RocketCryo
@@ -234915,3 +235170,5 @@ SceneRoots:
   - {fileID: 89887927}
   - {fileID: 875517227}
   - {fileID: 857873431}
+  - {fileID: 1634259600}
+  - {fileID: 921774094}

@@ -67,4 +67,4 @@ public class GolemSpawner : MonoBehaviour
         Transform sp = spawnPoints[Random.Range(0, spawnPoints.Length)];
         Instantiate(golemPrefab, sp.position, sp.rotation);
     }
-}
+}           

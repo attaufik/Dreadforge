@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 38404bd22740d2d4ea226cc7016ff0e6
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - mechaPunch: {instanceID: 0}
+  - rocketFire: {fileID: 8300000, guid: 82c0599e39279b04fb7e884d374baccc, type: 3}
+  - rocketExplode: {instanceID: 0}
+  - golemAttack: {instanceID: 0}
+  - mechaWalkLoop: {fileID: 8300000, guid: d8dc531a2a726e648bd50d5922421dd1, type: 3}
+  - backgroundMusic: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

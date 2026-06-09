@@ -42,5 +42,8 @@ public class MechaMovement : MonoBehaviour
 
         if (anim != null)
             anim.SetFloat("Speed", new Vector2(moveZ, moveX).magnitude);
+
+        bool isMoving = new Vector2(moveZ, moveX).magnitude > 0.1f;
+        if (AudioManager.Instance != null) AudioManager.Instance.SetWalking(isMoving);
     }
 }

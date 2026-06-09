@@ -73,6 +73,7 @@ void Attack()
 {
     lastAttackTime = Time.time;
     if (anim != null) anim.SetTrigger("Attack");
+    if (AudioManager.Instance != null) AudioManager.Instance.PlayGolemAttack();
 
     MechaController mc = mechaTarget.GetComponentInChildren<MechaController>();
     if (mc != null) mc.TakeDamage(attackDamage);

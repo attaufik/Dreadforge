@@ -811,7 +811,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GolemAI
   mechaTarget: {fileID: 0}
   attackRange: 15
-  attackDamage: 505
+  attackDamage: 50
   attackCooldown: 2
   moveSpeed: 2
 --- !u!114 &3841681447630296580

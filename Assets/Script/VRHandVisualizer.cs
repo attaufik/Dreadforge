@@ -93,8 +93,17 @@ public class VRHandVisualizer : MonoBehaviour
 
     void HandleGrab()
     {
+        // --- VR: grip button ---
         leftDevice.TryGetFeatureValue(CommonUsages.gripButton, out bool leftGrip);
         rightDevice.TryGetFeatureValue(CommonUsages.gripButton, out bool rightGrip);
+
+        // --- PC: F (kiri) & G (kanan) ditahan ---
+        bool isVR = leftDevice.isValid || rightDevice.isValid;
+        if (!isVR)
+        {
+            leftGrip  = Input.GetKey(KeyCode.F);
+            rightGrip = Input.GetKey(KeyCode.G);
+        }
 
         if (leftGrip)  TryGrab(mechaHandLeft,  ref grabbedL);
         else           ReleaseGrab(ref grabbedL);
@@ -110,13 +119,17 @@ public class VRHandVisualizer : MonoBehaviour
     {
         if (grabbed != null) return;
         Collider[] hits = Physics.OverlapSphere(hand.position, grabRadius);
+        Debug.Log("TryGrab jalan. Objek terdeteksi dalam radius: " + hits.Length);  // ← TAMBAH
+
         foreach (Collider col in hits)
         {
+            Debug.Log("  - ketemu: " + col.name + " | tag: " + col.tag);            // ← TAMBAH
             if (col.CompareTag("Vehicle"))
             {
                 grabbed = col.gameObject;
                 Rigidbody rb = grabbed.GetComponent<Rigidbody>();
                 if (rb != null) rb.isKinematic = true;
+                Debug.Log("GRAB BERHASIL: " + grabbed.name);                        // ← TAMBAH
                 return;
             }
         }

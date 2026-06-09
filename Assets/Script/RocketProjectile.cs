@@ -44,58 +44,60 @@ public class RocketProjectile : MonoBehaviour
         Explode();
     }
 
-    void Explode()
-{
-    exploded = true;
-    Collider[] hits = Physics.OverlapSphere(transform.position, explosionRadius);
-    foreach (Collider col in hits)
+void Explode()
     {
-        DestructibleBuilding db = col.GetComponent<DestructibleBuilding>();
-        if (db != null)
-        {
-            Vector3 dir = (col.transform.position - transform.position).normalized;
-            db.TakeDamage(damage, dir);
-        }
+        exploded = true;
+        RocketImpactFX.Spawn(transform.position, type, explosionRadius);
+        if (AudioManager.Instance != null) AudioManager.Instance.PlayExplodeAt(transform.position);  // ← pindah ke sini, di luar foreach
 
-        VehicleHit vh = col.GetComponent<VehicleHit>();
-        if (vh != null)
+        Collider[] hits = Physics.OverlapSphere(transform.position, explosionRadius);
+        foreach (Collider col in hits)
         {
-            Vector3 dir = (col.transform.position - transform.position).normalized;
-            vh.GetHit(dir, damage * 100f);
-        }
-
-        // UNCOMMENT INI
-        GolemHealth gh = col.GetComponent<GolemHealth>();
-        if (gh != null)
-        {
-            switch (type)
+            DestructibleBuilding db = col.GetComponent<DestructibleBuilding>();
+            if (db != null)
             {
-                case RocketLauncher.RocketType.Plasma:
-                    gh.ApplyDoT(dotDamage, dotDuration);
-                    break;
-                case RocketLauncher.RocketType.Cryo:
-                    gh.ApplyFreeze(freezeDuration, freezeDamageMultiplier);
-                    break;
-                default:
-                    gh.TakeDamage(damage);
-                    break;
+                Vector3 dir = (col.transform.position - transform.position).normalized;
+                db.TakeDamage(damage, dir);
+            }
+
+            VehicleHit vh = col.GetComponent<VehicleHit>();
+            if (vh != null)
+            {
+                Vector3 dir = (col.transform.position - transform.position).normalized;
+                vh.GetHit(dir, damage * 100f);
+            }
+
+            GolemHealth gh = col.GetComponent<GolemHealth>();
+            if (gh != null)
+            {
+                switch (type)
+                {
+                    case RocketLauncher.RocketType.Plasma:
+                        gh.ApplyDoT(dotDamage, dotDuration);
+                        break;
+                    case RocketLauncher.RocketType.Cryo:
+                        gh.ApplyFreeze(freezeDuration, freezeDamageMultiplier);
+                        break;
+                    default:
+                        gh.TakeDamage(damage);
+                        break;
+                }
             }
         }
-    }
 
-    switch (type)
-    {
-        case RocketLauncher.RocketType.Plasma:
-            Debug.Log("PLASMA meledak di: " + transform.position);
-            break;
-        case RocketLauncher.RocketType.Cryo:
-            Debug.Log("CRYO meledak di: " + transform.position);
-            break;
-        default:
-            Debug.Log("NORMAL meledak di: " + transform.position);
-            break;
-    }
+        switch (type)
+        {
+            case RocketLauncher.RocketType.Plasma:
+                Debug.Log("PLASMA meledak di: " + transform.position);
+                break;
+            case RocketLauncher.RocketType.Cryo:
+                Debug.Log("CRYO meledak di: " + transform.position);
+                break;
+            default:
+                Debug.Log("NORMAL meledak di: " + transform.position);
+                break;
+        }
 
-    Destroy(gameObject);
-}
+        Destroy(gameObject);
+    }
 }

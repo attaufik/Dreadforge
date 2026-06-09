@@ -302,7 +302,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Stream_Dispose_mCDB42F32A17541CCA6D3A590
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 114987
+// Method Definition Index: 115144
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ZipArchive_t6469B8DB5F18FB4C7E24F625D0E53EA635D31C41* ZipFile_OpenRead_m82404BAA63D25E027D3D0A472103AA6C20EBCF83 (String_t* ___0_archiveFileName, const RuntimeMethod* method) 
 {
 	{
@@ -312,7 +312,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ZipArchive_t6469B8DB5F18FB4C7E24F625D0E53EA63
 		return L_1;
 	}
 }
-// Method Definition Index: 114988
+// Method Definition Index: 115145
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ZipArchive_t6469B8DB5F18FB4C7E24F625D0E53EA635D31C41* ZipFile_Open_m6273C047FE6C596112D88B4D7666268E897C7A0F (String_t* ___0_archiveFileName, int32_t ___1_mode, const RuntimeMethod* method) 
 {
 	{
@@ -323,7 +323,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ZipArchive_t6469B8DB5F18FB4C7E24F625D0E53EA63
 		return L_2;
 	}
 }
-// Method Definition Index: 114989
+// Method Definition Index: 115146
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ZipArchive_t6469B8DB5F18FB4C7E24F625D0E53EA635D31C41* ZipFile_Open_m6F83ACFED32799E052503C5CEAE6DD0D145FCC8D (String_t* ___0_archiveFileName, int32_t ___1_mode, Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___2_entryNameEncoding, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
