@@ -1,35 +1,36 @@
 using UnityEngine;
+using System.Collections;
 
 public class MenuCanvasAnchor : MonoBehaviour
 {
     public float distanceFromPlayer = 2.5f;
     public float heightOffset = 0f;
 
-    private bool positioned = false;
-
-    void Update()
+    void Start()
     {
-        if (!positioned)
-        {
-            Camera cam = Camera.main;
-            if (cam == null) return;
-
-            // Posisi tetap di depan pemain saat scene load
-            Vector3 forward = cam.transform.forward;
-            forward.y = 0;
-            forward.Normalize();
-
-            transform.position = cam.transform.position 
-                + forward * distanceFromPlayer 
-                + Vector3.up * heightOffset;
-
-            // Hadap ke pemain — tapi TIDAK update setiap frame
-            transform.LookAt(cam.transform.position);
-            transform.Rotate(0, 180, 0);
-
-            positioned = true; // set sekali saja, tidak update lagi
-        }
+        StartCoroutine(PositionAfterDelay());
     }
 
-    
+    IEnumerator PositionAfterDelay()
+    {
+        // Tunggu beberapa frame sampai XR camera siap
+        yield return new WaitForSeconds(0.5f);
+
+        Camera cam = Camera.main;
+        if (cam == null) yield break;
+
+        Vector3 forward = cam.transform.forward;
+        forward.y = 0;
+        if (forward.sqrMagnitude < 0.01f)
+            forward = Vector3.forward; // fallback kalau forward nol
+
+        forward.Normalize();
+
+        transform.position = cam.transform.position
+            + forward * distanceFromPlayer
+            + Vector3.up * heightOffset;
+
+        transform.LookAt(cam.transform.position);
+        transform.Rotate(0, 180, 0);
+    }
 }

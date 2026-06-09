@@ -15,7 +15,7 @@ public class MechaController : MonoBehaviour
 
     private Vector3 prevPosL, prevPosR;
     private float velocityThreshold = 2.5f;
-    private Animator anim; // ← ini yang kurang
+    private Animator anim;
 
     void Start()
     {
@@ -53,7 +53,7 @@ public class MechaController : MonoBehaviour
             }
 
             VehicleHit vh = col.GetComponent<VehicleHit>();
-            if (vh != null)
+            if (vh != null && !vh.isGrabbed) // fix: skip kalau sedang di-grab
             {
                 Vector3 dir = (col.transform.position - hand.position).normalized;
                 vh.GetHit(dir, punchForce);
@@ -67,23 +67,23 @@ public class MechaController : MonoBehaviour
     }
 
     public void TakeDamage(float dmg)
-{
-    currentHealth -= dmg;
-    Debug.Log("Mecha HP: " + currentHealth);
-
-    if (currentHealth <= 0)
     {
-        currentHealth = 0;
-        GameOver();
-    }
-}
+        currentHealth -= dmg;
+        Debug.Log("Mecha HP: " + currentHealth);
 
-void GameOver()
-{
-    Debug.Log("DEFEAT!");
-    if (GameManager.instance != null)
-        GameManager.instance.GameOver();
-    else
-        Debug.LogError("GameManager tidak ditemukan!");
-}
+        if (currentHealth <= 0)
+        {
+            currentHealth = 0;
+            GameOver();
+        }
+    }
+
+    void GameOver()
+    {
+        Debug.Log("DEFEAT!");
+        if (GameManager.instance != null)
+            GameManager.instance.GameOver();
+        else
+            Debug.LogError("GameManager tidak ditemukan!");
+    }
 }

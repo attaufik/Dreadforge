@@ -4,48 +4,33 @@ using System.Net.Sockets;
 using System.Threading;
 using UnityEngine;
 
-/// <summary>
-/// Menerima data sensor dari ESP32 (UDP) dan menerjemahkannya menjadi state game:
-///  - Tipe roket berdasarkan suhu (DHT11)
-///  - Shadow Rage / Room Too Bright berdasarkan cahaya (LDR)
-/// Letakkan SATU script ini di sebuah GameObject kosong bernama "SensorManager" di scene gameplay.
-///
-/// CATATAN: LDR pada rangkaian ini TERBALIK — nilai TINGGI = gelap, nilai RENDAH = terang.
-/// Logika cahaya di bawah sudah disesuaikan untuk itu.
-/// </summary>
 public class SensorManager : MonoBehaviour
 {
     public static SensorManager Instance { get; private set; }
 
     [Header("Network")]
-    public int listenPort = 8888;          // HARUS sama dengan UDP_PORT di ESP32
+    public int listenPort = 8888;
 
     [Header("Threshold Suhu (DHT11) — °C")]
-    public float plasmaTempAbove = 28f;    // suhu > 28  → Plasma
-    public float cryoTempBelow   = 24f;    // suhu <= 24 → Cryo  (di antaranya → Normal)
+    public float plasmaTempAbove = 28f;
+    public float cryoTempBelow   = 24f;
 
     [Header("Threshold Cahaya (LDR) — nilai mentah 0..4095")]
-    [Tooltip("Nilai light DI ATAS ini dianggap GELAP → Shadow Rage (LDR terbalik)")]
-    public int darkThreshold = 3500;
-    [Tooltip("Nilai light DI BAWAH ini dianggap TERANG → health drain (LDR terbalik)")]
+    public int darkThreshold   = 3500;
     public int brightThreshold = 2900;
 
     [Header("Debug / Tes tanpa ESP32")]
-    [Tooltip("Centang untuk simulasi pakai keyboard: [ ] suhu, ; ' cahaya")]
     public bool useKeyboardSimulation = false;
 
-    // ---- Nilai sensor terkini (hanya dibaca dari main thread) ----
     public float Temperature { get; private set; } = 25f;
     public float Humidity    { get; private set; } = 50f;
     public int   Light       { get; private set; } = 1500;
     public bool  IsConnected { get; private set; }
 
-    // ---- State turunan yang dipakai script lain ----
     public bool ShadowRageActive { get; private set; }
     public bool RoomTooBright    { get; private set; }
     public RocketLauncher.RocketType CurrentRocketType { get; private set; }
 
-    // ---- Internal threading ----
     private Thread receiveThread;
     private UdpClient client;
     private volatile bool running;
@@ -60,6 +45,7 @@ public class SensorManager : MonoBehaviour
 
     void Awake()
     {
+        Debug.Log("[SensorManager] Awake — Instance sudah ada: " + (Instance != null));
         if (Instance != null && Instance != this) { Destroy(gameObject); return; }
         Instance = this;
         StartListening();
@@ -67,44 +53,49 @@ public class SensorManager : MonoBehaviour
 
     void StartListening()
     {
+        Debug.Log("[SensorManager] StartListening dipanggil, port: " + listenPort);
         try
         {
-            client = new UdpClient();
-            client.Client.SetSocketOption(SocketOptionLevel.Socket, SocketOptionName.ReuseAddress, true);
-            client.Client.Bind(new IPEndPoint(IPAddress.Any, listenPort));
+            client = new UdpClient(listenPort);
+            client.EnableBroadcast = true;
             running = true;
             receiveThread = new Thread(ReceiveLoop) { IsBackground = true };
             receiveThread.Start();
-            Debug.Log("[SensorManager] Mendengarkan UDP di port " + listenPort);
+            Debug.Log("[SensorManager] Socket berhasil dibuka di port " + listenPort);
         }
         catch (Exception e)
         {
-            Debug.LogError("[SensorManager] Gagal membuka socket: " + e.Message);
+            Debug.LogError("[SensorManager] GAGAL: " + e.Message);
         }
     }
 
     void ReceiveLoop()
     {
+        Debug.Log("[SensorManager] ReceiveLoop thread started");
         IPEndPoint remote = new IPEndPoint(IPAddress.Any, 0);
         while (running)
         {
             try
             {
-                byte[] data = client.Receive(ref remote);          // blocking
+                byte[] data = client.Receive(ref remote);
                 string json = System.Text.Encoding.UTF8.GetString(data);
+                Debug.Log("[SensorManager] Data diterima: " + json);
                 SensorPacket p = JsonUtility.FromJson<SensorPacket>(json);
                 if (p != null)
                 {
                     lock (dataLock)
                     {
-                        rawTemp = p.temp;
-                        rawLight = p.light;
-                        rawHum = p.hum;
+                        rawTemp    = p.temp;
+                        rawLight   = p.light;
+                        rawHum     = p.hum;
                         gotNewData = true;
                     }
                 }
             }
-            catch (Exception) { /* socket ditutup atau paket rusak — abaikan */ }
+            catch (Exception e)
+            {
+                if (running) Debug.LogError("[SensorManager] ReceiveLoop error: " + e.Message);
+            }
         }
     }
 
@@ -125,14 +116,13 @@ public class SensorManager : MonoBehaviour
                     Humidity    = rawHum;
                     Light       = rawLight;
                     gotNewData  = false;
-                    fresh = true;
+                    fresh       = true;
                 }
             }
             if (fresh) lastPacketTime = Time.realtimeSinceStartup;
             IsConnected = (Time.realtimeSinceStartup - lastPacketTime) < 3f;
         }
 
-        // ---- Tentukan tipe roket dari suhu ----
         if (Temperature > plasmaTempAbove)
             CurrentRocketType = RocketLauncher.RocketType.Plasma;
         else if (Temperature <= cryoTempBelow)
@@ -140,21 +130,21 @@ public class SensorManager : MonoBehaviour
         else
             CurrentRocketType = RocketLauncher.RocketType.Normal;
 
-        // RocketLauncher membaca static ini saat menembak — tidak perlu mengedit RocketLauncher
         RocketLauncher.currentType = CurrentRocketType;
 
-        // ---- Tentukan kondisi cahaya (LDR TERBALIK: gelap = nilai TINGGI) ----
         ShadowRageActive = Light > darkThreshold;
         RoomTooBright    = (Light < brightThreshold) && !ShadowRageActive;
+
+        if (Time.frameCount % 60 == 0)
+            Debug.Log($"[Sensor] Connected:{IsConnected} | Temp:{Temperature:F1}°C | Light:{Light} | Rocket:{CurrentRocketType}");
     }
 
     void SimulateWithKeyboard()
     {
-        if (Input.GetKey(KeyCode.LeftBracket))  Temperature -= 10f * Time.deltaTime; // [ dinginkan
-        if (Input.GetKey(KeyCode.RightBracket)) Temperature += 10f * Time.deltaTime; // ] panaskan
-        // Catatan: simulasi cahaya juga mengikuti LDR terbalik (tahan ' untuk menggelapkan = naik)
-        if (Input.GetKey(KeyCode.Quote))        Light = Mathf.Min(4095, Light + (int)(2500 * Time.deltaTime)); // ' gelapkan (naik)
-        if (Input.GetKey(KeyCode.Semicolon))    Light = Mathf.Max(0,    Light - (int)(2500 * Time.deltaTime)); // ; terangkan (turun)
+        if (Input.GetKey(KeyCode.LeftBracket))  Temperature -= 10f * Time.deltaTime;
+        if (Input.GetKey(KeyCode.RightBracket)) Temperature += 10f * Time.deltaTime;
+        if (Input.GetKey(KeyCode.Quote))        Light = Mathf.Min(4095, Light + (int)(2500 * Time.deltaTime));
+        if (Input.GetKey(KeyCode.Semicolon))    Light = Mathf.Max(0,    Light - (int)(2500 * Time.deltaTime));
         IsConnected = true;
     }
 

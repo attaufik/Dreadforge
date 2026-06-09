@@ -40,12 +40,12 @@ static Il2CppMethodPointer s_methodPointers[18] =
 };
 static const int32_t s_InvokerIndices[18] = 
 {
-	27276,
-	23846,
+	27277,
+	23847,
 	-1,
 	-1,
-	27767,
-	24763,
+	27768,
+	24764,
 	-1,
 	-1,
 	16747,

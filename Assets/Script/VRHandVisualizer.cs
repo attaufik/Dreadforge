@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.XR;
+using System.Collections.Generic;
 
 public class VRHandVisualizer : MonoBehaviour
 {
@@ -12,15 +13,13 @@ public class VRHandVisualizer : MonoBehaviour
     public float followSpeed = 25f;
     public float grabRadius = 6f;
 
-    [Header("Axis Remap — Sesuaikan sampai benar")]
+    [Header("Axis Remap")]
     public bool flipX = true;
     public bool flipY = true;
     public bool flipZ = false;
-    // Mapping: pilih axis device mana yang jadi X/Y/Z mecha
-    // 0 = X device, 1 = Y device, 2 = Z device
-    public int mapMechaX = 0;  // default: X device → X mecha
-    public int mapMechaY = 2;  // default: Z device → Y mecha
-    public int mapMechaZ = 1;  // default: Y device → Z mecha
+    public int mapMechaX = 0;
+    public int mapMechaY = 2;
+    public int mapMechaZ = 1;
 
     private Vector3 defaultLocalPosL;
     private Vector3 defaultLocalPosR;
@@ -35,17 +34,33 @@ public class VRHandVisualizer : MonoBehaviour
     {
         if (mechaHandLeft  != null) defaultLocalPosL = mechaHandLeft.localPosition;
         if (mechaHandRight != null) defaultLocalPosR = mechaHandRight.localPosition;
+    }
 
-        leftDevice  = InputDevices.GetDeviceAtXRNode(XRNode.LeftHand);
-        rightDevice = InputDevices.GetDeviceAtXRNode(XRNode.RightHand);
+    void RefreshDevices()
+    {
+        if (!leftDevice.isValid)
+        {
+            List<InputDevice> devices = new List<InputDevice>();
+            InputDevices.GetDevicesWithCharacteristics(
+                InputDeviceCharacteristics.Left | InputDeviceCharacteristics.Controller, devices);
+            if (devices.Count > 0) leftDevice = devices[0];
+        }
+
+        if (!rightDevice.isValid)
+        {
+            List<InputDevice> devices = new List<InputDevice>();
+            InputDevices.GetDevicesWithCharacteristics(
+                InputDeviceCharacteristics.Right | InputDeviceCharacteristics.Controller, devices);
+            if (devices.Count > 0) rightDevice = devices[0];
+        }
     }
 
     void LateUpdate()
     {
-        if (!leftDevice.isValid)
-            leftDevice  = InputDevices.GetDeviceAtXRNode(XRNode.LeftHand);
-        if (!rightDevice.isValid)
-            rightDevice = InputDevices.GetDeviceAtXRNode(XRNode.RightHand);
+        RefreshDevices();
+
+        // DEBUG — hapus setelah confirmed working
+        Debug.Log($"L valid:{leftDevice.isValid} name:{leftDevice.name} | R valid:{rightDevice.isValid} name:{rightDevice.name}");
 
         MoveHands();
         HandleGrab();
@@ -54,11 +69,9 @@ public class VRHandVisualizer : MonoBehaviour
     Vector3 RemapAxis(Vector3 pos)
     {
         float[] axes = { pos.x, pos.y, pos.z };
-
         float x = (flipX ? -1 : 1) * axes[Mathf.Clamp(mapMechaX, 0, 2)];
         float y = (flipY ? -1 : 1) * axes[Mathf.Clamp(mapMechaY, 0, 2)];
         float z = (flipZ ? -1 : 1) * axes[Mathf.Clamp(mapMechaZ, 0, 2)];
-
         return new Vector3(x, y, z) * positionScale;
     }
 
@@ -66,7 +79,6 @@ public class VRHandVisualizer : MonoBehaviour
     {
         leftDevice.TryGetFeatureValue(CommonUsages.devicePosition, out Vector3 leftPos);
         leftDevice.TryGetFeatureValue(CommonUsages.deviceRotation, out Quaternion leftRot);
-
         rightDevice.TryGetFeatureValue(CommonUsages.devicePosition, out Vector3 rightPos);
         rightDevice.TryGetFeatureValue(CommonUsages.deviceRotation, out Quaternion rightRot);
 
@@ -93,11 +105,9 @@ public class VRHandVisualizer : MonoBehaviour
 
     void HandleGrab()
     {
-        // --- VR: grip button ---
         leftDevice.TryGetFeatureValue(CommonUsages.gripButton, out bool leftGrip);
         rightDevice.TryGetFeatureValue(CommonUsages.gripButton, out bool rightGrip);
 
-        // --- PC: F (kiri) & G (kanan) ditahan ---
         bool isVR = leftDevice.isValid || rightDevice.isValid;
         if (!isVR)
         {
@@ -111,39 +121,59 @@ public class VRHandVisualizer : MonoBehaviour
         if (rightGrip) TryGrab(mechaHandRight, ref grabbedR);
         else           ReleaseGrab(ref grabbedR);
 
-        if (grabbedL != null) grabbedL.transform.position = mechaHandLeft.position;
-        if (grabbedR != null) grabbedR.transform.position = mechaHandRight.position;
+        if (grabbedL != null) grabbedL.transform.position = Vector3.Lerp(
+            grabbedL.transform.position, mechaHandLeft.position, Time.deltaTime * 20f);
+        if (grabbedR != null) grabbedR.transform.position = Vector3.Lerp(
+            grabbedR.transform.position, mechaHandRight.position, Time.deltaTime * 20f);
     }
 
     void TryGrab(Transform hand, ref GameObject grabbed)
     {
         if (grabbed != null) return;
+
+        Debug.DrawRay(hand.position, Vector3.up * grabRadius, Color.green, 0.5f);
         Collider[] hits = Physics.OverlapSphere(hand.position, grabRadius);
-        Debug.Log("TryGrab jalan. Objek terdeteksi dalam radius: " + hits.Length);  // ← TAMBAH
 
         foreach (Collider col in hits)
         {
-            Debug.Log("  - ketemu: " + col.name + " | tag: " + col.tag);            // ← TAMBAH
             if (col.CompareTag("Vehicle"))
             {
                 grabbed = col.gameObject;
+
+                VehicleHit vh = grabbed.GetComponent<VehicleHit>();
+                if (vh != null) vh.isGrabbed = true;
+
                 Rigidbody rb = grabbed.GetComponent<Rigidbody>();
-                if (rb != null) rb.isKinematic = true;
-                Debug.Log("GRAB BERHASIL: " + grabbed.name);                        // ← TAMBAH
+                if (rb != null)
+                {
+                    rb.isKinematic = true;
+                    rb.useGravity = false;
+                }
+                Debug.Log("GRABBED: " + grabbed.name);
                 return;
             }
         }
     }
 
-    void ReleaseGrab(ref GameObject grabbed)
+void ReleaseGrab(ref GameObject grabbed)
+{
+    if (grabbed == null) return;
+
+    VehicleHit vh = grabbed.GetComponent<VehicleHit>();
+    if (vh != null) vh.isGrabbed = false;
+
+    Rigidbody rb = grabbed.GetComponent<Rigidbody>();
+    if (rb != null)
     {
-        if (grabbed == null) return;
-        Rigidbody rb = grabbed.GetComponent<Rigidbody>();
-        if (rb != null)
-        {
-            rb.isKinematic = false;
-            rb.AddForce(transform.forward * 30f, ForceMode.Impulse);
-        }
-        grabbed = null;
+        rb.isKinematic = false;
+        rb.useGravity = true;
+        // Hitung velocity dari gerakan tangan untuk throw yang natural
+        // Atau pakai force kecil kalau mau lempar
+        Camera cam = Camera.main;
+        if (cam != null)
+            rb.AddForce(cam.transform.forward * 50f, ForceMode.Impulse); // 500 → 50
     }
+    Debug.Log("RELEASED: " + grabbed.name);
+    grabbed = null;
+}
 }

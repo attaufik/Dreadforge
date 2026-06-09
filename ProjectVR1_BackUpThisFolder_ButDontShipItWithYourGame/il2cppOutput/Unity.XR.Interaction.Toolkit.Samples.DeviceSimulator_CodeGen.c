@@ -224,7 +224,7 @@ static Il2CppMethodPointer s_methodPointers[106] =
 };
 static const int32_t s_InvokerIndices[106] = 
 {
-	29146,
+	29147,
 	17208,
 	17208,
 	13193,
@@ -294,8 +294,8 @@ static const int32_t s_InvokerIndices[106] =
 	12981,
 	5668,
 	5668,
-	24763,
-	24763,
+	24764,
+	24764,
 	13579,
 	13579,
 	13579,
@@ -329,7 +329,7 @@ static const int32_t s_InvokerIndices[106] =
 	12981,
 	12981,
 	17208,
-	29078,
+	29079,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Unity_XR_Interaction_Toolkit_Samples_DeviceSimulator_CodeGenModule;
 const Il2CppCodeGenModule g_Unity_XR_Interaction_Toolkit_Samples_DeviceSimulator_CodeGenModule = 

@@ -4900,7 +4900,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &54651718
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11021,7 +11021,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &118748598
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11481,7 +11481,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &119713893
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12650,7 +12650,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &128735905
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12954,7 +12954,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &130594476
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13538,7 +13538,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &132813726
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15101,7 +15101,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &149199183
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15258,7 +15258,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &152900464
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16547,7 +16547,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &171143336
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17884,7 +17884,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &183750241
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -18764,7 +18764,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &191779168
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19422,7 +19422,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &194555541
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19694,7 +19694,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &198828441
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22951,7 +22951,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &230748101
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23238,7 +23238,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &232657760
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23386,7 +23386,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &233227299
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23538,7 +23538,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &234027807
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24604,7 +24604,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &245252671
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26542,7 +26542,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &272317816
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26907,7 +26907,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &277445357
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31061,7 +31061,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &328546855
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31587,7 +31587,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &330714318
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32781,7 +32781,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &347989931
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32933,7 +32933,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &348094761
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -33849,7 +33849,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &359427591
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35513,7 +35513,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &379528105
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35665,7 +35665,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &379559913
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -36743,7 +36743,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &388576579
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -38001,7 +38001,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &404140430
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -39218,7 +39218,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &419496891
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -39380,7 +39380,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &422803764
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -39735,7 +39735,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &426825736
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -40959,7 +40959,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &441838505
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -41570,7 +41570,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &448549980
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -42295,7 +42295,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &454063745
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -43465,7 +43465,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &470357583
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -46359,7 +46359,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &499457266
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -46890,7 +46890,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &510409614
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -47606,7 +47606,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &525269497
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -48087,7 +48087,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &529101602
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -48755,7 +48755,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &535439779
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -49320,7 +49320,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &538560754
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -50055,7 +50055,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &544789324
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -50335,7 +50335,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &545693881
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -51469,7 +51469,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &557076823
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -51830,7 +51830,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &562532024
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -53522,7 +53522,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &575218320
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -53796,7 +53796,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &576632311
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -54824,7 +54824,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &583750997
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -55546,7 +55546,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &588757147
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -56711,7 +56711,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &597331055
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -57391,7 +57391,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &602718851
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -58125,7 +58125,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &606446044
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -58671,7 +58671,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &611123163
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -61837,7 +61837,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &651260619
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -63314,7 +63314,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &661283409
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -67466,7 +67466,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &703504955
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -68721,7 +68721,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &718575667
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -68873,7 +68873,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &718965055
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -69025,7 +69025,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &719466028
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -74755,7 +74755,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &782988469
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -75125,7 +75125,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &788362505
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -76283,7 +76283,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &796765811
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -76693,7 +76693,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &797958018
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -78198,7 +78198,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &812378336
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -78898,7 +78898,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &814500789
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -79519,7 +79519,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &817700857
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -80251,7 +80251,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &824015652
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -80403,7 +80403,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &824175980
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -80834,7 +80834,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &830043589
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -81052,7 +81052,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &830125677
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -81386,7 +81386,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &831199370
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -82511,7 +82511,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &842167535
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -83154,7 +83154,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &847491685
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -85257,7 +85257,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &867501030
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -85409,7 +85409,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &868043257
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -87817,7 +87817,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &881491356
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -88102,7 +88102,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &885872383
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -88566,7 +88566,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &889342041
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -91491,7 +91491,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &919645390
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -91945,7 +91945,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &922365037
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -92632,7 +92632,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &925723348
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -93447,7 +93447,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &932190456
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -93609,7 +93609,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &933406140
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -94245,7 +94245,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &940945773
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -96538,7 +96538,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &964815673
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -96690,7 +96690,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &966142433
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -97997,7 +97997,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &975991010
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -98353,7 +98353,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &979378897
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -98896,7 +98896,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &983611671
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -100403,7 +100403,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &994030544
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -100617,7 +100617,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &994498024
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -101736,7 +101736,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1002656621
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -102331,7 +102331,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1006110261
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -105210,7 +105210,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1037996440
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -106493,7 +106493,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1048242565
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -107104,7 +107104,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1053388802
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -108402,7 +108402,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1057483696
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -113369,7 +113369,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1109063672
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -113782,7 +113782,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1112493081
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -113934,7 +113934,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1112880667
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -114147,7 +114147,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1114735491
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -114968,7 +114968,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1122495595
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -115907,7 +115907,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1128802033
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -118278,7 +118278,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1149341232
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -118501,7 +118501,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1150620701
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -119684,7 +119684,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1162602935
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -121095,7 +121095,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1182852274
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -122267,7 +122267,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1193627749
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -123878,7 +123878,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1207612575
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -124089,7 +124089,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1209779989
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -124311,7 +124311,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1212275111
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -125541,7 +125541,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1224763868
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -127400,7 +127400,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1245823139
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -128368,7 +128368,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1255112582
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -129220,7 +129220,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1261733737
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -130063,7 +130063,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1269120728
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -132685,7 +132685,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1297935567
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -134063,7 +134063,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1307746790
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -134475,7 +134475,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1312831550
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -135636,7 +135636,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1320777349
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -137769,7 +137769,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1335888503
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -140385,7 +140385,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1358958466
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -141444,7 +141444,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1370168770
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -141791,7 +141791,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1370590710
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -143577,7 +143577,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1392316152
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -144244,7 +144244,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1396697993
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -145316,7 +145316,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1411773238
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -145608,7 +145608,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1414975537
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -146277,7 +146277,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1419988149
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -147435,7 +147435,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1429461506
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -147587,7 +147587,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1429838753
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -148426,7 +148426,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1432998361
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -149841,7 +149841,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1439833757
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -150751,7 +150751,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1450209071
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -152234,7 +152234,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1460401852
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -154365,7 +154365,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1473083118
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -156308,7 +156308,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1488237928
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -157092,7 +157092,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1494587443
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -157486,7 +157486,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1496230063
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -158325,7 +158325,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1502121548
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -158722,7 +158722,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1506549692
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -159330,7 +159330,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1510799975
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -161068,7 +161068,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1531425145
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -162017,7 +162017,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1540080937
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -162632,7 +162632,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1550578916
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -163651,7 +163651,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1557139028
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -164588,7 +164588,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1563849526
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -165261,7 +165261,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1569265866
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -168452,7 +168452,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1602885212
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -170127,7 +170127,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1623588714
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -170337,7 +170337,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1625544999
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -170489,7 +170489,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1626273765
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -170707,7 +170707,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1628526788
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -171675,7 +171675,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1637691973
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -172208,7 +172208,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1641111226
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -172382,7 +172382,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1641221392
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -172667,7 +172667,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1642958796
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -172819,7 +172819,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1644451708
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -173794,7 +173794,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1650389562
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -174532,7 +174532,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1654344617
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -175243,7 +175243,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1660239174
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -175395,7 +175395,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1660799972
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -178964,7 +178964,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1703493730
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -179497,7 +179497,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1707444505
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -181551,7 +181551,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1717723478
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -184621,7 +184621,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1741945438
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -184773,7 +184773,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1742411431
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -185455,7 +185455,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1747354797
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -186111,7 +186111,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1753011461
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -188341,7 +188341,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1766223835
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -189162,7 +189162,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1772932392
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -189501,7 +189501,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1775489783
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -189853,7 +189853,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1776663991
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -190747,7 +190747,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1782489382
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -191744,7 +191744,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1788361242
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -192571,7 +192571,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1795272537
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -192956,7 +192956,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1799683457
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -195774,7 +195774,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1827139562
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -196303,7 +196303,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1830721944
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -196455,7 +196455,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1830927542
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -196930,7 +196930,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1837626222
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -197359,7 +197359,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1838513171
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -200538,7 +200538,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1868485988
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -200820,7 +200820,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1869723871
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -201096,7 +201096,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1873393431
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -202136,7 +202136,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1877317224
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -202862,7 +202862,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1886902341
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -204086,7 +204086,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1893537778
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -205135,7 +205135,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1908800543
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -206808,7 +206808,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1923200265
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -206960,7 +206960,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1923838014
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -207294,7 +207294,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1925890812
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -210362,7 +210362,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1945862296
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -211287,7 +211287,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1961234476
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -211788,7 +211788,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1965330274
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -214461,7 +214461,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1985573829
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -215560,7 +215560,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &1995142686
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -216651,7 +216651,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &2002012463
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -217651,7 +217651,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &2006697665
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -218340,7 +218340,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &2011348210
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -218640,7 +218640,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &2019051677
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -222163,7 +222163,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &2041850028
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -223900,7 +223900,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &2056813970
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -225983,7 +225983,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &2075709216
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -226888,7 +226888,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &2079895608
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -227040,7 +227040,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &2079904048
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -227386,7 +227386,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &2080334200
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -233145,7 +233145,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &2126401125
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -233355,7 +233355,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78aa72c696c242b4ba62cf1d323d5ef4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
-  health: 500
+  health: 5000
 --- !u!114 &2128921580
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -234974,35 +234974,8 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1660728595806498014, guid: 6d3bad83ee342854f8f14222e3434e27, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 6657959092149586271}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6d3bad83ee342854f8f14222e3434e27, type: 3}
---- !u!1 &6657959092149586270 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1660728595806498014, guid: 6d3bad83ee342854f8f14222e3434e27, type: 3}
-  m_PrefabInstance: {fileID: 6657959092149586269}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &6657959092149586271
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6657959092149586270}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8a3696d858e13ff4ab9b8c660c5bb27b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MechaSensorEffects
-  mechaController: {fileID: 0}
-  mechaMovement: {fileID: 0}
-  handController: {fileID: 0}
-  rageSpeedMultiplier: 1.8
-  rageDamageMultiplier: 2
-  brightDrainPerSecond: 15
-  shadowParticles: {fileID: 0}
 --- !u!1001 &7671043054056689437
 PrefabInstance:
   m_ObjectHideFlags: 0
