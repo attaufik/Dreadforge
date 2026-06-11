@@ -171345,8 +171345,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SensorManager
   listenPort: 8888
-  plasmaTempAbove: 28
-  cryoTempBelow: 24
+  plasmaTempAbove: 30
+  cryoTempBelow: 28
   darkThreshold: 3500
   brightThreshold: 2900
   useKeyboardSimulation: 0

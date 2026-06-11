@@ -4054,6 +4054,7 @@ extern void Socket_SetSocketOption_m4939E9F69DFA288DD47E2CBF18D1762C7E171350 (vo
 extern void Socket__ctor_m91002BA76E3B56D33CDEB6D30EFE923F92822CE4 (void);
 extern void Socket_SocketDefaults_mEEA679EDCFED63435F630A133916BD5F97BF1FFB (void);
 extern void Socket_Socket_icall_m99F8266D92E9B4A503D39DEB9E365BA63BEEECE9 (void);
+extern void Socket_set_EnableBroadcast_m8C25D9941F2D9BD40277F8D3395400993F4CF1CF (void);
 extern void Socket_get_LocalEndPoint_m3A2B4E60F0096E2DB31F7C28EF3CDE148D256E26 (void);
 extern void Socket_LocalEndPoint_internal_mE3753D1341D3F15449911DC5118169728D02E273 (void);
 extern void Socket_LocalEndPoint_icall_mB7BF0FFCAEF27048DDABF28B7E3D9DFF51BC2493 (void);
@@ -4127,7 +4128,6 @@ extern void Socket_EndSendTo_mC35D110ED10CFAFEF443A1AEFCDEA438DE0101EC (void);
 extern void Socket_GetSocketOption_m39C453F9FA4D1EC664C660851CED73271B1162A2 (void);
 extern void Socket_GetSocketOption_obj_internal_m4C9F93DFAFFA423575B95F499101C73702887706 (void);
 extern void Socket_GetSocketOption_obj_icall_mD76ACAAECD10A8482A1781D4B7E8799BA3448A8D (void);
-extern void Socket_SetSocketOption_mE47F5DEEA190E45317AEEE6F1506940CB8E943A1 (void);
 extern void Socket_SetSocketOption_m19085C1856DE21260294680B7725610D71D66A58 (void);
 extern void Socket_SetSocketOption_internal_m18F50199B5C121B6885E3E09926C6020CBE3DD2B (void);
 extern void Socket_SetSocketOption_icall_mA7FFB3A388301384A6A9FA05664B72466F1FB4B0 (void);
@@ -4247,8 +4247,11 @@ extern void TcpClient_Finalize_mE6E1D5B6566ABF5AFEF53EF025298EE6F33E7AE2 (void);
 extern void TcpClient_initialize_mE26B7664FC1F1DB4D963065A7E47848798697114 (void);
 extern void UdpClient__ctor_m0F676D3E94A3C7B908DE1FBDF08FEB36894F100E (void);
 extern void UdpClient__ctor_mBFC4DFC10BDE68B705E8B56B6ABDA631CBA751F9 (void);
+extern void UdpClient__ctor_m6DCF61B7A404114E51B86974B1B4E028F45C3442 (void);
+extern void UdpClient__ctor_mCA910885972A14289F4CF94ACB4040ECCC935D7E (void);
 extern void UdpClient_get_Client_m7338E337D9A97F9050FCAD3A29760AB5CA7AFD9A (void);
 extern void UdpClient_set_Client_m539B7DB562DA1B5376A2ACB65C1943E55423C46F (void);
+extern void UdpClient_set_EnableBroadcast_m688F1E60EF735B1882A69C9AB606225DC2049188 (void);
 extern void UdpClient_Close_m5441019910E37A7F7B8610A46769004E614FF5B6 (void);
 extern void UdpClient_FreeResources_m5E0D30AF8B963F5277A5116C0E1DCAD5C48D5469 (void);
 extern void UdpClient_Dispose_m12D6B00FE05B89B2049F79E847BCA2D0490DD63E (void);
@@ -4398,7 +4401,7 @@ extern void WebRequestModuleElementCollection__ctor_m62C156D78336B2E37EA6F10D477
 extern void DiagnosticsConfigurationHandler__ctor_mDFB0000E6218840F66D21BB6C9BF3F647CCBC5A3 (void);
 extern void DiagnosticsConfigurationHandler_Create_mF21B1CC68B87DE078690B2B493FCDC5F728CBAAB (void);
 extern void ThrowStub_ThrowNotSupportedException_m14168B43936EF78B7B8AC08BD815254DAA1D9FA2 (void);
-static Il2CppMethodPointer s_methodPointers[4787] = 
+static Il2CppMethodPointer s_methodPointers[4790] = 
 {
 	SystemCertificateProvider_GetX509Pal_m281B63DF9C30BEB81309E543A2201BA11AAD1313,
 	SystemCertificateProvider_EnsureInitialized_m7F7DD70F0C3CAAADE8FBCD0FA6852BFEA15A754E,
@@ -8840,6 +8843,7 @@ static Il2CppMethodPointer s_methodPointers[4787] =
 	Socket__ctor_m91002BA76E3B56D33CDEB6D30EFE923F92822CE4,
 	Socket_SocketDefaults_mEEA679EDCFED63435F630A133916BD5F97BF1FFB,
 	Socket_Socket_icall_m99F8266D92E9B4A503D39DEB9E365BA63BEEECE9,
+	Socket_set_EnableBroadcast_m8C25D9941F2D9BD40277F8D3395400993F4CF1CF,
 	Socket_get_LocalEndPoint_m3A2B4E60F0096E2DB31F7C28EF3CDE148D256E26,
 	Socket_LocalEndPoint_internal_mE3753D1341D3F15449911DC5118169728D02E273,
 	Socket_LocalEndPoint_icall_mB7BF0FFCAEF27048DDABF28B7E3D9DFF51BC2493,
@@ -8913,7 +8917,6 @@ static Il2CppMethodPointer s_methodPointers[4787] =
 	Socket_GetSocketOption_m39C453F9FA4D1EC664C660851CED73271B1162A2,
 	Socket_GetSocketOption_obj_internal_m4C9F93DFAFFA423575B95F499101C73702887706,
 	Socket_GetSocketOption_obj_icall_mD76ACAAECD10A8482A1781D4B7E8799BA3448A8D,
-	Socket_SetSocketOption_mE47F5DEEA190E45317AEEE6F1506940CB8E943A1,
 	Socket_SetSocketOption_m19085C1856DE21260294680B7725610D71D66A58,
 	Socket_SetSocketOption_internal_m18F50199B5C121B6885E3E09926C6020CBE3DD2B,
 	Socket_SetSocketOption_icall_mA7FFB3A388301384A6A9FA05664B72466F1FB4B0,
@@ -9035,8 +9038,11 @@ static Il2CppMethodPointer s_methodPointers[4787] =
 	TcpClient_initialize_mE26B7664FC1F1DB4D963065A7E47848798697114,
 	UdpClient__ctor_m0F676D3E94A3C7B908DE1FBDF08FEB36894F100E,
 	UdpClient__ctor_mBFC4DFC10BDE68B705E8B56B6ABDA631CBA751F9,
+	UdpClient__ctor_m6DCF61B7A404114E51B86974B1B4E028F45C3442,
+	UdpClient__ctor_mCA910885972A14289F4CF94ACB4040ECCC935D7E,
 	UdpClient_get_Client_m7338E337D9A97F9050FCAD3A29760AB5CA7AFD9A,
 	UdpClient_set_Client_m539B7DB562DA1B5376A2ACB65C1943E55423C46F,
+	UdpClient_set_EnableBroadcast_m688F1E60EF735B1882A69C9AB606225DC2049188,
 	UdpClient_Close_m5441019910E37A7F7B8610A46769004E614FF5B6,
 	UdpClient_FreeResources_m5E0D30AF8B963F5277A5116C0E1DCAD5C48D5469,
 	UdpClient_Dispose_m12D6B00FE05B89B2049F79E847BCA2D0490DD63E,
@@ -9461,7 +9467,7 @@ static Il2CppTokenAdjustorThunkPair s_adjustorThunks[135] =
 	{ 0x06001206, IPPacketInformation_Equals_mF2E8CBE60B68F20394E51286666D25B54F8EC2B7_AdjustorThunk },
 	{ 0x06001207, IPPacketInformation_GetHashCode_mF1429DDA203ED791CB45EDB87A9006E58BB12A81_AdjustorThunk },
 };
-static const int32_t s_InvokerIndices[4787] = 
+static const int32_t s_InvokerIndices[4790] = 
 {
 	28974,
 	29079,
@@ -13903,6 +13909,7 @@ static const int32_t s_InvokerIndices[4787] =
 	2114,
 	17208,
 	20075,
+	12981,
 	16967,
 	21397,
 	21381,
@@ -13976,7 +13983,6 @@ static const int32_t s_InvokerIndices[4787] =
 	5179,
 	19420,
 	19247,
-	3006,
 	3008,
 	17909,
 	17894,
@@ -14098,8 +14104,11 @@ static const int32_t s_InvokerIndices[4787] =
 	17208,
 	17208,
 	13122,
+	13122,
+	6216,
 	16967,
 	13193,
+	12981,
 	17208,
 	17208,
 	17208,
@@ -14959,7 +14968,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_System_CodeGenModule;
 const Il2CppCodeGenModule g_System_CodeGenModule = 
 {
 	"System.dll",
-	4787,
+	4790,
 	s_methodPointers,
 	135,
 	s_adjustorThunks,
